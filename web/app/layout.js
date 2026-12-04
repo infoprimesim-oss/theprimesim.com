@@ -1,0 +1,15 @@
+import "./globals.css";
+
+export const metadata = {
+  title: "PrimeSIM — The Future of Connection",
+  description: "Global eSIM data plans for travellers, partners and businesses. Instant activation in 190+ destinations.",
+  icons: { icon: "/logo.png" },
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
+}
