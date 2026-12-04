@@ -17,7 +17,12 @@ export default function AdminLayout({ children }) {
   useEffect(() => {
     (async () => {
       const { data: { session } } = await supabase.auth.getSession();
-      if (!session) { window.location.href = "/login"; return; }
+      if (!session) {
+        // Keep OAuth error details (error / error_description) so /login can show a friendly message.
+        const carry = /(^|[?#&])error(_code|_description)?=/.test(window.location.search + window.location.hash);
+        window.location.href = "/login" + (carry ? window.location.search + window.location.hash : "");
+        return;
+      }
       const { data } = await supabase.from("platform_admins").select("user_id").eq("user_id", session.user.id).maybeSingle();
       setState({ ready: true, email: session.user.email, admin: !!data });
     })();

@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { supabase, money } from "../../lib/supabase";
 import SiteHeader, { SiteFooter } from "../../components/SiteHeader";
+import SocialButtons, { consumeAuthErrorFromUrl } from "../../components/SocialButtons";
 
 export default function Account() {
   const [session, setSession] = useState(undefined);
@@ -11,10 +12,14 @@ export default function Account() {
   const [code, setCode] = useState("");
   const params = typeof window !== "undefined" ? new URLSearchParams(window.location.search) : null;
   const next = params?.get("next");
+  // Where the e-mail link / social sign-in returns: /account, keeping ?next= so the shopper lands back on the plan.
+  const returnUrl = () => `${window.location.origin}/account${next && next.startsWith("/") ? `?next=${encodeURIComponent(next)}` : ""}`;
 
   useEffect(() => {
     const ref = params?.get("ref");
     if (ref) { try { localStorage.setItem("ps_ref", ref.toUpperCase()); } catch {} }
+    const authErr = consumeAuthErrorFromUrl("en");
+    if (authErr) setMsg({ t: "bad", m: authErr });
     supabase.auth.getSession().then(({ data }) => setSession(data.session));
     const { data: sub } = supabase.auth.onAuthStateChange((_e, s) => setSession(s));
     return () => sub.subscription.unsubscribe();
@@ -22,18 +27,18 @@ export default function Account() {
 
   useEffect(() => {
     if (!session) return;
-    if (next && next.startsWith("/")) { window.location.href = next; return; }
     (async () => {
+      // Apply a stored referral first, also when we are about to send the shopper back to checkout.
       let saved = null; try { saved = localStorage.getItem("ps_ref"); } catch {}
       if (saved) { await supabase.rpc("apply_referral", { p_code: saved }); try { localStorage.removeItem("ps_ref"); } catch {} }
+      if (next && next.startsWith("/") && !next.startsWith("//")) { window.location.href = next; return; }
       const { data } = await supabase.rpc("my_account"); setAcct(data);
     })();
   }, [session]);
 
   async function sendLink(e) {
     e.preventDefault(); setMsg(null);
-    const redirect = `${window.location.origin}/account${next ? `?next=${encodeURIComponent(next)}` : ""}`;
-    const { error } = await supabase.auth.signInWithOtp({ email, options: { emailRedirectTo: redirect } });
+    const { error } = await supabase.auth.signInWithOtp({ email, options: { emailRedirectTo: returnUrl() } });
     setMsg(error ? { t: "bad", m: error.message } : { t: "good", m: `We sent a sign-in link to ${email}. Open it on this device.` });
   }
 
@@ -52,7 +57,9 @@ export default function Account() {
         {session === undefined ? <p className="note">Loading…</p> : !session ? (
           <form className="card narrow" onSubmit={sendLink}>
             <h1>Sign in to PrimeSIM</h1>
-            <p className="note">No password needed — we e-mail you a secure sign-in link. New here? The same link creates your account.</p>
+            <p className="note">New here? Signing in creates your account.</p>
+            <SocialButtons lang="en" redirectTo={returnUrl} onError={(m) => setMsg(m ? { t: "bad", m } : null)} />
+            <p className="note">No password needed — we e-mail you a secure sign-in link.</p>
             <label>E-mail</label>
             <input className="input" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" />
             <button className="btn wide">Send sign-in link</button>

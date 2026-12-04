@@ -145,3 +145,19 @@ td.r, th.r { text-align: right; font-variant-numeric: tabular-nums; }
   .buy-title { gap: 10px; } .buy-title h1 { font-size: 22px; }
   .esim-head { flex-wrap: wrap; }
 }
+/* Social sign-in buttons (components/SocialButtons.js) */
+.social { display: grid; gap: 10px; margin: 16px 0 4px; }
+.social-btn { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 44px;
+  padding: 10px 16px; border-radius: 10px; font: 600 15px/1.2 var(--font); cursor: pointer; border: 1px solid transparent; }
+.social-btn svg { width: 20px; height: 20px; flex: none; }
+.social-btn:focus-visible { outline: 3px solid var(--sky); outline-offset: 2px; }
+.social-btn:disabled { opacity: .6; cursor: progress; }
+.social-btn.google { background: #fff; color: #1f1f1f; border-color: #747775; }
+.social-btn.google:hover { background: #f8f9fa; }
+.social-btn.apple { background: #000; color: #fff; }
+.social-btn.apple:hover { background: #1c1c1e; }
+.social-btn.linkedin { background: #0a66c2; color: #fff; }
+.social-btn.linkedin:hover { background: #004182; }
+.divider { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 12px; margin: 16px 0 4px; }
+.divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+@media (max-width: 420px) { .social-btn { font-size: 14px; padding: 10px 12px; } }

@@ -1,6 +1,7 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { supabase } from "../../lib/supabase";
+import SocialButtons, { consumeAuthErrorFromUrl } from "../../components/SocialButtons";
 
 export default function Login() {
   const [mode, setMode] = useState("signin");
@@ -8,6 +9,12 @@ export default function Login() {
   const [password, setPassword] = useState("");
   const [msg, setMsg] = useState(null);
   const [busy, setBusy] = useState(false);
+
+  // Social sign-in errors come back in the URL (forwarded here from /admin when there is no session).
+  useEffect(() => {
+    const authErr = consumeAuthErrorFromUrl("tr");
+    if (authErr) setMsg({ t: "bad", m: authErr });
+  }, []);
 
   async function submit(e) {
     e.preventDefault();
@@ -22,9 +29,13 @@ export default function Login() {
 
   return (
     <div className="center">
-      <form className="card" style={{ width: 380 }} onSubmit={submit}>
+      <form className="card" style={{ width: "100%", maxWidth: 380 }} onSubmit={submit}>
         <div style={{ textAlign: "center", marginBottom: 12 }}><img src="/logo.png" alt="PrimeSIM" width={96} /></div>
         <h2 style={{ textAlign: "center" }}>{mode === "signin" ? "Yönetim paneli girişi" : "Hesap oluştur"}</h2>
+        {mode === "signin" && (
+          <SocialButtons lang="tr" redirectTo={() => `${window.location.origin}/admin`}
+            onError={(m) => setMsg(m ? { t: "bad", m } : null)} />
+        )}
         <label>E-posta</label>
         <input className="input" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" />
         <label>Şifre</label>
