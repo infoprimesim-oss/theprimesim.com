@@ -6,7 +6,7 @@ Durumlar: `yapılacak` · `devam` · `engelli (neden)` · `test` · `bitti`. Sah
 
 | # | İş | Ajan | Durum | Not / kabul kriteri |
 | --- | --- | --- | --- | --- |
-| 1 | Tüm destinasyonlara bayrak görseli | frontend-ui | devam | 187 ülke SVG bayrak (yerel paket, harici CDN yok); bölge paketleri (Europe, Asia, Balkans, Middle East, Caribbean, North/South America, Oceania, Global One) için özel ikon. Vitrin kartı, paket sayfası, eSIM kartı, arama sonuçları. |
+| 1 | Tüm destinasyonlara bayrak görseli | frontend-ui | test (main, yayın bekliyor) | 187 ülke SVG bayrak (yerel paket, harici CDN yok); bölge paketleri (Europe, Asia, Balkans, Middle East, Caribbean, North/South America, Oceania, Global One) için özel ikon. Vitrin kartı, paket sayfası, eSIM kartı, arama sonuçları. |
 | 2 | Sosyal giriş: Google, Apple, LinkedIn + e-posta | auth-identity | devam (kod) / engelli (sağlayıcı hesapları) | Kod: giriş ekranında butonlar, `signInWithOAuth`, dönüş sayfası, hesap bağlama. Sahibi: Google Cloud OAuth istemcisi, Apple Developer (Services ID + key), LinkedIn OIDC uygulaması oluşturup Supabase → Auth → Providers'a girer. |
 | 3 | Instagram ile giriş | auth-identity | engelli | Supabase'in yerleşik sağlayıcısı değil; Meta tarafında Instagram ile kullanıcı girişi için uygun bir OAuth akışı doğrulanmalı. Alternatif: Facebook girişi. Karar sahibinde. |
 | 4 | Cüzdan ve cashback v2 | payments-wallet | yapılacak (tasarım onayı bekliyor) | Öneri: cashback kademeleri, son kullanma, promosyon kodları, iade-karta, cüzdan geçmişi filtreleri, yönetim panelinde cüzdan düzeltme. |
