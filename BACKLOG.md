@@ -1,0 +1,41 @@
+# PrimeSIM Backlog
+
+Durumlar: `yapılacak` · `devam` · `engelli (neden)` · `test` · `bitti`. Sahibi: ilgili ajan. En üst = en öncelikli.
+
+## Dalga 1 — Tedarikçi demosundan önce (sahibinin talepleri, 5 Ara 2026)
+
+| # | İş | Ajan | Durum | Not / kabul kriteri |
+| --- | --- | --- | --- | --- |
+| 1 | Tüm destinasyonlara bayrak görseli | frontend-ui | devam | 187 ülke SVG bayrak (yerel paket, harici CDN yok); bölge paketleri (Europe, Asia, Balkans, Middle East, Caribbean, North/South America, Oceania, Global One) için özel ikon. Vitrin kartı, paket sayfası, eSIM kartı, arama sonuçları. |
+| 2 | Sosyal giriş: Google, Apple, LinkedIn + e-posta | auth-identity | devam (kod) / engelli (sağlayıcı hesapları) | Kod: giriş ekranında butonlar, `signInWithOAuth`, dönüş sayfası, hesap bağlama. Sahibi: Google Cloud OAuth istemcisi, Apple Developer (Services ID + key), LinkedIn OIDC uygulaması oluşturup Supabase → Auth → Providers'a girer. |
+| 3 | Instagram ile giriş | auth-identity | engelli | Supabase'in yerleşik sağlayıcısı değil; Meta tarafında Instagram ile kullanıcı girişi için uygun bir OAuth akışı doğrulanmalı. Alternatif: Facebook girişi. Karar sahibinde. |
+| 4 | Cüzdan ve cashback v2 | payments-wallet | yapılacak (tasarım onayı bekliyor) | Öneri: cashback kademeleri, son kullanma, promosyon kodları, iade-karta, cüzdan geçmişi filtreleri, yönetim panelinde cüzdan düzeltme. |
+| 5 | Logo ve metin değişiklikleri | frontend-ui | engelli (yeni logo / metin bekleniyor) | Logo dosyaları (SVG tercih), marka renkleri, slogan, sayfa metinleri. |
+| 6 | E-posta altyapısı (eSIM teslim, giriş, fatura) | auth-identity | yapılacak | support@primesimobile.com gönderici, SPF/DKIM; Supabase özel SMTP. |
+| 7 | Çoklu dil (TR, EN, AR, DE, RU, ES) | frontend-ui | yapılacak | Arapça RTL. |
+| 8 | Tedarikçi demo paketi | qa-security | yapılacak | Uçtan uca senaryo, ekran görüntüleri, güvenlik taraması, tanıtım dokümanı. |
+
+## Dalga 2 — Operatör API'si gelince
+
+| # | İş | Ajan | Durum |
+| --- | --- | --- | --- |
+| 9 | Operatör adaptörü (sipariş, eSIM, kullanım, top-up, webhook) | catalog-supply | engelli (API dokümanı) |
+| 10 | Katalog senkronu ve fiyat ajanı | catalog-supply + ai-ops | yapılacak |
+| 11 | Kullanım takibi ve "veri bitiyor" bildirimleri | ai-ops | yapılacak |
+
+## Dalga 3 — Satışı açmadan önce
+
+| # | İş | Sahip | Durum |
+| --- | --- | --- | --- |
+| 12 | Stripe canlı anahtar + webhook | sahibi + payments-wallet | yapılacak |
+| 13 | Vercel Pro | sahibi | yapılacak |
+| 14 | Superapp (iOS/Android, Expo) | frontend-ui | yapılacak |
+| 15 | Yasal metinlerin hukuki incelemesi (KVKK/GDPR) | sahibi | yapılacak |
+
+## Bitti
+
+- Vitrin, 198 destinasyon / 1.848 paket, bölge kapsamaları, FUP
+- Müşteri hesabı (e-posta link), satın alma, Stripe test ödemesi, eSIM teslimi (QR + iOS), cüzdan, cashback %5, davet bonusu
+- AI destek (7/24, çok dilli, hesap bağlamlı) + insana devir güvenlik ağı; yönetim paneli Destek kuyruğu
+- Yönetim paneli: genel bakış, veri aktarımı, partner hak edişi
+- Yasal sayfalar (Koşullar, Gizlilik taslak, İade taslak)
