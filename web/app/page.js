@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { supabase, money } from "../lib/supabase";
 import { SiteFooter } from "../components/SiteHeader";
+import Flag, { destinationOf } from "../components/Flag";
 
 const FEATURED = ["Turkey · 5 GB · 30 days", "Europe · 10 GB · 30 days", "United Arab Emirates · 5 GB · 30 days", "Balkans · 5 GB · 30 days", "United States · 5 GB · 30 days", "Global One · 5 GB · 30 days", "Turkey · Unlimited · 7 days", "Saudi Arabia · 10 GB · 30 days"];
 const ALIAS = { dubai: "United Arab Emirates", uae: "United Arab Emirates", usa: "United States", america: "United States", uk: "United Kingdom", england: "United Kingdom", "türkiye": "Turkey", turkiye: "Turkey", korea: "South Korea", global: "Global One", world: "Global One" };
@@ -55,7 +56,10 @@ export default function Home() {
           <div className="grid">
             {shown.map((p) => (
               <div className="card plan" key={p.id}>
-                <div className="dest">{p.name}</div>
+                <div className="plan-title">
+                  <Flag name={p.name} coverage={p.coverage} countries={p.countries} />
+                  <span className="dest-name">{destinationOf(p.name)}</span>
+                </div>
                 <div className="gb">{gb(p.data_mb)}</div>
                 <div className="note">{p.validity_days} days · {p.network_speed}</div>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 14 }}>
