@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { supabase, money } from "../../lib/supabase";
 import { requireSession, callFn, gbLabel } from "../../lib/session";
 import SiteHeader, { SiteFooter } from "../../components/SiteHeader";
+import Flag from "../../components/Flag";
 
 export default function Buy() {
   const [plan, setPlan] = useState(null);
@@ -47,7 +48,10 @@ export default function Buy() {
         <div className="row2" style={{ marginTop: 12 }}>
           <div className="card">
             <div className="note">{plan.coverage === "country" ? "Local plan" : plan.coverage === "global" ? "Global plan" : "Regional plan"}</div>
-            <h1>{plan.name}</h1>
+            <div className="buy-title">
+              <Flag name={plan.name} coverage={plan.coverage} countries={plan.countries} size="lg" />
+              <h1>{plan.name}</h1>
+            </div>
             <div className="plan-facts">
               <div><span>Data</span><b>{gbLabel(plan.data_mb)}</b></div>
               <div><span>Validity</span><b>{plan.validity_days} days</b></div>

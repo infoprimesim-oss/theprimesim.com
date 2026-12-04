@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import QRCode from "qrcode";
+import Flag from "./Flag";
 
 export default function EsimCard({ esim }) {
   const [qr, setQr] = useState(null);
@@ -10,7 +11,7 @@ export default function EsimCard({ esim }) {
   return (
     <div className="card esim">
       <div className="esim-head">
-        <div><div className="note">eSIM · ICCID {esim.iccid}</div><h3>{esim.plan || esim.products?.name}</h3></div>
+        <div><div className="note">eSIM · ICCID {esim.iccid}</div><div className="esim-title"><Flag name={esim.plan || esim.products?.name} coverage={esim.products?.coverage} countries={esim.products?.countries} /><h3>{esim.plan || esim.products?.name}</h3></div></div>
         <span className={`pill ${esim.status === "active" ? "good" : esim.status === "cancelled" ? "bad" : ""}`}>{esim.status}</span>
       </div>
       {isTest && <p className="pill warn block">Test eSIM — issued in test mode, it will not connect to a network.</p>}
