@@ -638,7 +638,9 @@ begin
   values ((v_q ->> 'promo_id')::uuid, v_customer, v_order, nullif(v_q ->> 'tenant_id', '')::uuid, v_disc,
           (v_q ->> 'bonus_cashback_pct')::numeric);
   -- gross_usd stays the list price; the discount is stored next to it
-  update public.orders set discount_usd = v_disc, promo_code_id = (v_q ->> 'promo_id')::uuid where id = v_order;
+  -- owner decision 5 Dec 2026: a partner's promo code attributes the sale to that partner (settlement)
+  update public.orders set discount_usd = v_disc, promo_code_id = (v_q ->> 'promo_id')::uuid,
+         tenant_id = coalesce(nullif(v_q ->> 'tenant_id', '')::uuid, tenant_id) where id = v_order;
   v_net := v_pay.amount_usd - v_disc;
 
   -- wallet part, after the discount
