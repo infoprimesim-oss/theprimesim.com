@@ -683,17 +683,17 @@ export const HELP_ARTICLES = [
     category: "usage",
     title: { tr: "Paket süresi ne zaman başlar? Sınırsız paketler nasıl çalışır?", en: "When does my plan start? How do unlimited plans work?" },
     summary: {
-      tr: "Paket süresi, eSIM kapsanan bir ülkede şebekeye ilk bağlandığında başlar (paket sayfasında aksi yazmıyorsa). Sınırsız paketlerde ilk 50 GB tam hızdadır (adil kullanım); sonrasında süre bitene kadar düşük hızla bağlantı devam eder.",
-      en: "The plan's validity starts when the eSIM first connects to a network in a covered country (unless the plan page says otherwise). Unlimited plans give full speed for the first 50 GB (fair use), then continue at reduced speed until the plan ends.",
+      tr: "Paket süresi, eSIM aktif olarak kullanılmaya başlandığında (kapsanan bir ülkede ilk veri kullanımıyla) başlar; satın alma ve yükleme süreyi başlatmaz. Sınırsız paketlerde ilk 50 GB tam hızdadır (adil kullanım); sonrasında süre bitene kadar düşük hızla bağlantı devam eder.",
+      en: "The plan's validity starts when you start actively using the eSIM (first data use in a covered country); buying or installing it does not start the clock. Unlimited plans give full speed for the first 50 GB (fair use), then continue at reduced speed until the plan ends.",
     },
     body: {
       tr: [
         { type: "h", text: "Süre ne zaman başlar?" },
-        { type: "p", text: "Satın alma ve kurulum süreyi başlatmaz. Süre, eSIM paketinizin kapsadığı bir ülkede bir şebekeye ilk kez bağlandığında başlar; örneğin 7 günlük bir paket o andan itibaren 7 gün geçerlidir. Bazı paketlerin kendine özgü kuralları olabilir; paket sayfasında ve siparişinizde yazanlar geçerlidir." },
+        { type: "p", text: "Satın alma ve kurulum süreyi başlatmaz. Süre, eSIM'i aktif olarak kullanmaya başladığınızda, yani paketinizin kapsadığı bir ülkede ilk kez mobil veri kullandığınızda başlar; örneğin 7 günlük bir paket o andan itibaren 7 gün geçerlidir." },
         { type: "list", items: [
-          "Gün hesabı saat bazında işler: 7 günlük paket ilk bağlantıdan 7 × 24 saat sonra sona erer.",
+          "Gün hesabı saat bazında işler: 7 günlük paket ilk veri kullanımından 7 × 24 saat sonra sona erer.",
           "Veri bittiğinde veya süre dolduğunda bağlantı kesilir; yeni bir paket satın alabilirsiniz.",
-          "Kurulmayan veya süresi içinde etkinleştirilmeyen paketler iade kapsamında değildir; satın aldıktan sonra seyahatinizi çok uzun süre ertelemeyin.",
+          "Hiç kullanılmamış paketler için iade talep edebilirsiniz (İade politikası).",
         ] },
         { type: "h", text: "Sınırsız paketler ve adil kullanım (FUP)" },
         { type: "p", text: "Sınırsız paketlerde ilk 50 GB tam hızda kullanılır. 50 GB'ı aştıktan sonra bağlantınız kesilmez; paket süresi bitene kadar düşük hızla devam eder. Mesajlaşma, harita ve e-posta için genellikle yeterlidir, yüksek çözünürlüklü video için yavaş kalabilir." },
@@ -702,11 +702,11 @@ export const HELP_ARTICLES = [
       ],
       en: [
         { type: "h", text: "When does the validity start?" },
-        { type: "p", text: "Buying and installing do not start the clock. The validity starts the first time the eSIM connects to a network in a country covered by your plan — a 7-day plan, for example, is valid for 7 days from that moment. Some plans have their own rules; what the plan page and your order say applies." },
+        { type: "p", text: "Buying and installing do not start the clock. The validity starts when you start actively using the eSIM — your first mobile data use in a country covered by your plan. A 7-day plan, for example, is valid for 7 days from that moment." },
         { type: "list", items: [
-          "Days are counted in hours: a 7-day plan ends 7 × 24 hours after the first connection.",
+          "Days are counted in hours: a 7-day plan ends 7 × 24 hours after your first data use.",
           "When the data runs out or the validity ends, the connection stops; you can buy a new plan.",
-          "Plans not installed or activated within their validity are not refundable, so do not postpone your trip for too long after buying.",
+          "Plans you never used can be refunded on request (see Refund policy).",
         ] },
         { type: "h", text: "Unlimited plans and fair use (FUP)" },
         { type: "p", text: "Unlimited plans give you full speed for the first 50 GB. After 50 GB you are not cut off: the connection continues at reduced speed until the plan ends. That is usually fine for messaging, maps and e-mail, but can be slow for high-definition video." },

@@ -23,7 +23,7 @@ What you know:
 - Install on iPhone: Settings > Cellular (Mobile Data) > Add eSIM > Use QR code, or tap the one-tap install link on the order page. On Android: Settings > Network & internet > SIMs > Add eSIM / Download a SIM, scan the QR code.
 - The device must be eSIM-compatible and carrier-unlocked. Install while on Wi-Fi. Do not delete the eSIM after installing: it usually cannot be reinstalled.
 - On arrival: turn the PrimeSIM line on, set it as the line for mobile data and turn data roaming ON for that line.
-- The plan's validity starts on activation (first connection in a covered country), per the Terms.
+- The plan's validity starts when the customer starts actively using the eSIM (first data use in a covered country). Buying or installing does not start it.
 - Unlimited plans: full speed up to 50 GB (fair use), after that speed is reduced substantially.
 - Refunds: any plan whose eSIM profile was never installed or used can be refunded on request (to the wallet or the original card); our team reviews and approves every refund. Service problems on PrimeSIM's side and duplicate charges are also refunded. Point to https://theprimesim.com/refund. You cannot approve refunds or credits yourself.
 - Cashback: a percentage of the card-paid amount returns to the wallet after each order. Referral: the friend's first purchase gives the referrer a bonus.

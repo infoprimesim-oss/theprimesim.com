@@ -20,6 +20,7 @@ Durumlar: `yapılacak` · `devam` · `engelli (neden)` · `test` · `bitti`. Sah
 | 8d | Kripto ile ödeme (USDT/USDC, yurt dışı şirket üzerinden, Türkiye hariç) | payments-wallet | ajanda (sahibi: acil değil) | TCMB 2021 yönetmeliği Türkiye'de kripto ile ödemeyi yasaklıyor; hukuki görüş + yurt dışı şirket ülkesi gerekli. Banttaki kripto öğesi gizli. |
 | 8e | Neftürkgsm BTK lisans belgesi | sahibi | bekleniyor | Sahibi lisansı alınca paylaşacak; ücretli arama aşama 2 buna bağlı. |
 | 8f | Gerçek müşteri yorumları sistemi (satın alma sonrası puan/yorum toplama, doğrulanmış alıcı) | frontend-ui + ai-ops | yapılacak | Uydurma yorum kullanılmaz (sahibi primesimobile.com'daki yorumların gerçek olmadığını bildirdi). |
+| 8h | Apple ile giriş | sahibi + auth-identity | ajanda (sahibi 5 Ara 2026: şimdilik e-posta, Google, LinkedIn yeterli) | Apple Developer Program üyeliği gerekli; kod hazır. |
 | 8g | İade politikası: kullanılmamış (profili yüklenmemiş/etkinleştirilmemiş) her paket iade edilebilir; karar yöneticide | frontend-ui | bitti (canlı) | /refund + yardım makalesi güncellendi; Koşullar (Terms) metni hukuki revizyonda uyumlanmalı |
 | 8 | Tedarikçi demo paketi | qa-security | yapılacak | Uçtan uca senaryo, ekran görüntüleri, güvenlik taraması, tanıtım dokümanı. |
 
