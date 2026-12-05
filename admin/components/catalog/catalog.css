@@ -1,0 +1,95 @@
+/* Catalogue management screens (/catalog, /destinations). Class names are prefixed with "ct-". */
+.ct-kpis > .card + .card { margin-top: 0; }
+.ct-filters { display: grid; grid-template-columns: minmax(220px, 2fr) repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; align-items: end; margin-bottom: 12px; }
+.ct-filters label { margin: 0 0 4px; }
+.ct-bulk { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: #eef4fb; border: 1px solid #cfe0f3; border-radius: 8px; padding: 8px 12px; margin-bottom: 12px; }
+.ct-bulk b { margin-right: 6px; }
+.ct-table th button { all: unset; cursor: pointer; display: inline-flex; gap: 4px; align-items: center; }
+.ct-table th button:focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
+.ct-table td { vertical-align: middle; }
+.ct-table td.ct-actions { white-space: normal; text-align: right; min-width: 170px; line-height: 1.7; }
+.ct-table tr.ct-off td { color: var(--muted); }
+.ct-table tr.ct-off .ct-name b { color: var(--muted); }
+.ct-name { display: flex; align-items: center; gap: 10px; min-width: 220px; }
+.ct-name b { display: block; color: var(--ink); font-weight: 600; }
+.ct-thumb { width: 44px; height: 33px; border-radius: 6px; object-fit: cover; background: #eef1f8; border: 1px solid var(--line); flex-shrink: 0; }
+.ct-thumb.empty { display: inline-grid; place-items: center; color: #a7afc8; font-size: 10px; }
+.ct-flag { display: inline-block; width: 22px; height: 16px; border-radius: 3px; background-size: cover; background-position: center; box-shadow: 0 0 0 1px rgba(20,30,70,.12); flex-shrink: 0; vertical-align: middle; }
+.ct-flag.lg { width: 32px; height: 24px; border-radius: 4px; }
+.ct-flag.fi::before { content: none; }
+.ct-globe { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: linear-gradient(135deg, var(--sky), var(--navy)); color: #fff; font-size: 10px; font-weight: 700; flex-shrink: 0; }
+.ct-flags { display: inline-flex; gap: 3px; align-items: center; flex-wrap: wrap; }
+.ct-price-btn { all: unset; cursor: pointer; padding: 3px 6px; border-radius: 6px; border: 1px dashed transparent; font-variant-numeric: tabular-nums; }
+.ct-price-btn:hover, .ct-price-btn:focus-visible { border-color: var(--sky); background: #f2f9fd; }
+.ct-price-edit { display: inline-flex; gap: 4px; align-items: center; justify-content: flex-end; }
+.ct-price-edit input { width: 84px; padding: 5px 7px; text-align: right; }
+.ct-pager { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin-top: 12px; }
+.ct-pager .grp { display: flex; gap: 6px; align-items: center; }
+.ct-link { all: unset; cursor: pointer; color: var(--blue); font-size: 13px; }
+.ct-link:hover { text-decoration: underline; }
+.ct-link:focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; border-radius: 3px; }
+.ct-link.danger { color: var(--bad); }
+.ct-sep { color: #c5cbdc; margin: 0 6px; }
+.ct-check { width: 16px; height: 16px; cursor: pointer; }
+
+/* Drawer + modal */
+.ct-scrim { position: fixed; inset: 0; background: rgba(10,15,40,.45); z-index: 60; display: flex; }
+.ct-drawer { margin-left: auto; width: min(760px, 100vw); height: 100%; background: #fff; display: flex; flex-direction: column; box-shadow: -20px 0 60px rgba(10,15,40,.3); animation: ct-in .18s ease; }
+@keyframes ct-in { from { transform: translateX(24px); opacity: .6; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .ct-drawer { animation: none; } }
+.ct-modal-wrap { align-items: center; justify-content: center; padding: 16px; }
+.ct-modal { width: min(920px, 100%); max-height: calc(100vh - 32px); background: #fff; border-radius: 12px; display: flex; flex-direction: column; box-shadow: 0 30px 80px rgba(10,15,40,.4); }
+.ct-modal.narrow { width: min(520px, 100%); }
+.ct-head { display: flex; align-items: center; gap: 12px; padding: 14px 20px; border-bottom: 1px solid var(--line); }
+.ct-head h2 { margin: 0; flex: 1; font-size: 17px; }
+.ct-body { padding: 4px 20px 20px; overflow-y: auto; flex: 1; }
+.ct-foot { display: flex; gap: 8px; align-items: center; padding: 12px 20px; border-top: 1px solid var(--line); background: #fafbfe; flex-wrap: wrap; }
+.ct-foot .grow { flex: 1; }
+.ct-section { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 6px; }
+.ct-section:first-child { border-top: 0; margin-top: 0; }
+.ct-section > h3 { margin: 10px 0 2px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.ct-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; }
+.ct-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ct-grid .full { grid-column: 1 / -1; }
+@media (max-width: 640px) { .ct-grid, .ct-grid.three { grid-template-columns: 1fr; } }
+.ct-inline { display: flex; gap: 8px; align-items: center; }
+.ct-inline .input { flex: 1; }
+.ct-seg { display: inline-flex; border: 1px solid #d5dbe9; border-radius: 8px; overflow: hidden; }
+.ct-seg button { border: 0; background: #fff; padding: 8px 14px; cursor: pointer; font-weight: 600; color: var(--muted); border-right: 1px solid #d5dbe9; }
+.ct-seg button:last-child { border-right: 0; }
+.ct-seg button.on { background: var(--navy); color: #fff; }
+.ct-seg button:disabled { opacity: .5; cursor: not-allowed; }
+.ct-checks { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.ct-hint { font-size: 12px; color: var(--muted); margin: 4px 0 0; }
+.ct-warn { background: #fff4e5; color: var(--warn); border-radius: 8px; padding: 8px 12px; font-size: 13px; margin-top: 10px; }
+.ct-warn.bad { background: #fdecec; color: var(--bad); }
+.ct-calc { display: flex; gap: 18px; flex-wrap: wrap; background: #f6f8fc; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin-top: 12px; font-size: 13px; }
+.ct-calc b { font-variant-numeric: tabular-nums; }
+
+/* Country picker */
+.ct-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.ct-chip { display: inline-flex; align-items: center; gap: 6px; background: #eef4fb; border-radius: 99px; padding: 3px 6px 3px 8px; font-size: 12px; }
+.ct-chip button { all: unset; cursor: pointer; width: 16px; height: 16px; border-radius: 50%; display: inline-grid; place-items: center; color: var(--muted); }
+.ct-chip button:hover, .ct-chip button:focus-visible { background: #d7e3f3; color: var(--ink); }
+.ct-picklist { border: 1px solid #d5dbe9; border-radius: 8px; max-height: 220px; overflow-y: auto; margin-top: 6px; }
+.ct-pick { display: flex; align-items: center; gap: 8px; padding: 6px 10px; cursor: pointer; font-size: 13px; width: 100%; border: 0; background: #fff; text-align: left; }
+.ct-pick:hover, .ct-pick:focus-visible { background: #f2f6fc; outline: none; }
+.ct-pick.on { background: #eef4fb; font-weight: 600; }
+.ct-pick .code { margin-left: auto; color: var(--muted); font-family: ui-monospace, monospace; font-size: 11px; }
+
+/* Language tabs */
+.ct-langs { display: flex; gap: 2px; flex-wrap: wrap; border-bottom: 1px solid var(--line); margin-top: 8px; }
+.ct-langs button { border: 0; background: none; padding: 7px 10px; cursor: pointer; color: var(--muted); font-weight: 600; font-size: 13px; border-bottom: 2px solid transparent; }
+.ct-langs button.on { color: var(--navy); border-color: var(--navy); }
+.ct-langs button .dot { margin-left: 5px; width: 6px; height: 6px; vertical-align: middle; }
+
+/* Image upload */
+.ct-upload { border: 2px dashed #cfd6e8; border-radius: 10px; padding: 14px; background: #fbfcff; display: flex; gap: 14px; align-items: center; margin-top: 6px; }
+.ct-upload.over { border-color: var(--sky); background: #f0f9fe; }
+.ct-upload img, .ct-upload .ph { width: 160px; height: 100px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); background: #eef1f8; flex-shrink: 0; }
+.ct-upload .ph { display: grid; place-items: center; color: #a7afc8; font-size: 12px; text-align: center; padding: 6px; }
+.ct-upload .info { flex: 1; min-width: 0; }
+.ct-upload .info p { margin: 0 0 8px; }
+@media (max-width: 520px) { .ct-upload { flex-direction: column; align-items: stretch; } .ct-upload img, .ct-upload .ph { width: 100%; height: 140px; } }
+.ct-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.ct-num { width: 72px; padding: 5px 7px; text-align: right; }
