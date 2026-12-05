@@ -38,11 +38,13 @@ Sahip / karar verici: infoprimesim@gmail.com (platform admin). Destek adresi: su
 
 ## Yayın (deploy) yöntemi
 
-Bu ortamdan Vercel API'sine ve Supabase'e doğrudan HTTP yok; MCP araçları kullanılır.
-1. `cd web && npx next build` hatasız olmalı.
-2. Vercel MCP `create_deployment` (project `primesim-os`, target `production`): değişmeyen dosyalar `{file, sha, size}` ile, değişenler `data` ile inline. SHA'lar `sha1sum`; son yayının listesi `list_deployment_files` ile kontrol edilir (yalnızca orada olan SHA referans verilebilir).
+Kod GitHub'da: `infoprimesim-oss/theprimesim.com` (main). Bu ortamdan Vercel/Supabase'e doğrudan HTTP yok; MCP araçları kullanılır.
+1. `cd web && npx next build` hatasız olmalı; değişiklik main'e commit + `git push origin main`.
+2. Vercel MCP `create_deployment` (teamId `team_fRRAAZUgUjYjSkxP3yexXyRT`, `skipAutoDetectionConfirmation: "1"`), requestBody:
+   `{"name":"primesim-os","project":"prj_eYyddoUE2J7sdaScy2XN44A7gfha","target":"production","gitSource":{"type":"github","org":"infoprimesim-oss","repo":"theprimesim.com","ref":"main"},"projectSettings":{"rootDirectory":"web","framework":"nextjs"}}`
+   — `projectSettings.rootDirectory: "web"` HER seferinde verilmeli (yoksa `missing_pages_app` hatası).
 3. `get_deployment` READY olana kadar bekle, sonra sayfayı yerleşik tarayıcıda kontrol et.
-4. Edge function: `deploy_edge_function` (verify_jwt true). Veritabanı: `apply_migration` (DDL), `execute_sql` (veri/test).
+4. Edge function: `deploy_edge_function` (verify_jwt true). Veritabanı: `apply_migration` (DDL), `execute_sql` (veri/test). Onay gerektiren `drop` ifadelerinden kaçın (sahibi onaylamadıkça).
 
 ## Test yöntemi
 
