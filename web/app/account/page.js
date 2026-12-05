@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { supabase, money } from "../../lib/supabase";
 import SiteHeader, { SiteFooter } from "../../components/SiteHeader";
+import TierCard, { ExpiringNote } from "../../components/TierCard";
 
 export default function Account() {
   const [session, setSession] = useState(undefined);
@@ -64,8 +65,8 @@ export default function Account() {
             <h1>Your account</h1>
             <p className="note">{session.user.email}</p>
             <div className="kpis">
-              <div className="card kpi"><div className="label">Wallet balance</div><div className="value">{money(acct?.wallet_balance_usd)}</div><div className="sub"><a href="/wallet">Top up or view history →</a></div></div>
-              <div className="card kpi"><div className="label">Cashback</div><div className="value">{acct ? `${acct.cashback_pct}%` : "—"}</div><div className="sub">of every card payment, back to your wallet</div></div>
+              <div className="card kpi"><div className="label">Wallet balance</div><div className="value">{money(acct?.wallet_balance_usd)}</div><div className="sub"><a href="/wallet">Top up or view history →</a></div><ExpiringNote acct={acct} /></div>
+              {acct?.tier ? <TierCard acct={acct} /> : <div className="card kpi"><div className="label">Cashback</div><div className="value">{acct ? `${acct.cashback_pct}%` : "—"}</div><div className="sub">of every card payment, back to your wallet</div></div>}
               <div className="card kpi"><div className="label">My eSIMs</div><div className="value">{acct?.esims ?? "—"}</div><div className="sub"><a href="/esims">Install & manage →</a></div></div>
             </div>
             <div className="row2">

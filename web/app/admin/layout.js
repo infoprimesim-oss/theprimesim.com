@@ -8,6 +8,7 @@ const NAV = [
   ["/admin/support", "Destek"],
   ["/admin/import", "Veri aktar"],
   ["/admin/partners", "Partnerler ve hak ediş"],
+  ["/admin/wallet", "Cüzdan ve kampanya"],
 ];
 
 export default function AdminLayout({ children }) {
