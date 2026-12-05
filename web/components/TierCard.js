@@ -1,7 +1,7 @@
 import { money } from "../lib/supabase";
 
 const NAME = { silver: "Silver", gold: "Gold", platinum: "Platinum" };
-const COLOR = { silver: "#8a93a8", gold: "#c8961e", platinum: "#4b5f8a" };
+const COLOR = { silver: "var(--tier-silver)", gold: "var(--tier-gold)", platinum: "var(--tier-platinum)" };
 
 // Cashback tier from my_account(): tier, cashback_pct, spend_12m_usd, next_tier, next_tier_pct,
 // next_tier_min_usd, to_next_tier_usd, tier_window_months.
@@ -13,7 +13,7 @@ export default function TierCard({ acct }) {
     <div className="card kpi">
       <div className="label">Cashback tier</div>
       <div className="value" style={{ color: COLOR[acct.tier] }}>{NAME[acct.tier]} · {Number(acct.cashback_pct)}%</div>
-      <div style={{ background: "#e6e9f2", borderRadius: 6, height: 8, margin: "8px 0" }} role="progressbar"
+      <div style={{ background: "var(--track)", borderRadius: 6, height: 8, margin: "8px 0" }} role="progressbar"
         aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label="Progress to next tier">
         <div style={{ width: `${pct}%`, background: COLOR[acct.next_tier || acct.tier], height: 8, borderRadius: 6 }} />
       </div>

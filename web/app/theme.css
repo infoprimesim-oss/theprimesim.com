@@ -1,0 +1,215 @@
+/*
+ * PrimeSIM theme tokens — light ("gündüz") and dark ("gece").
+ *
+ * Loaded from globals.css (@import), so every page has it. The active theme is the
+ * data-theme="light|dark" attribute on <html>, set before first paint by <ThemeScript /> and
+ * changed by <ThemeToggle /> (components/ThemeToggle.js). No attribute = light.
+ *
+ * Writing CSS for a new feature? Use these variables instead of hex values:
+ *   page / band / card surfaces   --bg  --bg-alt  --card  --card-alt  --border
+ *   text                          --fg  --fg-strong (headings, figures)  --muted  --link
+ *   brand fills (white text on    --brand  --brand-strong  --rose        (re-tuned for dark, white stays >= 4.5:1)
+ *   top) and accents              --accent                               (borders, glows, icons — not under white text)
+ *   status text                   --success  --warning  --danger         (+ *-bg / *-border below)
+ *   forms                         --input-bg  --input-fg  --input-border  outline: 2px solid var(--focus-ring)
+ *   elevation                     box-shadow: var(--shadow)   or   0 6px 18px rgb(var(--shadow-rgb) / .2)
+ * Brand-coloured TEXT on a surface is --link (or --fg-strong), never --brand: --brand is a fill.
+ */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg: #f6f8fc;
+  --bg-alt: #ffffff;
+  --card: #ffffff;
+  --card-alt: #f0f3fa;
+  --border: #e3e7f1;
+
+  /* Text */
+  --fg: #1b2140;
+  --fg-strong: #262f5e;
+  --muted: #5d6585;
+  --link: #22609a;
+
+  /* Brand */
+  --brand: #22609a;
+  --brand-strong: #262f5e;
+  --accent: #1fa8dc;
+  --rose: #b4566a;
+
+  /* Status (text colours) */
+  --success: #1f8a5b;
+  --warning: #a35a00;
+  --danger: #c2413b;
+
+  /* Forms, focus, elevation */
+  --input-bg: #ffffff;
+  --input-fg: #000000;
+  --focus-ring: #1fa8dc;
+  --shadow: 0 8px 24px rgba(27, 33, 64, .12);
+
+  /* ── Extended tokens (used by globals.css) ── */
+  --brand-navy: #262f5e;              /* the brand navy itself, same in both themes (brand panels, art) */
+  --panel-shade: transparent;         /* layer that deepens the navy brand panels (hero, ticker) at night */
+  --on-brand-muted: #b9c4e6;          /* secondary text on a --brand-strong fill */
+  --border-strong: #c9d6ec;
+  --input-border: #e3e7f1;
+  --btn-secondary-bg: #ffffff;
+  --btn-secondary-border: #e3e7f1;
+  --shadow-rgb: 38 47 94;
+  --flag-ring: rgba(38, 47, 94, .12);
+  --track: #e6e9f2;                   /* progress-bar groove */
+
+  /* tinted surfaces */
+  --tint: #eef4fb;
+  --tint-hover: #dfeaf7;
+  --tint-soft: #f3f7fd;
+  --tint-accent: #e8f5fb;
+  --success-bg: #e7f6ee;
+  --success-soft: #f3fbf6;
+  --success-border: #bfe5cf;
+  --warning-bg: #fff4e5;
+  --danger-bg: #fdecec;
+  --danger-soft: #fff8f7;
+  --danger-border: #f3c2bf;
+  --danger-strong: #7c2723;           /* text on --danger-bg */
+  --rose-bg: #f7eaed;
+  --rose-fg: #8e3e50;
+
+  /* component one-offs */
+  --note-bg: #eaf7fd;                 /* help article: tip */
+  --note-fg: #145f86;
+  --note-warn-bg: #fbeff2;            /* help article: caution */
+  --note-warn-fg: #8e3a4d;
+  --review-border: #cfe3f3;
+  --review-rejected-border: #f1d0ce;
+  --star-empty: #c9cfdf;
+  --tier-silver: #8a93a8;
+  --tier-gold: #c8961e;
+  --tier-platinum: #4b5f8a;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Surfaces — deep navy, never pure black */
+  --bg: #0b1022;
+  --bg-alt: #0f152c;
+  --card: #131a36;
+  --card-alt: #1a2346;
+  --border: #26305a;
+
+  /* Text */
+  --fg: #e4e9f7;
+  --fg-strong: #f6f8ff;
+  --muted: #a4aeca;
+  --link: #74c3f3;
+
+  /* Brand — fills are lifted so they stand out on navy and still carry white text at >= 4.5:1 */
+  --brand: #2a78c0;
+  --brand-strong: #276db0;
+  --accent: #1fa8dc;
+  --rose: #b4566a;
+
+  /* Status (text colours) */
+  --success: #4cd19a;
+  --warning: #f1b455;
+  --danger: #ff8f88;
+
+  /* Forms, focus, elevation */
+  --input-bg: #0e1430;
+  --input-fg: #f1f4fc;
+  --focus-ring: #5cc4f0;
+  --shadow: 0 12px 32px rgba(0, 0, 0, .5);
+
+  /* ── Extended tokens ── */
+  --panel-shade: rgba(8, 11, 28, .45);
+  --on-brand-muted: #eef3ff;
+  --border-strong: #3a4780;
+  --input-border: #323d70;
+  --btn-secondary-bg: #1a2346;
+  --btn-secondary-border: #323d70;
+  --shadow-rgb: 0 0 0;
+  --flag-ring: rgba(255, 255, 255, .18);
+  --track: #26305a;
+
+  --tint: #1a2c55;
+  --tint-hover: #223868;
+  --tint-soft: #182448;
+  --tint-accent: #12304f;
+  --success-bg: #0f3829;
+  --success-soft: #0e2a27;
+  --success-border: #1f6b4e;
+  --warning-bg: #3b2a0c;
+  --danger-bg: #42181d;
+  --danger-soft: #2b1522;
+  --danger-border: #7d3036;
+  --danger-strong: #ffb8b2;
+  --rose-bg: #3b1b2b;
+  --rose-fg: #f2a7b8;
+
+  --note-bg: #102c49;
+  --note-fg: #86d3f7;
+  --note-warn-bg: #341a2c;
+  --note-warn-fg: #f2a7b8;
+  --review-border: #2a4c7c;
+  --review-rejected-border: #5f2a35;
+  --star-empty: #56639a;
+  --tier-silver: #b3bccf;
+  --tier-gold: #e3b341;
+  --tier-platinum: #9db3ea;
+}
+
+/* The navy panel shade fades with the rest of the page where @property is supported. */
+@property --panel-shade { syntax: "<color>"; inherits: true; initial-value: transparent; }
+
+/* ── Theme switch: a short cross-fade, only while ThemeToggle is switching, never for reduced motion ── */
+@media (prefers-reduced-motion: no-preference) {
+  html.theme-switching,
+  html.theme-switching *,
+  html.theme-switching *::before,
+  html.theme-switching *::after {
+    transition: background-color .24s ease, border-color .24s ease, color .24s ease, fill .24s ease, stroke .24s ease,
+      box-shadow .24s ease, outline-color .24s ease, --panel-shade .24s ease !important;
+  }
+}
+
+/* ── Theme toggle button (components/ThemeToggle.js) ── */
+.theme-toggle { display: inline-grid; place-items: center; flex: none; width: 32px; height: 32px; padding: 0; border-radius: 50%;
+  border: 1px solid var(--border); background: transparent; color: var(--muted); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.theme-toggle:hover { background: var(--card-alt); color: var(--fg-strong); }
+.theme-toggle:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+.theme-toggle svg { display: none; width: 18px; height: 18px; }
+/* The icon follows the stored choice on <html>, so it is right from the first paint (no hydration flash). */
+html:not([data-theme-pref]) .theme-toggle .theme-icon-system,
+html[data-theme-pref="system"] .theme-toggle .theme-icon-system,
+html[data-theme-pref="light"] .theme-toggle .theme-icon-light,
+html[data-theme-pref="dark"] .theme-toggle .theme-icon-dark { display: block; }
+/* On the navy brand panels (home hero navigation, help hero): className="on-dark", or automatic inside them. */
+.theme-toggle.on-dark, .hero .theme-toggle, .help-hero .theme-toggle { border-color: rgba(255, 255, 255, .35); color: #dbe6f7; }
+.theme-toggle.on-dark:hover, .hero .theme-toggle:hover, .help-hero .theme-toggle:hover { background: rgba(255, 255, 255, .12); color: #fff; }
+.theme-toggle.on-dark:focus-visible, .hero .theme-toggle:focus-visible, .help-hero .theme-toggle:focus-visible { outline-color: #fff; }
+.theme-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ── Night-only adjustments (things that are additions, not colour swaps) ── */
+/* Logo: the wordmark is navy, so it sits on a small light pill. */
+[data-theme="dark"] .brand.dark img { background: #f4f7fd; padding: 3px; border-radius: 9px; }
+/* QR codes stay dark-on-white with a white quiet zone around them, so they scan from a dark screen. */
+[data-theme="dark"] .esim-body img,
+[data-theme="dark"] .call-qr { background: #fff; border-color: #fff; padding: 10px; }
+/* Fields and the sign-in button on the navy hero panels: glass instead of white. */
+[data-theme="dark"] .search .input,
+[data-theme="dark"] .help-search .input { background: rgba(255, 255, 255, .09); color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .22); }
+[data-theme="dark"] .search .input::placeholder,
+[data-theme="dark"] .help-search .input::placeholder { color: rgba(255, 255, 255, .66); opacity: 1; }
+[data-theme="dark"] .help-search svg { color: rgba(255, 255, 255, .7); }
+[data-theme="dark"] .hero .btn.secondary { background: rgba(255, 255, 255, .1); border-color: rgba(255, 255, 255, .3); color: #fff; }
+[data-theme="dark"] .hero .btn.secondary:hover { background: rgba(255, 255, 255, .18); }
+[data-theme="dark"] .input::placeholder { color: #8d98bb; opacity: 1; }
+/* Apple's button stays black; the outline keeps its shape visible on navy (Apple's "black with outline" style). */
+[data-theme="dark"] .social-btn.apple { border-color: rgba(255, 255, 255, .38); }
+/* Floating menu and phone mock-up: lifted off the card they sit on. */
+[data-theme="dark"] .call-more[open] > div { background: var(--card-alt); }
+[data-theme="dark"] .home-phone { outline: 1px solid rgba(255, 255, 255, .14); }

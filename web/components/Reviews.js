@@ -55,7 +55,7 @@ export function ReviewCard({ review: r, lang = "en" }) {
       <header className="review-card-head">
         <Stars value={r.rating} label={t.card.stars(r.rating)} />
         <span className="review-verified">
-          <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M8 1.5l1.7 1.3 2.1-.1.7 2 1.7 1.2-.6 2 .6 2.1-1.7 1.2-.7 2-2.1-.1L8 14.5l-1.7-1.3-2.1.1-.7-2L1.8 10l.6-2.1-.6-2L3.5 4.7l.7-2 2.1.1z" fill="currentColor" /><path d="M5.4 8.2l1.8 1.8 3.5-3.6" fill="none" stroke="#fff" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
+          <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M8 1.5l1.7 1.3 2.1-.1.7 2 1.7 1.2-.6 2 .6 2.1-1.7 1.2-.7 2-2.1-.1L8 14.5l-1.7-1.3-2.1.1-.7-2L1.8 10l.6-2.1-.6-2L3.5 4.7l.7-2 2.1.1z" fill="currentColor" /><path d="M5.4 8.2l1.8 1.8 3.5-3.6" fill="none" stroke="var(--card)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
           {t.card.verified}
         </span>
       </header>
