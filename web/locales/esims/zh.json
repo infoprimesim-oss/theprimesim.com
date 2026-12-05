@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "我的 eSIM"
+  },
+  "page": {
+    "title": "我的 eSIM",
+    "empty": "暂无 eSIM。",
+    "browse": "浏览套餐"
+  },
+  "card": {
+    "iccid": "eSIM · ICCID {iccid}",
+    "test": "测试 eSIM——在测试模式下签发，无法连接网络。",
+    "qrAlt": "eSIM 二维码",
+    "installIos": "安装到 iPhone（一键安装）",
+    "step1": "连接 Wi-Fi。",
+    "step2": "<b>iPhone：</b>轻点上方按钮，或前往 设置 › 蜂窝网络 › 添加 eSIM › 使用二维码。",
+    "step3": "<b>Android：</b>设置 › 网络和互联网 › SIM 卡 › 添加 eSIM，然后扫描二维码。",
+    "step4": "抵达后：开启此号码用于移动数据，并为其打开<b>数据漫游</b>。",
+    "showManual": "显示手动安装信息",
+    "hideManual": "隐藏手动安装信息",
+    "smdp": "SM-DP+ 地址",
+    "activation": "激活码"
+  },
+  "status": {
+    "pending": "待处理",
+    "issued": "可安装",
+    "released": "可安装",
+    "installed": "已安装",
+    "active": "使用中",
+    "inactive": "未启用",
+    "suspended": "已暂停",
+    "depleted": "流量已用完",
+    "expired": "已过期",
+    "cancelled": "已取消"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "PrimeSIM — Une eSIM. Plus de 200 destinations. Fini les frais d'itinérance.",
+    "description": "Forfaits de données eSIM instantanés pour plus de 200 destinations. Fini les frais d'itinérance. Paiement sécurisé par Stripe, livraison immédiate par QR code, portefeuille cashback et assistance IA 24 h/24, 7 j/7. Plateforme de connectivité pour compagnies aériennes, banques et marques de voyage.",
+    "ogTitle": "PrimeSIM — Le futur de la connexion",
+    "ogDescription": "Une eSIM. Plus de 200 destinations. Fini les frais d'itinérance.",
+    "keywords": "eSIM de voyage, forfait de données, itinérance, internet mobile à l'étranger"
+  },
+  "nav": {
+    "main": "Menu principal",
+    "plans": "Forfaits",
+    "business": "Entreprises",
+    "help": "Aide",
+    "signIn": "Connexion",
+    "profile": "Votre profil",
+    "esims": "Mes eSIM",
+    "wallet": "Portefeuille",
+    "calls": "Appels",
+    "account": "Compte",
+    "signOut": "Se déconnecter"
+  },
+  "lang": {
+    "label": "Langue"
+  },
+  "footer": {
+    "tagline": "Le futur de la connexion",
+    "terms": "Conditions",
+    "privacy": "Confidentialité",
+    "refund": "Politique de remboursement",
+    "help": "Centre d'aide",
+    "support": "Assistance"
+  },
+  "ui": {
+    "loading": "Chargement…",
+    "breadcrumb": "Fil d'Ariane"
+  },
+  "regions": {
+    "europe": "Europe",
+    "asia": "Asie",
+    "balkans": "Balkans",
+    "middleEast": "Moyen-Orient",
+    "caribbean": "Caraïbes",
+    "northAmerica": "Amérique du Nord",
+    "southAmerica": "Amérique du Sud",
+    "oceania": "Océanie",
+    "africa": "Afrique",
+    "global": "Monde"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "text": "La page que vous cherchez n'existe pas ou a été déplacée.",
+    "home": "Retour à l'accueil"
+  },
+  "error": {
+    "title": "Une erreur s'est produite",
+    "text": "Veuillez réessayer. Si le problème persiste, contactez notre équipe d'assistance.",
+    "retry": "Réessayer",
+    "generic": "Une erreur s'est produite. Veuillez réessayer.",
+    "rateLimit": "Trop de tentatives. Patientez une minute puis réessayez.",
+    "network": "Problème de connexion. Vérifiez votre accès à internet puis réessayez.",
+    "session": "Votre session a expiré. Veuillez vous reconnecter."
+  },
+  "ticker": {
+    "pause": "Mettre le bandeau en pause",
+    "play": "Relancer le bandeau"
+  }
+}

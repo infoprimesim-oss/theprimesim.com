@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Cüzdan"
+  },
+  "page": {
+    "title": "Cüzdan",
+    "balance": "Bakiye",
+    "balanceSub": "Ödeme sırasında otomatik kullanılır. Kartla yaptığınız ödemelerden {pct} cashback kazanırsınız.",
+    "topupTitle": "Bakiye yükle",
+    "amountLabel": "Tutar (USD, 5–500)",
+    "redirecting": "Yönlendiriliyor…",
+    "topupBtn": "{amount} yükle",
+    "topupOk": "Yükleme alındı. Teşekkürler!",
+    "toppedUp": "Cüzdana bakiye yüklendi.",
+    "history": "Geçmiş",
+    "noTx": "Henüz işlem yok."
+  },
+  "cols": {
+    "date": "Tarih",
+    "type": "Tür",
+    "amount": "Tutar"
+  },
+  "kind": {
+    "topup": "Bakiye yükleme",
+    "purchase": "eSIM satın alma",
+    "cashback": "Cashback",
+    "cashbackReversed": "Cashback geri alındı",
+    "refund": "İade",
+    "referral": "Davet bonusu",
+    "adjustment": "Düzeltme",
+    "expiry": "Süresi dolan kredi"
+  },
+  "tier": {
+    "label": "Cashback kademesi",
+    "progress": "Sonraki kademeye ilerleme",
+    "next": "{tier} kademesine ulaşmak için {amount} daha harcayın ({pct} cashback).",
+    "top": "En yüksek kademedesiniz.",
+    "spent_one": "Son 1 ayda {amount} harcadınız.",
+    "spent_other": "Son {count} ayda {amount} harcadınız."
+  },
+  "expiring": {
+    "line": "{amount} cashback {date} tarihinde sona eriyor",
+    "note_one": "Cashback ve davet kredisi önce kullanılır ve kazanıldıktan {count} gün sonra sona erer. Yüklediğiniz bakiye hiçbir zaman sona ermez.",
+    "note_other": "Cashback ve davet kredisi önce kullanılır ve kazanıldıktan {count} gün sonra sona erer. Yüklediğiniz bakiye hiçbir zaman sona ermez."
+  }
+}

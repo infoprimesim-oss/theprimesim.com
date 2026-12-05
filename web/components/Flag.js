@@ -9,10 +9,11 @@ export { destinationToCode, destinationOf } from "../lib/flags";
  *  - coverage "region":  overlapping trio of the first 3 member flags + "+N" badge
  *  - coverage "global":  brand globe
  *  - unknown / no flag:  neutral globe
- * Props: name (plan or destination name), coverage, countries (ISO alpha-2 array), size ("sm" | "md" | "lg").
+ * Props: name (plan or destination name), coverage, countries (ISO alpha-2 array), size ("sm" | "md" | "lg"),
+ * label (optional accessible name in the page language, e.g. destinationLabel() from lib/plan-names.js).
  * When coverage/countries are missing (eSIM rows) they are derived from the name.
  */
-export default function Flag({ name, coverage, countries, size = "md", className = "" }) {
+export default function Flag({ name, coverage, countries, size = "md", className = "", label: labelProp }) {
   const dest = destinationOf(name) || "Destination";
   const codes = (Array.isArray(countries) ? countries : []).map((c) => String(c).toUpperCase()).filter(hasFlag);
   const derived = destinationToCode(name);
@@ -44,6 +45,7 @@ export default function Flag({ name, coverage, countries, size = "md", className
     } else content = <Globe />;
   }
 
+  if (labelProp) label = labelProp;
   return (
     <span className={`flag flag-${size} ${className}`.trim()} role="img" aria-label={label} title={label}>
       {content}

@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "结算"
+  },
+  "page": {
+    "notFound": "未找到该套餐",
+    "backToPlans": "返回套餐列表",
+    "allPlans": "全部套餐"
+  },
+  "coverage": {
+    "country": "本地套餐",
+    "global": "全球套餐",
+    "region": "区域套餐"
+  },
+  "facts": {
+    "data": "流量",
+    "validity": "有效期",
+    "network": "网络"
+  },
+  "info": {
+    "fairUse": "公平使用：{gb} 以内全速，之后降速。",
+    "covers_one": "覆盖 {count} 个目的地：{list}",
+    "covers_other": "覆盖 {count} 个目的地：{list}"
+  },
+  "before": {
+    "title": "购买前须知",
+    "i1": "您的手机必须支持 eSIM 且没有运营商锁。",
+    "i2": "有效期从套餐在覆盖目的地首次联网时开始计算。",
+    "i3": "仅含流量——通话和短信请继续使用您自己的 SIM 卡。"
+  },
+  "summary": {
+    "title": "订单摘要",
+    "promo": "优惠码 {code}",
+    "useWallet": "使用钱包（{amount}）",
+    "payByCard": "银行卡支付"
+  },
+  "promo": {
+    "label": "优惠码",
+    "apply": "使用",
+    "checking": "验证中…",
+    "appliedCashback": "优惠码已生效：额外返现 +{pct}。",
+    "appliedDiscount": "优惠码已生效：−{amount}。"
+  },
+  "promoErr": {
+    "promo_invalid": "该优惠码不存在。",
+    "promo_inactive": "该优惠码已停用。",
+    "promo_not_started": "该优惠码尚未生效。",
+    "promo_expired": "该优惠码已过期。",
+    "promo_min_order": "该套餐未达到优惠码的最低订单金额。",
+    "promo_exhausted": "该优惠码已被用完。",
+    "promo_already_used": "您已使用过该优惠码。",
+    "promo_unavailable": "此订单无法使用优惠码。"
+  },
+  "pay": {
+    "earn": "您将获得 {amount} 返现（{pct}），存入钱包。",
+    "earnTier": "您将获得 {amount} 返现（{pct}，{tier} 等级），存入钱包。",
+    "agree": "我同意<a>服务条款</a>和<r>退款政策</r>。",
+    "processing": "处理中…",
+    "pay": "支付 {amount}",
+    "getEsim": "获取我的 eSIM",
+    "secure": "由 Stripe 提供安全支付。测试模式：卡号 4242 4242 4242 4242，任意未来日期，任意 CVC。"
+  }
+}

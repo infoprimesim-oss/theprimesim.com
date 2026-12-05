@@ -1,0 +1,42 @@
+{
+  "home": {
+    "title": "Gezginler ne diyor?",
+    "intro": "Doğrulanmış PrimeSIM müşterilerinden gerçek yorumlar — olumlu ve olumsuz. Her yorum tamamlanmış bir siparişe aittir.",
+    "outOf": "/ 5",
+    "count_one": "{count} doğrulanmış yorum",
+    "count_other": "{count} doğrulanmış yorum",
+    "label": "Müşteri yorumları",
+    "pause": "Yorum bandını durdur",
+    "play": "Yorum bandını oynat"
+  },
+  "card": {
+    "verified": "Doğrulanmış satın alma",
+    "anonymous": "Anonim gezgin",
+    "stars": "5 üzerinden {n} yıldız"
+  },
+  "prompt": {
+    "title": "Seyahatinizdeki bağlantı nasıldı?",
+    "intro": "eSIM'inizi puanlayın. Yorumunuz ekibimizin kısa kontrolünden sonra yayımlanır — olumlu ya da olumsuz.",
+    "rating": "Puanınız",
+    "titleLabel": "Başlık (isteğe bağlı)",
+    "titlePh": "ör. İner inmez çalıştı",
+    "bodyLabel": "Yorumunuz (isteğe bağlı)",
+    "bodyPh": "Kapsama, hız, kurulum, destek… Lütfen telefon numarası, e-posta veya bağlantı eklemeyin.",
+    "anonymous": "“Anonim gezgin” olarak paylaş",
+    "submit": "Yorumu gönder",
+    "sending": "Gönderiliyor…",
+    "later": "Şimdi değil",
+    "pickRating": "Lütfen 1–5 arası yıldız seçin.",
+    "thanks": "Teşekkürler! Yorumunuz kontrol edildikten sonra yayımlanacak.",
+    "pending": "Yorumunuz kontrol için bekliyor.",
+    "published": "Yorumunuz yayımlandı. Teşekkürler!",
+    "rejected": "Yorumunuz yayımlanmadı.",
+    "reason": "Gerekçe",
+    "edit": "Düzenle",
+    "error": "Yorumunuz gönderilemedi. Lütfen tekrar deneyin.",
+    "order": "Sipariş {no}",
+    "star_one": "{count} yıldız",
+    "star_other": "{count} yıldız",
+    "shownAs": "“{name}” olarak görünür"
+  }
+}

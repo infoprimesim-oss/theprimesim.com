@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Compte"
+  },
+  "signin": {
+    "title": "Connectez-vous à PrimeSIM",
+    "newHere": "Nouveau ici ? La connexion crée votre compte.",
+    "noPassword": "Pas besoin de mot de passe — nous vous envoyons un lien de connexion sécurisé par e-mail.",
+    "email": "E-mail",
+    "send": "Envoyer le lien de connexion",
+    "sent": "Nous avons envoyé un lien de connexion à {email}. Ouvrez-le sur cet appareil.",
+    "agree": "En continuant, vous acceptez les <a>Conditions</a> et la <p>Politique de confidentialité</p>."
+  },
+  "social": {
+    "cta": "Continuer avec {name}",
+    "notEnabled": "Cette option de connexion est en cours d'activation — utilisez l'e-mail pour l'instant.",
+    "cancelled": "La connexion a été annulée. Vous pouvez réessayer ou utiliser l'e-mail.",
+    "failed": "Impossible de vous connecter avec cette option. Réessayez ou utilisez l'e-mail.",
+    "or": "ou"
+  },
+  "page": {
+    "title": "Votre compte",
+    "walletBalance": "Solde du portefeuille",
+    "walletLink": "Recharger ou voir l'historique",
+    "cashback": "Cashback",
+    "cashbackSub": "de chaque paiement par carte, reversé sur votre portefeuille",
+    "esims": "Mes eSIM",
+    "esimsLink": "Installer et gérer",
+    "signOut": "Se déconnecter"
+  },
+  "invite": {
+    "title": "Invitez des amis, gagnez {amount}",
+    "text": "Lorsqu'un ami effectue son premier achat avec votre lien, {amount} arrivent sur votre portefeuille.",
+    "copy": "Copier le lien",
+    "copied": "Copié"
+  },
+  "referral": {
+    "title": "Vous avez un code de parrainage ?",
+    "text": "Appliquez-le avant votre premier achat.",
+    "placeholder": "ex. C348AF05",
+    "apply": "Appliquer",
+    "applied": "Code de parrainage appliqué."
+  }
+}

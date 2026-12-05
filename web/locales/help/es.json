@@ -1,0 +1,49 @@
+{
+  "ui": {
+    "title": "Centro de ayuda",
+    "metaDesc": "Qué es una eSIM, cómo comprarla, cómo instalarla en iPhone y Android y cómo funcionan el monedero y el cashback. Artículos de ayuda de PrimeSIM.",
+    "intro": "Todo lo que necesitas para comprar, instalar y usar tu eSIM.",
+    "search": "Buscar en los artículos de ayuda",
+    "searchPlaceholder": "p. ej. instalar en iPhone, cashback, sin internet",
+    "noResults": "Sin resultados. Prueba con otra palabra o escribe a nuestro equipo de soporte.",
+    "stillNeed": "¿Aún necesitas ayuda?",
+    "stillNeedText": "Nuestro asistente de soporte con IA, disponible 24/7, puede ver tus pedidos y responder al momento, y pasa la conversación a una persona de nuestro equipo siempre que hace falta.",
+    "contact": "Hablar con soporte",
+    "emailUs": "Escríbenos",
+    "back": "Centro de ayuda",
+    "related": "Artículos relacionados",
+    "tip": "Consejo",
+    "warn": "Atención",
+    "stepsLabel": "Pasos",
+    "results_one": "{count} resultado",
+    "results_other": "{count} resultados",
+    "articles_one": "{count} artículo",
+    "articles_other": "{count} artículos"
+  },
+  "categories": {
+    "basics": {
+      "title": "Conceptos básicos de eSIM",
+      "desc": "Qué es una eSIM y qué teléfonos la admiten"
+    },
+    "buying": {
+      "title": "Compra y reembolsos",
+      "desc": "Elegir un plan, pago, códigos promocionales, reembolsos"
+    },
+    "setup": {
+      "title": "Instalación y activación",
+      "desc": "Instalación paso a paso en iPhone y Android"
+    },
+    "usage": {
+      "title": "Uso y solución de problemas",
+      "desc": "Itinerancia de datos, APN, validez del plan"
+    },
+    "wallet": {
+      "title": "Monedero y recompensas",
+      "desc": "Cashback, niveles, bono por invitación"
+    },
+    "account": {
+      "title": "Cuenta y soporte",
+      "desc": "Opciones de acceso y cómo contactarnos"
+    }
+  }
+}

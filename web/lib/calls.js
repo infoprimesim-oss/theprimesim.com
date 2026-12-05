@@ -9,26 +9,20 @@ export const STUN_FALLBACK = [{ urls: ["stun:stun.cloudflare.com:3478"] }];
 const TERMINAL = ["declined", "missed", "ended", "failed", "blocked"];
 
 // ───────── friendly errors ─────────
-const ERRORS = {
-  calling_unavailable_region: "Calling is not available in your current country because of local regulations (for example, the United Arab Emirates).",
-  calling_disabled: "Calling is temporarily unavailable. Please try again later.",
-  rate_limited: "You have started too many calls in the last hour. Please wait a while and try again.",
-  busy: "This person is on another call. Try again in a moment.",
-  unavailable: "This person can't be called right now.",
-  user_not_found: "No PrimeSIM user with that handle.",
-  handle_required: "Choose your PrimeSIM handle first.",
-  handle_taken: "That handle is already taken.",
-  handle_reserved: "That handle is reserved. Please choose another.",
-  invalid_handle: "Handles are 3–20 characters: lowercase letters, numbers, dot and underscore.",
-  cannot_call_self: "You can't call yourself.",
-  cannot_add_self: "That's your own handle.",
-  not_authenticated: "Please sign in again.",
-  call_not_found: "This call is no longer available.",
-};
-export function callError(e) {
+// Error codes raised by the database, the edge function or this module. The texts live in
+// web/locales/calls/<lang>.json under errors.<code> (12 languages). More specific codes first.
+const ERROR_KEYS = [
+  "calling_unavailable_region", "calling_disabled", "rate_limited", "camera_unavailable", "media_unsupported",
+  "mic_blocked", "mic_failed", "channel_failed", "connection_lost", "already_on_call", "call_ended",
+  "user_not_found", "handle_required", "handle_taken", "handle_reserved", "invalid_handle", "cannot_call_self",
+  "cannot_add_self", "not_authenticated", "call_not_found", "busy", "unavailable",
+];
+/** callError(e, t) → message in the page language; `t` = useT("calls"). Without t the code is returned. */
+export function callError(e, t) {
   const m = typeof e === "string" ? e : e?.message || String(e);
-  const key = Object.keys(ERRORS).find((k) => m.includes(k));
-  return key ? ERRORS[key] : m;
+  const key = ERROR_KEYS.find((k) => m.includes(k));
+  if (!key) return m;
+  return t ? t(`errors.${key}`) : key;
 }
 
 export async function rpc(name, args) {
@@ -77,7 +71,7 @@ export async function getCallConfig(force = false) {
 
 // ───────── media ─────────
 export async function getMedia(video) {
-  if (!navigator.mediaDevices?.getUserMedia) throw new Error("This browser does not support calls. Try a recent Chrome, Safari, Edge or Firefox over HTTPS.");
+  if (!navigator.mediaDevices?.getUserMedia) throw new Error("media_unsupported");
   try {
     return await navigator.mediaDevices.getUserMedia({
       audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
@@ -88,7 +82,7 @@ export async function getMedia(video) {
       // camera busy/denied: fall back to voice
       try { return await navigator.mediaDevices.getUserMedia({ audio: true, video: false }); } catch {}
     }
-    throw new Error(e?.name === "NotAllowedError" ? "Microphone access was blocked. Allow it in your browser's site settings and try again." : `Could not access microphone: ${e?.message || e}`);
+    throw new Error(e?.name === "NotAllowedError" ? "mic_blocked" : "mic_failed");
   }
 }
 
@@ -199,7 +193,7 @@ export class CallEngine {
           const hello = this.every(() => { if (this.pc) { clearInterval(hello); this.timers.delete(hello); } else this.send({ type: "hello", ack: false }); }, 2000);
           rpc("call_status", { p_session: this.id }).then((st) => this.onState(st)).catch(() => {});
         } else if ((status === "CHANNEL_ERROR" || status === "TIMED_OUT") && !this.pc) {
-          this.hangup("failed", "Could not open the call channel.");
+          this.hangup("failed", "channel_failed");
         }
       });
     if (this.s.role === "caller") {
@@ -258,11 +252,11 @@ export class CallEngine {
 
   tryRestart() {
     if (this.done) return;
-    if (this.restarted) { this.hangup("failed", "Connection lost."); return; }
+    if (this.restarted) { this.hangup("failed", "connection_lost"); return; }
     this.restarted = true;
     this.state = "reconnecting"; this.emit();
     try { this.pc.restartIce(); } catch {}
-    this.later(() => { if (!this.done && this.pc?.connectionState !== "connected") this.hangup("failed", "Connection lost."); }, 15000);
+    this.later(() => { if (!this.done && this.pc?.connectionState !== "connected") this.hangup("failed", "connection_lost"); }, 15000);
   }
 
   async onSignal(msg) {
@@ -314,7 +308,7 @@ export class CallEngine {
     try {
       const v = await navigator.mediaDevices.getUserMedia({ video: { width: { ideal: 1280 }, height: { ideal: 720 }, facingMode: "user" } });
       track = v.getVideoTracks()[0];
-    } catch (e) { throw new Error("Camera unavailable: " + (e?.message || e)); }
+    } catch { throw new Error("camera_unavailable"); }
     this.local.addTrack(track);
     const idle = this.videoSender || this.pc?.getTransceivers().find((t) => t.receiver.track?.kind === "video" && !t.sender.track && t.currentDirection !== "stopped")?.sender;
     if (idle) {
@@ -355,9 +349,10 @@ export const fmtDuration = (s) => {
   return (h ? h + ":" + String(m).padStart(2, "0") : m) + ":" + String(r).padStart(2, "0");
 };
 
-export const END_TEXT = {
-  hangup: "Call ended", remote_hangup: "Call ended", ended: "Call ended", declined: "Call declined",
-  no_answer: "No answer", missed: "No answer", cancelled: "Call cancelled", failed: "Call failed",
-  busy: "Busy", blocked: "Call ended", superseded: "Call ended", timeout: "Call ended",
-  callee_region_blocked: "Calling isn't available in the other person's country",
+// End reason → key under end.* in web/locales/calls/<lang>.json.
+export const END_KEY = {
+  hangup: "ended", remote_hangup: "ended", ended: "ended", declined: "declined",
+  no_answer: "noAnswer", missed: "noAnswer", cancelled: "cancelled", failed: "failed",
+  busy: "busy", blocked: "ended", superseded: "ended", timeout: "ended",
+  callee_region_blocked: "calleeRegion",
 };

@@ -1,30 +1,37 @@
 import SiteHeader, { SiteFooter } from "../../components/SiteHeader";
+import LegalNote from "../../components/LegalNote";
+import { getLang, getT, pageMetadata } from "../../lib/i18n-server";
+import { formatDate, localePath } from "../../lib/i18n-core";
 
-export const metadata = { title: "Refund Policy — PrimeSIM" };
+export const generateMetadata = () => pageMetadata({ ns: "legal", path: "/refund", titleKey: "meta.refund" });
 
-export default function Refund() {
+const UPDATED = "2026-12-05";
+const bold = (text, i) => <b key={i}>{text}</b>;
+
+export default async function Refund() {
+  const lang = await getLang();
+  const t = await getT("legal", lang);
+  // Body: English (binding) or Turkish; other languages show the English body with translated headings.
+  const own = t.has("refundBody.intro");
+  const body = own ? {} : { lang: "en", dir: "ltr" };
+  const B = (key, tags) => t.rich(`refundBody.${key}`, null, tags);
   return (
     <>
       <SiteHeader />
       <main className="page legal">
-        <h1>Refund Policy</h1>
-        <p className="note">Last updated: 5 December 2026 (unused-eSIM refunds) · Part of the <a href="/terms">Terms &amp; Conditions</a> (article 5.4)</p>
-        <p>eSIM plans are digital services delivered instantly. Customer satisfaction comes first: <b>any plan whose eSIM profile has not been installed or used can be refunded on request.</b> Each request is reviewed and approved by our team.</p>
-        <h2>When you are entitled to a remedy</h2>
-        <ul>
-          <li><b>Unused eSIM</b> — the eSIM profile was never installed on a device and no data was used. Full refund to your PrimeSIM wallet or to the original card, after review by our team.</li>
-          <li><b>We could not deliver the service through our fault</b> — for example the eSIM could not be installed on a compatible, unlocked device, or there is no network service in a covered destination, and our support team could not fix it. You receive credit to your PrimeSIM wallet for the affected plan, or a replacement eSIM.</li>
-          <li><b>Duplicate or erroneous charge</b> — refunded to the original payment method.</li>
-          <li><b>Contract terminated by you for cause</b> (Terms, article 7.5) — refund in proportion to the part of the service you could not use.</li>
-        </ul>
-        <h2>Not covered</h2>
-        <ul>
-          <li>Devices that are not eSIM-compatible or are carrier-locked.</li>
-          <li>Deleting or removing an installed eSIM.</li>
-          <li>Speed reduction after the fair-use limit on unlimited plans (full speed up to 50 GB).</li>
-        </ul>
-        <h2>How to ask</h2>
-        <p>Open a conversation on our <a href="/support">help page</a> or write to <a href="mailto:support@primesimobile.com">support@primesimobile.com</a> with your order number. For an unused eSIM, ask before the plan's validity ends. We answer within 2 business days. Cashback earned on a refunded order is deducted from the amount credited.</p>
+        <h1>{t("refund.title")}</h1>
+        <p className="note">{t("refund.updated", { date: formatDate(UPDATED, lang, { style: "long" }) })} · {t.rich("refund.partOf", null, { a: (text, i) => <a key={i} href={localePath("/terms", lang)}>{text}</a> })}</p>
+        <LegalNote t={t} lang={lang} translated={own} />
+        <p {...body}>{B("intro", { b: bold })}</p>
+        <h2>{t("refundH.when")}</h2>
+        <ul {...body}>{["r1", "r2", "r3", "r4"].map((k) => <li key={k}>{B(k, { b: bold })}</li>)}</ul>
+        <h2>{t("refundH.not")}</h2>
+        <ul {...body}>{["n1", "n2", "n3"].map((k) => <li key={k}>{B(k)}</li>)}</ul>
+        <h2>{t("refundH.how")}</h2>
+        <p {...body}>{B("how", {
+          a: (text, i) => <a key={i} href={localePath("/support", lang)}>{text}</a>,
+          m: (text, i) => <a key={i} href="mailto:support@primesimobile.com">{text}</a>,
+        })}</p>
       </main>
       <SiteFooter />
     </>

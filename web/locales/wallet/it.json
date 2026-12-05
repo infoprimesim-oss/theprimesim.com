@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Portafoglio"
+  },
+  "page": {
+    "title": "Portafoglio",
+    "balance": "Saldo",
+    "balanceSub": "Usato automaticamente al pagamento. Guadagni il {pct} di cashback sui pagamenti con carta.",
+    "topupTitle": "Ricarica",
+    "amountLabel": "Importo (USD, 5–500)",
+    "redirecting": "Reindirizzamento…",
+    "topupBtn": "Ricarica {amount}",
+    "topupOk": "Ricarica ricevuta. Grazie!",
+    "toppedUp": "Portafoglio ricaricato.",
+    "history": "Cronologia",
+    "noTx": "Ancora nessuna transazione."
+  },
+  "cols": {
+    "date": "Data",
+    "type": "Tipo",
+    "amount": "Importo"
+  },
+  "kind": {
+    "topup": "Ricarica",
+    "purchase": "Acquisto eSIM",
+    "cashback": "Cashback",
+    "cashbackReversed": "Cashback stornato",
+    "refund": "Rimborso",
+    "referral": "Bonus invito",
+    "adjustment": "Rettifica",
+    "expiry": "Credito scaduto"
+  },
+  "tier": {
+    "label": "Livello cashback",
+    "progress": "Avanzamento verso il livello successivo",
+    "next": "Spendi ancora {amount} per raggiungere {tier} ({pct} di cashback).",
+    "top": "Sei al nostro livello più alto.",
+    "spent_one": "{amount} spesi nell'ultimo mese.",
+    "spent_other": "{amount} spesi negli ultimi {count} mesi."
+  },
+  "expiring": {
+    "line": "{amount} di cashback scadono il {date}",
+    "note_one": "Il credito da cashback e inviti viene usato per primo e scade {count} giorno dopo l'accredito. Le ricariche non scadono mai.",
+    "note_other": "Il credito da cashback e inviti viene usato per primo e scade {count} giorni dopo l'accredito. Le ricariche non scadono mai."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Ödeme"
+  },
+  "page": {
+    "notFound": "Paket bulunamadı",
+    "backToPlans": "Paketlere dön",
+    "allPlans": "Tüm paketler"
+  },
+  "coverage": {
+    "country": "Yerel paket",
+    "global": "Küresel paket",
+    "region": "Bölgesel paket"
+  },
+  "facts": {
+    "data": "Veri",
+    "validity": "Geçerlilik",
+    "network": "Şebeke"
+  },
+  "info": {
+    "fairUse": "Adil kullanım: {gb} veriye kadar tam hız, sonrasında düşük hız.",
+    "covers_one": "{count} destinasyonu kapsar: {list}",
+    "covers_other": "{count} destinasyonu kapsar: {list}"
+  },
+  "before": {
+    "title": "Satın almadan önce",
+    "i1": "Telefonunuz eSIM desteklemeli ve operatör kilidi olmamalıdır.",
+    "i2": "Geçerlilik süresi, paket kapsanan bir destinasyonda ilk kez bağlandığında başlar.",
+    "i3": "Yalnızca veri — aramalar ve SMS için kendi SIM'inizi kullanmaya devam edin."
+  },
+  "summary": {
+    "title": "Sipariş özeti",
+    "promo": "Promosyon kodu {code}",
+    "useWallet": "Cüzdanı kullan ({amount})",
+    "payByCard": "Kartla ödenecek"
+  },
+  "promo": {
+    "label": "Promosyon kodu",
+    "apply": "Uygula",
+    "checking": "Kontrol ediliyor…",
+    "appliedCashback": "Kod uygulandı: +{pct} ek cashback.",
+    "appliedDiscount": "Kod uygulandı: −{amount}."
+  },
+  "promoErr": {
+    "promo_invalid": "Böyle bir promosyon kodu yok.",
+    "promo_inactive": "Bu promosyon kodu artık geçerli değil.",
+    "promo_not_started": "Bu promosyon kodu henüz geçerli değil.",
+    "promo_expired": "Bu promosyon kodunun süresi dolmuş.",
+    "promo_min_order": "Bu paket, kodun asgari sipariş tutarına ulaşmıyor.",
+    "promo_exhausted": "Bu promosyon kodunun kullanım hakkı dolmuş.",
+    "promo_already_used": "Bu promosyon kodunu daha önce kullandınız.",
+    "promo_unavailable": "Bu siparişe promosyon kodu eklenemiyor."
+  },
+  "pay": {
+    "earn": "Cüzdanınıza {amount} cashback kazanırsınız ({pct}).",
+    "earnTier": "Cüzdanınıza {amount} cashback kazanırsınız ({pct}, {tier} kademesi).",
+    "agree": "<a>Koşullar</a>'ı ve <r>İade politikası</r>'nı kabul ediyorum.",
+    "processing": "İşleniyor…",
+    "pay": "{amount} öde",
+    "getEsim": "eSIM'imi al",
+    "secure": "Stripe ile güvenli ödeme. Test modu: 4242 4242 4242 4242 numaralı kart, ileri bir tarih ve herhangi bir CVC."
+  }
+}

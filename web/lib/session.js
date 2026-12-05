@@ -1,11 +1,12 @@
 import { supabase } from "./supabase";
+import { getLocaleFromPath, localePath } from "./i18n-core";
 
 // Returns the session or sends the visitor to sign in, coming back to the current page afterwards.
 export async function requireSession() {
   const { data } = await supabase.auth.getSession();
   if (data.session) return data.session;
   const next = encodeURIComponent(window.location.pathname + window.location.search);
-  window.location.href = `/account?next=${next}`;
+  window.location.href = `${localePath("/account", getLocaleFromPath(window.location.pathname))}?next=${next}`;
   return null;
 }
 
@@ -18,5 +19,3 @@ export async function callFn(name, body) {
   }
   return data;
 }
-
-export const gbLabel = (mb) => (mb == null ? "Unlimited" : mb < 1024 ? `${mb} MB` : `${Math.round(mb / 1024)} GB`);

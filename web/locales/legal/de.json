@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "terms": "Allgemeine Geschäftsbedingungen",
+    "privacy": "Datenschutzerklärung",
+    "refund": "Erstattungsrichtlinie"
+  },
+  "note": {
+    "binding": "Rechtlich verbindliche Fassung: Englisch",
+    "bindingText": "Der folgende Text wird auf Englisch angezeigt, der rechtlich verbindlichen Fassung. Die Überschriften sind zu Ihrer Orientierung übersetzt.",
+    "translated": "Diese Übersetzung dient Ihrer Orientierung. Bei Abweichungen ist die englische Fassung rechtlich verbindlich.",
+    "viewEnglish": "Englische Fassung lesen"
+  },
+  "terms": {
+    "title": "Allgemeine Geschäftsbedingungen"
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "updated": "Zuletzt aktualisiert: {date}"
+  },
+  "privacyH": {
+    "collect": "Welche Daten wir erheben",
+    "why": "Wofür wir sie verwenden",
+    "ai": "KI-gestützter Support",
+    "share": "Mit wem wir Daten teilen",
+    "keep": "Wie lange wir sie speichern",
+    "rights": "Ihre Rechte",
+    "contact": "Kontakt"
+  },
+  "refund": {
+    "title": "Erstattungsrichtlinie",
+    "updated": "Zuletzt aktualisiert: {date} (Erstattung ungenutzter eSIMs)",
+    "partOf": "Teil der <a>Allgemeinen Geschäftsbedingungen</a> (Artikel 5.4)"
+  },
+  "refundH": {
+    "when": "Wann Sie Anspruch auf Abhilfe haben",
+    "not": "Nicht abgedeckt",
+    "how": "So stellen Sie einen Antrag"
+  }
+}

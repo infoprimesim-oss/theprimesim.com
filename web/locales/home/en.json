@@ -1,0 +1,177 @@
+{
+  "hero": {
+    "eyebrow": "One-tap setup • 24/7 support",
+    "title": "One eSIM. 200+ destinations. Roaming fees, solved.",
+    "subtitle": "With PrimeSIM you carry your connection, not your line. Get online in under a minute with instant eSIM activation, save up to 70% on roaming fees and enjoy 24/7 multilingual support — all on one platform.",
+    "searchLabel": "Search destinations",
+    "searchPlaceholder": "Where are you going? e.g. Turkey, Europe, Dubai… or a country code like TR",
+    "ctaPlans": "Browse plans",
+    "ctaCompat": "Check device compatibility"
+  },
+  "stats": {
+    "label": "PrimeSIM in numbers",
+    "items": [
+      {
+        "value": "100k+",
+        "label": "Successful eSIM activations"
+      },
+      {
+        "value": "200+",
+        "label": "Destinations worldwide"
+      },
+      {
+        "value": "99.9%",
+        "label": "Network availability"
+      },
+      {
+        "value": "",
+        "label": "Regulator-compliant infrastructure"
+      }
+    ]
+  },
+  "ticker": {
+    "label": "Campaigns and features",
+    "pause": "Pause campaigns ticker",
+    "play": "Play campaigns ticker"
+  },
+  "campaigns": {
+    "cashback": {
+      "badge": "Cashback",
+      "text": "5–10% cashback on every card purchase — Silver, Gold and Platinum tiers"
+    },
+    "referral": {
+      "text": "Invite a friend — get a $3 wallet bonus on their first purchase"
+    },
+    "promo": {
+      "text": "Promo codes accepted at checkout"
+    },
+    "coverage": {
+      "text": "200+ destinations · instant QR delivery"
+    },
+    "unlimited": {
+      "text": "Unlimited plans with 50 GB fair use"
+    },
+    "support": {
+      "text": "24/7 AI support in your language"
+    },
+    "crypto": {
+      "badge": "Soon",
+      "text": "Crypto payments — coming soon"
+    }
+  },
+  "preview": {
+    "pill": "Preview",
+    "text": "Test mode: payments use Stripe test cards (4242 4242 4242 4242) and eSIMs are test profiles that do not connect. Live sales open when our network partner is connected."
+  },
+  "plans": {
+    "popular": "International eSIMs",
+    "popularIntro": "Smart eSIM plans for popular destinations. Whether it is a one-day city break or a month-long business trip, PrimeSIM picks the best combination of data, price and local operator for you. You just decide where to go.",
+    "results": "Plans for “{q}”",
+    "loading": "Loading plans…",
+    "none": "No plans found for “{q}”.",
+    "buy": "Buy",
+    "buyLabel": "Buy {name}"
+  },
+  "how": {
+    "title": "Get online in 3 simple steps",
+    "intro": "PrimeSIM makes eSIM setup simple and fast for everyone. Just follow three steps.",
+    "steps": [
+      {
+        "title": "Choose a plan",
+        "body": "Pick the country or region you are travelling to, then choose the data amount and duration that suit your trip. See every available plan on one screen."
+      },
+      {
+        "title": "Scan the QR code",
+        "body": "After purchase, your QR code is ready in your PrimeSIM account. Your eSIM is added to your device settings in just a few taps — on iPhone with a single tap."
+      },
+      {
+        "title": "Connect to 4G or 5G",
+        "body": "Your line is ready the moment your plane lands."
+      }
+    ]
+  },
+  "benefits": {
+    "title": "Why PrimeSIM?",
+    "items": [
+      {
+        "title": "Smart Phoenix Routing",
+        "body": "PrimeSIM connects to multiple operators in each country and dynamically balances quality and price. When you buy an eSIM with a single tap, hundreds of options are evaluated for you in the background."
+      },
+      {
+        "title": "No hidden fees, no surprise bills",
+        "body": "See all taxes and fees clearly before you pay. The amount you choose is the amount you pay."
+      },
+      {
+        "title": "Instant activation",
+        "body": "No shipping, no physical SIM, no waiting. Scan a QR code, confirm a few steps and your eSIM is ready. Your line is waiting for you when you land."
+      },
+      {
+        "title": "24/7 global support",
+        "body": "Wherever you are and whatever the time, our support team is just a message away — in several languages, including Turkish and English."
+      },
+      {
+        "title": "Cashback wallet",
+        "body": "Earn 5–10% back on the card-paid part of every order — Silver, Gold and Platinum tiers — and spend it on your next plan."
+      },
+      {
+        "title": "Unlimited plans",
+        "body": "Unlimited data plans with a 50 GB fair-use policy for heavy users."
+      }
+    ]
+  },
+  "flags": {
+    "title": "Popular destinations",
+    "label": "Popular destinations",
+    "pause": "Pause destinations ticker",
+    "play": "Play destinations ticker"
+  },
+  "business": {
+    "kicker": "PrimeSIM for Business",
+    "title": "Built for airlines, OTAs and global teams",
+    "intro": "PrimeSIM is a fully digital connectivity layer that significantly reduces roaming costs for companies and partners. Your teams, customers and guests get secure, affordable internet access worldwide from a single platform.",
+    "cards": [
+      {
+        "title": "Embedded eSIM",
+        "body": "Embedded eSIM integration for airlines, tour operators and OTAs."
+      },
+      {
+        "title": "Management portal",
+        "body": "A central management portal with detailed usage reports for corporate lines."
+      },
+      {
+        "title": "API / SDK",
+        "body": "API / SDK integration into your own apps and loyalty programmes."
+      },
+      {
+        "title": "Revenue share",
+        "body": "Flexible commission and revenue-sharing models for scalable partnerships."
+      }
+    ],
+    "cta": "Talk to our partnerships team",
+    "mailSubject": "PrimeSIM partnership"
+  },
+  "app": {
+    "kicker": "PrimeSIM app",
+    "title": "Carry all your eSIMs in your pocket",
+    "body": "Manage all your eSIMs in one place, track your remaining data, top up in seconds and reach support with a single tap. Wherever you go, your connection is fully under your control.",
+    "soon": "iOS and Android apps — coming soon",
+    "web": "Until then, manage your eSIMs on the web"
+  },
+  "trust": {
+    "label": "Our commitments",
+    "items": [
+      {
+        "title": "Secure payment by Stripe",
+        "body": "Card details are processed by Stripe — never stored by PrimeSIM."
+      },
+      {
+        "title": "24/7 AI support",
+        "body": "Help in your language at any hour, with hand-off to our human team."
+      },
+      {
+        "title": "Instant QR delivery",
+        "body": "Your eSIM is ready in your account right after payment."
+      }
+    ]
+  }
+}

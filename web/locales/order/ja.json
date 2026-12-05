@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "ご注文"
+  },
+  "state": {
+    "confirming": "Stripeでお支払いを確認しています…",
+    "notConfirmed": "お支払いがまだ確認できていません。請求済みの場合、eSIMはまもなく「マイeSIM」に表示されます。",
+    "missing": "ご注文が見つかりません。",
+    "orderNo": "注文番号 {no}"
+  },
+  "error": {
+    "title": "ご確認が必要です",
+    "contact": "サポートに連絡"
+  },
+  "cancelled": {
+    "title": "お支払いはキャンセルされました",
+    "text": "料金は発生していません。もう一度お試しいただけます。",
+    "retry": "もう一度支払う"
+  },
+  "pending": {
+    "title": "お支払い待ち",
+    "complete": "お支払いを完了する"
+  },
+  "done": {
+    "title": "eSIMの準備ができました 🎉",
+    "total": "合計 {amount}",
+    "paid": "お支払い：{list}",
+    "wallet": "ウォレット {amount}",
+    "card": "カード {amount}",
+    "cashback": "<b>{amount}のキャッシュバック</b>がウォレットに追加されました",
+    "find": "このeSIMはいつでも<a>マイeSIM</a>で確認できます。お困りですか？<s>24時間対応のアシスタント</s>がお手伝いします。"
+  }
+}

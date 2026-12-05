@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "title": "客服支持"
+  },
+  "page": {
+    "title": "帮助与支持",
+    "intro": "我们的助手全天候以您的语言解答，并在需要时转交人工客服。您也可以发送邮件至 <a>support@primesimobile.com</a>。",
+    "signin": "请先<a>登录</a>，以便我们查看您的 eSIM 和订单。",
+    "new": "新对话",
+    "empty": "有问题尽管问：安装 eSIM、无法上网、充值、如何选择套餐…",
+    "typing": "正在输入…",
+    "handoff": "已通知客服同事，他们会在这里回复您。",
+    "placeholder": "输入您的消息…",
+    "send": "发送",
+    "helpCenter": "想快速找到答案？请访问<a>帮助中心</a>。"
+  },
+  "who": {
+    "customer": "您",
+    "ai": "PrimeSIM 助手",
+    "agent": "PrimeSIM 客服",
+    "system": "系统"
+  },
+  "status": {
+    "open": "处理中",
+    "pending": "待处理",
+    "in_progress": "进行中",
+    "waiting_customer": "等待您回复",
+    "escalated": "已转交团队",
+    "resolved": "已解决",
+    "closed": "已关闭"
+  }
+}

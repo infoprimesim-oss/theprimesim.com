@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Portofoli"
+  },
+  "page": {
+    "title": "Portofoli",
+    "balance": "Gjendja",
+    "balanceSub": "Përdoret automatikisht gjatë pagesës. Fitoni {pct} cashback për pagesat me kartë.",
+    "topupTitle": "Rimbush",
+    "amountLabel": "Shuma (USD, 5–500)",
+    "redirecting": "Po ridrejtoheni…",
+    "topupBtn": "Rimbush {amount}",
+    "topupOk": "Rimbushja u mor. Faleminderit!",
+    "toppedUp": "Portofoli u rimbush.",
+    "history": "Historiku",
+    "noTx": "Ende nuk ka transaksione."
+  },
+  "cols": {
+    "date": "Data",
+    "type": "Lloji",
+    "amount": "Shuma"
+  },
+  "kind": {
+    "topup": "Rimbushje",
+    "purchase": "Blerje eSIM",
+    "cashback": "Cashback",
+    "cashbackReversed": "Cashback i kthyer",
+    "refund": "Rimbursim",
+    "referral": "Bonus ftese",
+    "adjustment": "Rregullim",
+    "expiry": "Kredit i skaduar"
+  },
+  "tier": {
+    "label": "Niveli i cashback-ut",
+    "progress": "Përparimi drejt nivelit tjetër",
+    "next": "Shpenzoni edhe {amount} për të arritur nivelin {tier} ({pct} cashback).",
+    "top": "Jeni në nivelin tonë më të lartë.",
+    "spent_one": "{amount} të shpenzuara në muajin e fundit.",
+    "spent_other": "{amount} të shpenzuara në {count} muajt e fundit."
+  },
+  "expiring": {
+    "line": "{amount} cashback skadon më {date}",
+    "note_one": "Krediti nga cashback-u dhe ftesat përdoret i pari dhe skadon {count} ditë pasi fitohet. Rimbushjet nuk skadojnë kurrë.",
+    "note_other": "Krediti nga cashback-u dhe ftesat përdoret i pari dhe skadon {count} ditë pasi fitohet. Rimbushjet nuk skadojnë kurrë."
+  }
+}

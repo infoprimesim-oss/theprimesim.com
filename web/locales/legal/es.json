@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "terms": "Términos y condiciones",
+    "privacy": "Política de privacidad",
+    "refund": "Política de reembolso"
+  },
+  "note": {
+    "binding": "Versión jurídicamente vinculante: inglés",
+    "bindingText": "El texto siguiente se muestra en inglés, la versión jurídicamente vinculante. Los títulos se han traducido para tu comodidad.",
+    "translated": "Esta traducción se ofrece para tu comodidad. En caso de discrepancia, prevalece la versión en inglés.",
+    "viewEnglish": "Leer la versión en inglés"
+  },
+  "terms": {
+    "title": "Términos y condiciones"
+  },
+  "privacy": {
+    "title": "Política de privacidad",
+    "updated": "Última actualización: {date}"
+  },
+  "privacyH": {
+    "collect": "Datos que recogemos",
+    "why": "Para qué los usamos",
+    "ai": "Soporte asistido por IA",
+    "share": "Con quién compartimos los datos",
+    "keep": "Cuánto tiempo los conservamos",
+    "rights": "Tus derechos",
+    "contact": "Contacto"
+  },
+  "refund": {
+    "title": "Política de reembolso",
+    "updated": "Última actualización: {date} (reembolsos de eSIM no utilizadas)",
+    "partOf": "Forma parte de los <a>Términos y condiciones</a> (artículo 5.4)"
+  },
+  "refundH": {
+    "when": "Cuándo tienes derecho a una compensación",
+    "not": "No cubierto",
+    "how": "Cómo solicitarlo"
+  }
+}

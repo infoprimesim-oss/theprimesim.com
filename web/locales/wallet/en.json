@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Wallet"
+  },
+  "page": {
+    "title": "Wallet",
+    "balance": "Balance",
+    "balanceSub": "Used automatically at checkout. You earn {pct} cashback on card payments.",
+    "topupTitle": "Top up",
+    "amountLabel": "Amount (USD, 5–500)",
+    "redirecting": "Redirecting…",
+    "topupBtn": "Top up {amount}",
+    "topupOk": "Top-up received. Thank you!",
+    "toppedUp": "Wallet topped up.",
+    "history": "History",
+    "noTx": "No transactions yet."
+  },
+  "cols": {
+    "date": "Date",
+    "type": "Type",
+    "amount": "Amount"
+  },
+  "kind": {
+    "topup": "Top-up",
+    "purchase": "eSIM purchase",
+    "cashback": "Cashback",
+    "cashbackReversed": "Cashback reversed",
+    "refund": "Refund",
+    "referral": "Referral bonus",
+    "adjustment": "Adjustment",
+    "expiry": "Expired credit"
+  },
+  "tier": {
+    "label": "Cashback tier",
+    "progress": "Progress to the next tier",
+    "next": "Spend {amount} more to reach {tier} ({pct} cashback).",
+    "top": "You are on our highest tier.",
+    "spent_one": "{amount} spent in the last month.",
+    "spent_other": "{amount} spent in the last {count} months."
+  },
+  "expiring": {
+    "line": "{amount} cashback expires on {date}",
+    "note_one": "Cashback and referral credit is used first and expires {count} day after it is earned. Top-ups never expire.",
+    "note_other": "Cashback and referral credit is used first and expires {count} days after it is earned. Top-ups never expire."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Paiement"
+  },
+  "page": {
+    "notFound": "Forfait introuvable",
+    "backToPlans": "Retour aux forfaits",
+    "allPlans": "Tous les forfaits"
+  },
+  "coverage": {
+    "country": "Forfait local",
+    "global": "Forfait mondial",
+    "region": "Forfait régional"
+  },
+  "facts": {
+    "data": "Données",
+    "validity": "Validité",
+    "network": "Réseau"
+  },
+  "info": {
+    "fairUse": "Usage raisonnable : plein débit jusqu'à {gb}, puis débit réduit.",
+    "covers_one": "Couvre {count} destination : {list}",
+    "covers_other": "Couvre {count} destinations : {list}"
+  },
+  "before": {
+    "title": "Avant d'acheter",
+    "i1": "Votre téléphone doit être compatible eSIM et désimlocké.",
+    "i2": "La validité commence à la première connexion du forfait dans une destination couverte.",
+    "i3": "Données uniquement — gardez votre propre SIM pour les appels et les SMS."
+  },
+  "summary": {
+    "title": "Récapitulatif de la commande",
+    "promo": "Code promo {code}",
+    "useWallet": "Utiliser le portefeuille ({amount})",
+    "payByCard": "À payer par carte"
+  },
+  "promo": {
+    "label": "Code promo",
+    "apply": "Appliquer",
+    "checking": "Vérification…",
+    "appliedCashback": "Code appliqué : +{pct} de cashback supplémentaire.",
+    "appliedDiscount": "Code appliqué : −{amount}."
+  },
+  "promoErr": {
+    "promo_invalid": "Ce code promo n'existe pas.",
+    "promo_inactive": "Ce code promo n'est plus actif.",
+    "promo_not_started": "Ce code promo n'est pas encore valable.",
+    "promo_expired": "Ce code promo a expiré.",
+    "promo_min_order": "Ce forfait n'atteint pas le montant minimum requis par le code.",
+    "promo_exhausted": "Ce code promo a été entièrement utilisé.",
+    "promo_already_used": "Vous avez déjà utilisé ce code promo.",
+    "promo_unavailable": "Aucun code promo ne peut être ajouté à cette commande."
+  },
+  "pay": {
+    "earn": "Vous gagnez {amount} de cashback ({pct}) sur votre portefeuille.",
+    "earnTier": "Vous gagnez {amount} de cashback ({pct}, niveau {tier}) sur votre portefeuille.",
+    "agree": "J'accepte les <a>Conditions</a> et la <r>Politique de remboursement</r>.",
+    "processing": "Traitement…",
+    "pay": "Payer {amount}",
+    "getEsim": "Obtenir mon eSIM",
+    "secure": "Paiement sécurisé par Stripe. Mode test : carte 4242 4242 4242 4242, n'importe quelle date future, n'importe quel CVC."
+  }
+}

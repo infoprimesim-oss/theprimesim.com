@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "PrimeSIM — Una eSIM. Más de 200 destinos. Adiós a las tarifas de roaming.",
+    "description": "Planes de datos eSIM al instante para más de 200 destinos. Adiós a las tarifas de roaming. Pago seguro con Stripe, entrega inmediata por QR, monedero con cashback y asistencia con IA 24/7. Plataforma de conectividad para aerolíneas, bancos y marcas de viajes.",
+    "ogTitle": "PrimeSIM — El futuro de la conexión",
+    "ogDescription": "Una eSIM. Más de 200 destinos. Adiós a las tarifas de roaming.",
+    "keywords": "eSIM de viaje, plan de datos, roaming, internet móvil en el extranjero"
+  },
+  "nav": {
+    "main": "Menú principal",
+    "plans": "Planes",
+    "business": "Para empresas",
+    "help": "Ayuda",
+    "signIn": "Entrar",
+    "profile": "Tu perfil",
+    "esims": "Mis eSIM",
+    "wallet": "Monedero",
+    "calls": "Llamadas",
+    "account": "Cuenta",
+    "signOut": "Cerrar sesión"
+  },
+  "lang": {
+    "label": "Idioma"
+  },
+  "footer": {
+    "tagline": "El futuro de la conexión",
+    "terms": "Condiciones",
+    "privacy": "Privacidad",
+    "refund": "Política de reembolso",
+    "help": "Centro de ayuda",
+    "support": "Soporte"
+  },
+  "ui": {
+    "loading": "Cargando…",
+    "breadcrumb": "Ruta de navegación"
+  },
+  "regions": {
+    "europe": "Europa",
+    "asia": "Asia",
+    "balkans": "Balcanes",
+    "middleEast": "Oriente Medio",
+    "caribbean": "Caribe",
+    "northAmerica": "Norteamérica",
+    "southAmerica": "Sudamérica",
+    "oceania": "Oceanía",
+    "africa": "África",
+    "global": "Global"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "text": "La página que buscas no existe o se ha movido.",
+    "home": "Volver al inicio"
+  },
+  "error": {
+    "title": "Algo ha salido mal",
+    "text": "Inténtalo de nuevo. Si el problema continúa, contacta con nuestro equipo de soporte.",
+    "retry": "Reintentar",
+    "generic": "Algo ha salido mal. Inténtalo de nuevo.",
+    "rateLimit": "Demasiados intentos. Espera un minuto y vuelve a intentarlo.",
+    "network": "Problema de conexión. Comprueba tu internet y vuelve a intentarlo.",
+    "session": "Tu sesión ha caducado. Vuelve a iniciar sesión."
+  },
+  "ticker": {
+    "pause": "Pausar la cinta",
+    "play": "Reanudar la cinta"
+  }
+}

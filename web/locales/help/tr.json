@@ -1,0 +1,937 @@
+{
+  "ui": {
+    "title": "Yardım Merkezi",
+    "metaDesc": "eSIM nedir, nasıl satın alınır, iPhone ve Android'e nasıl kurulur, cüzdan ve cashback nasıl çalışır? PrimeSIM yardım makaleleri.",
+    "intro": "eSIM satın alma, kurulum ve kullanım hakkında aradığınız her şey.",
+    "search": "Yardım makalelerinde ara",
+    "searchPlaceholder": "Ör. iPhone kurulum, cashback, internet yok",
+    "noResults": "Sonuç bulunamadı. Farklı bir kelime deneyin ya da destek ekibimize yazın.",
+    "stillNeed": "Hâlâ yardıma mı ihtiyacınız var?",
+    "stillNeedText": "7/24 yapay zekâ destek asistanımız siparişlerinizi görerek yanıt verir; gerektiğinde konuşmayı ekibimizden bir kişiye devreder.",
+    "contact": "Destek ile konuşun",
+    "emailUs": "E-posta gönderin",
+    "back": "Yardım Merkezi",
+    "related": "İlgili makaleler",
+    "tip": "İpucu",
+    "warn": "Dikkat",
+    "stepsLabel": "Adımlar",
+    "results_one": "{count} sonuç",
+    "results_other": "{count} sonuç",
+    "articles_one": "{count} makale",
+    "articles_other": "{count} makale"
+  },
+  "categories": {
+    "basics": {
+      "title": "eSIM temelleri",
+      "desc": "eSIM nedir, telefonum uyumlu mu?"
+    },
+    "buying": {
+      "title": "Satın alma ve iade",
+      "desc": "Paket seçimi, ödeme, promosyon, iade"
+    },
+    "setup": {
+      "title": "Kurulum ve etkinleştirme",
+      "desc": "iPhone ve Android'e adım adım kurulum"
+    },
+    "usage": {
+      "title": "Kullanım ve sorun giderme",
+      "desc": "Veri dolaşımı, APN, paket süresi"
+    },
+    "wallet": {
+      "title": "Cüzdan ve ödüller",
+      "desc": "Cashback, kademeler, davet bonusu"
+    },
+    "account": {
+      "title": "Hesap ve destek",
+      "desc": "Giriş seçenekleri, bize ulaşın"
+    }
+  },
+  "articles": {
+    "what-is-esim": {
+      "title": "eSIM nedir?",
+      "summary": "eSIM, telefonunuzun içine gömülü dijital bir SIM'dir. Plastik kart takmadan, QR kodu okutarak dakikalar içinde yurt dışında mobil veriye bağlanmanızı sağlar.",
+      "body": [
+        {
+          "type": "p",
+          "text": "eSIM (embedded SIM, yani gömülü SIM), telefonunuzun anakartında bulunan küçük bir çiptir. Klasik SIM kartın yaptığı işi yapar ama fiziksel bir kart takmanız gerekmez: operatör profili internet üzerinden telefonunuza indirilir."
+        },
+        {
+          "type": "h",
+          "text": "Seyahatte neden işe yarar?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Anında: Satın aldıktan hemen sonra QR kodunuz hazırdır; mağaza aramak, kuyrukta beklemek yok.",
+            "Yüksek dolaşım ücreti yok: Kendi hattınızın dolaşım ücretleri yerine önceden ödenmiş, sabit fiyatlı bir veri paketi kullanırsınız.",
+            "Kendi numaranız kalır: Asıl SIM'iniz telefonda kalır; isterseniz arama ve SMS için açık tutabilirsiniz.",
+            "Tek telefonda birden çok hat: Farklı ülkeler için birden fazla eSIM saklayabilirsiniz."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "PrimeSIM eSIM'i nasıl çalışır?"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Gideceğiniz ülkeyi veya bölgeyi ve size uygun veri paketini seçersiniz.",
+            "Kartla (ve isterseniz cüzdan bakiyenizle) ödeme yaparsınız.",
+            "eSIM'iniz anında hazırlanır: QR kodu, iPhone için tek dokunuşla kurulum bağlantısı ve elle kurulum bilgileri sipariş sayfanızda ve \"eSIM'lerim\" bölümünde görünür.",
+            "Kurulumu tercihen seyahatten önce Wi-Fi'da yaparsınız; vardığınızda hattı açıp internete bağlanırsınız."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "PrimeSIM paketleri veri paketleridir; klasik telefon numarası içermez. Aramalar için WhatsApp, FaceTime gibi internet tabanlı uygulamaları kullanabilir ya da asıl hattınızı arama/SMS için açık bırakabilirsiniz."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/help/device-compatibility",
+              "label": "Telefonum eSIM destekliyor mu?"
+            },
+            {
+              "href": "/help/how-to-buy",
+              "label": "PrimeSIM'den nasıl eSIM satın alırım?"
+            }
+          ]
+        }
+      ]
+    },
+    "device-compatibility": {
+      "title": "Telefonum eSIM destekliyor mu?",
+      "summary": "iPhone XS/XR ve sonrası, Google Pixel 3 ve sonrası ile Samsung Galaxy S20 ve sonrası çoğunlukla eSIM destekler. En kesin kontrol: *#06# tuşlayın; EID numarası görünüyorsa telefonunuz eSIM uyumludur. Telefon operatöre kilitli olmamalıdır.",
+      "body": [
+        {
+          "type": "p",
+          "text": "eSIM kullanmak için iki şart vardır: telefonunuz eSIM donanımına sahip olmalı ve bir operatöre kilitli olmamalıdır."
+        },
+        {
+          "type": "h",
+          "text": "Genellikle uyumlu modeller"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Apple: iPhone XS, XS Max, XR ve sonraki tüm modeller (iPhone SE 2. ve 3. nesil dahil). Hücresel bağlantılı iPad'lerin çoğu da destekler.",
+            "Google: Pixel 3 ve sonrası (Pixel 3a dahil). Bazı ülke/operatör sürümlerinde eSIM kapalı gelebilir.",
+            "Samsung: Galaxy S20 serisi ve sonrası, Galaxy Z Fold ve Z Flip serisi, bazı yeni Galaxy A modelleri. Uyum, telefonun satıldığı ülkeye göre değişebilir.",
+            "Diğer markalar: Birçok yeni Motorola, Xiaomi, OPPO ve diğer modeller destekler; model ve bölgeye göre değişir."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Çin anakarasında satılan iPhone'larda genellikle eSIM bulunmaz. Bazı bölgesel Android sürümlerinde de eSIM devre dışı olabilir. Bu yüzden aşağıdaki kontrolü mutlaka yapın."
+        },
+        {
+          "type": "h",
+          "text": "En kesin kontrol: EID numarası"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Telefonun arama ekranını açın ve *#06# tuşlayın.",
+            "Ekranda IMEI'nin yanında \"EID\" adlı 32 haneli bir numara görünüyorsa telefonunuz eSIM destekler.",
+            "Alternatif: iPhone'da Ayarlar → Genel → Hakkında bölümünde EID satırına; Android'de Ayarlar → Telefon hakkında → SIM durumu / EID bölümüne bakın."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Operatör kilidi"
+        },
+        {
+          "type": "p",
+          "text": "Bazı telefonlar (özellikle taahhütle operatörden alınanlar) yalnızca o operatörün hatlarıyla çalışacak şekilde kilitlidir. Kilitli bir telefona eSIM kurulsa bile bağlantı kurulamaz."
+        },
+        {
+          "type": "list",
+          "items": [
+            "iPhone: Ayarlar → Genel → Hakkında → \"Operatör Kilidi\" satırında \"SIM kısıtlaması yok\" yazmalı.",
+            "Android: Başka bir operatörün SIM'ini taktığınızda çalışıyorsa genellikle kilitsizdir; emin değilseniz operatörünüze sorun."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Uyumsuz veya operatöre kilitli cihazlar iade kapsamında değildir; satın almadan önce kontrol etmek bir dakikanızı alır."
+        }
+      ]
+    },
+    "multiple-esims-dual-sim": {
+      "title": "Birden fazla eSIM ve çift SIM kullanımı",
+      "summary": "Çoğu telefon birden fazla eSIM saklayabilir ve aynı anda iki hattı kullanabilir. Asıl hattınızı arama/SMS için açık bırakıp mobil veriyi PrimeSIM hattından alabilirsiniz.",
+      "body": [
+        {
+          "type": "p",
+          "text": "eSIM uyumlu telefonların çoğu çift SIM özelliklidir: aynı anda iki hat (iki eSIM veya bir fiziksel SIM + bir eSIM) etkin olabilir. Telefona kayıtlı eSIM sayısı ise genellikle daha fazladır; kullanmadıklarınızı silmeden kapalı tutabilirsiniz."
+        },
+        {
+          "type": "h",
+          "text": "Önerilen ayar (seyahatte)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Asıl hattınız: açık — arama ve SMS için (bankacılık SMS'leri gelmeye devam eder). Bu hatta veri dolaşımını kapatın ki operatörünüz size dolaşım ücreti yansıtmasın.",
+            "PrimeSIM hattı: açık — mobil veri için seçili, veri dolaşımı açık."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "iPhone'da"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Ayarlar → Hücresel (bazı bölgelerde Mobil Veri) bölümünü açın.",
+            "\"Hücresel Veri\" satırında PrimeSIM hattını seçin.",
+            "\"Hücresel Veri Geçişine İzin Ver\" seçeneğini kapatın; böylece telefon asıl hattınızın verisine kendiliğinden geçmez.",
+            "\"Varsayılan Ses Hattı\" olarak asıl hattınızı bırakın."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Android'de (Samsung / Pixel)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Samsung: Ayarlar → Bağlantılar → SIM yöneticisi → \"Mobil veri\" için PrimeSIM hattını seçin. Pixel: Ayarlar → Ağ ve internet → SIM'ler → PrimeSIM hattı → \"Mobil veri\"yi açın.",
+            "Arama ve SMS için tercih edilen SIM olarak asıl hattınızı bırakın.",
+            "Asıl hattın ayarlarında \"Dolaşım\" seçeneğini kapatın."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Birden fazla PrimeSIM eSIM'iniz varsa (ör. farklı ülkeler için), o an bulunduğunuz ülkeyi kapsayan hattı açın, diğerini kapatın. Hat adlarını \"PrimeSIM Japonya\" gibi etiketlemek karışıklığı önler."
+        }
+      ]
+    },
+    "how-to-buy": {
+      "title": "PrimeSIM'den nasıl eSIM satın alırım?",
+      "summary": "Gideceğiniz yeri arayın, paketi seçin, giriş yapın; varsa cüzdan bakiyenizi ve promosyon kodunuzu kullanıp kalan tutarı Stripe güvenli ödeme sayfasında kartla ödeyin. eSIM'iniz QR koduyla anında hazır olur.",
+      "body": [
+        {
+          "type": "steps",
+          "items": [
+            "Ana sayfada gideceğiniz ülkeyi veya bölgeyi arayın. Birden fazla ülke gezecekseniz bölge paketleri (ör. Avrupa, Balkanlar, Global) daha avantajlı olabilir.",
+            "Paketleri veri miktarı, gün sayısı ve fiyata göre karşılaştırın ve size uygun olanı seçin.",
+            "Giriş yapın: e-posta bağlantısı ya da Google, Apple, LinkedIn veya Facebook hesabınızla. Hesabınız yoksa ilk girişte otomatik oluşturulur.",
+            "Ödeme sayfasında cüzdan bakiyenizi kullanmak isteyip istemediğinizi seçin ve varsa promosyon kodunuzu girip \"Uygula\"ya basın.",
+            "Kalan tutarı Stripe'ın güvenli ödeme sayfasında kartınızla ödeyin. Kart bilgileriniz PrimeSIM'e ulaşmaz; Stripe tarafından işlenir.",
+            "Ödeme onaylanınca eSIM'iniz anında hazırlanır: QR kodu, \"iPhone'a kur\" bağlantısı ve elle kurulum bilgileri sipariş sayfasında ve \"eSIM'lerim\" bölümünde görünür."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Kartla ödediğiniz kısım üzerinden kademenize göre cashback kazanırsınız; tutar ödeme tamamlanınca cüzdanınıza eklenir. Cüzdan bakiyeniz paketin tamamını karşılıyorsa kart gerekmez."
+        },
+        {
+          "type": "tip",
+          "text": "Satın almadan önce telefonunuzun eSIM destekleyip desteklemediğini ve operatöre kilitli olmadığını kontrol edin (*#06# ile EID)."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/",
+              "label": "Paketleri incele"
+            },
+            {
+              "href": "/help/device-compatibility",
+              "label": "Telefonum eSIM destekliyor mu?"
+            },
+            {
+              "href": "/help/install-iphone",
+              "label": "iPhone'a kurulum"
+            },
+            {
+              "href": "/help/install-android",
+              "label": "Android'e kurulum"
+            }
+          ]
+        }
+      ]
+    },
+    "promo-codes": {
+      "title": "Promosyon kodu nasıl kullanılır?",
+      "summary": "Ödeme sayfasındaki \"Promosyon kodu\" alanına kodu yazıp \"Uygula\"ya basın. Kod indirim ya da ek cashback sağlayabilir; her siparişte tek kod kullanılır.",
+      "body": [
+        {
+          "type": "steps",
+          "items": [
+            "Paketi seçip ödeme sayfasına geçin.",
+            "\"Promosyon kodu\" alanına kodu yazın. Büyük/küçük harf fark etmez.",
+            "\"Uygula\"ya basın. Kod geçerliyse indirim tutarı ya da ek cashback oranı hemen gösterilir ve toplam güncellenir.",
+            "Ödemeyi tamamlayın."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Bilmeniz gerekenler"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Kod türleri: yüzde indirim, sabit tutar (USD) indirim veya ek cashback.",
+            "İndirim, cüzdan bakiyesi ve kart tutarı hesaplanmadan önce paket fiyatından düşülür.",
+            "Her siparişte yalnızca bir kod kullanılabilir. Bazı kodlar kişi başı bir kez, belirli tarihler arasında veya asgari sipariş tutarıyla geçerlidir.",
+            "Ödemesi tamamlanmamış bir sipariş, kodu kısa bir süre (30 dakika) sizin için ayırır."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Kod kabul edilmiyorsa"
+        },
+        {
+          "type": "p",
+          "text": "Ekrandaki mesaj nedenini söyler: kod yok, süresi dolmuş, henüz başlamamış, kullanım hakkı bitmiş, daha önce kullanmışsınız veya paket asgari tutara ulaşmıyor. Kodun doğru yazıldığından eminseniz destek ekibimize yazın."
+        },
+        {
+          "type": "tip",
+          "text": "Promosyon kodu ile davet kodu farklıdır. Arkadaşınızdan aldığınız davet kodu Hesap sayfasındaki \"Davet kodunuz var mı?\" alanına girilir."
+        }
+      ]
+    },
+    "refund-policy": {
+      "title": "İade politikası",
+      "summary": "eSIM profilini hiç yüklemediğiniz ve kullanmadığınız her paket için iade talep edebilirsiniz; talebi ekibimiz inceler ve onaylar. Hizmeti bizden kaynaklı bir nedenle kullanamadıysanız veya mükerrer ödeme olduysa da iade alırsınız: cüzdanınıza kredi ya da karta iade.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Bağlayıcı kurallar İade Politikası sayfamızdadır; bu makale onu sade bir dille özetler."
+        },
+        {
+          "type": "h",
+          "text": "Ne zaman iade alırsınız?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Kullanılmamış eSIM: profil hiçbir cihaza yüklenmediyse ve veri kullanılmadıysa, ekibimizin onayıyla cüzdanınıza veya kartınıza tam iade.",
+            "Uyumlu ve kilitsiz bir cihaza eSIM kurulamıyorsa veya kapsanan bir ülkede şebeke hizmeti yoksa ve destek ekibimiz sorunu çözemezse: etkilenen paket için cüzdanınıza kredi ya da yeni bir eSIM.",
+            "Mükerrer veya hatalı ödeme: kartınıza iade.",
+            "Koşullarımızda belirtilen haklı nedenle fesih: kullanamadığınız kısım oranında iade."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Kapsam dışı"
+        },
+        {
+          "type": "list",
+          "items": [
+            "eSIM uyumlu olmayan veya operatöre kilitli cihazlar.",
+            "Kurulan bir eSIM'in silinmesi.",
+            "Sınırsız paketlerde adil kullanım sınırı (50 GB) sonrası hız düşüşü."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Nasıl talep edilir?"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Paketin geçerlilik süresi bitmeden Destek sayfasında bir konuşma başlatın veya support@primesimobile.com adresine yazın.",
+            "Sipariş numaranızı, cihaz modelinizi ve yaşadığınız sorunu belirtin. eSIM'i henüz kurmadıysanız bunu da yazın.",
+            "İade talepleri her zaman ekibimizden bir kişiye devredilir; 2 iş günü içinde yanıt veririz."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Cüzdana iade anında yapılır. Karta iade Stripe üzerinden yapılır; bankanıza bağlı olarak hesabınıza yansıması birkaç iş günü sürebilir. İade edilen siparişten kazanılan cashback, iade tutarından düşülür."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/refund",
+              "label": "İade Politikası (tam metin)"
+            },
+            {
+              "href": "/terms",
+              "label": "Kullanım Koşulları"
+            },
+            {
+              "href": "/support",
+              "label": "Destek ile konuşun"
+            }
+          ]
+        }
+      ]
+    },
+    "install-iphone": {
+      "title": "iPhone'a eSIM kurulumu",
+      "summary": "Üç yol var: \"iPhone'a kur\" bağlantısına tek dokunuş (iOS 17.4 ve sonrası), başka bir ekrandaki QR kodunu okutmak ya da SM-DP+ adresi ve etkinleştirme kodunu elle girmek. Hepsi Ayarlar → Hücresel → eSIM Ekle akışına çıkar.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Kurulum için iPhone'unuzun internete (tercihen Wi-Fi'a) bağlı olması gerekir. eSIM bilgileriniz sipariş sayfanızda ve \"eSIM'lerim\" bölümündedir."
+        },
+        {
+          "type": "h",
+          "text": "Yol 1 — Tek dokunuşla kurulum (en kolayı)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "iPhone'unuzda theprimesim.com'a giriş yapın ve \"eSIM'lerim\"i açın.",
+            "\"iPhone'a yükle (tek dokunuş)\" düğmesine dokunun.",
+            "Açılan eSIM kurulum ekranında \"Devam\"a dokunun ve adımları izleyin."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Bu yöntem iOS 17.4 ve sonrasında çalışır. Daha eski bir sürümdeyseniz QR kodunu kullanın."
+        },
+        {
+          "type": "h",
+          "text": "Yol 2 — QR kodu ile"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "QR kodunu başka bir ekranda açın (bilgisayar, tablet veya başka bir telefon) ya da yazdırın. Aynı telefonun ekranındaki QR'ı o telefonla okutamazsınız.",
+            "iPhone'da Ayarlar → Hücresel (bazı bölgelerde Mobil Veri) → \"eSIM Ekle\"ye dokunun.",
+            "\"QR Kodu Kullan\"ı seçin ve kodu kameraya gösterin.",
+            "\"Devam\"a dokunun; etkinleştirme birkaç dakika sürebilir."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Yol 3 — Elle kurulum"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "\"eSIM'lerim\"de \"Elle kurulum bilgilerini göster\"e dokunup SM-DP+ adresini ve etkinleştirme kodunu görün.",
+            "Ayarlar → Hücresel → eSIM Ekle → QR Kodu Kullan → \"Bilgileri Elle Gir\"e dokunun.",
+            "SM-DP+ adresini ve etkinleştirme kodunu aynen girin (boşluk eklemeden). Onay kodu istenirse boş bırakın — PrimeSIM eSIM'leri onay kodu kullanmaz, aksi sipariş sayfanızda yazıyorsa onu girin."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Kurulumdan sonra"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Hatta anlaşılır bir ad verin (ör. \"PrimeSIM Seyahat\").",
+            "Varsayılan ses hattı: asıl hattınız. Hücresel veri: PrimeSIM hattı.",
+            "Ayarlar → Hücresel → PrimeSIM hattı → \"Veri Dolaşımı\"nı açın (seyahatte gereklidir).",
+            "Seyahate kadar hattı kapalı tutabilirsiniz: Ayarlar → Hücresel → PrimeSIM hattı → \"Bu Hattı Aç\" anahtarı."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Kurulumu yarıda kesmeyin ve kurulduktan sonra eSIM'i silmeyin; çoğu eSIM yalnızca bir kez indirilebilir."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/esims",
+              "label": "eSIM'lerim"
+            },
+            {
+              "href": "/help/when-to-install",
+              "label": "Ne zaman kurmalıyım?"
+            }
+          ]
+        }
+      ]
+    },
+    "install-android": {
+      "title": "Android'e eSIM kurulumu (Samsung ve Pixel)",
+      "summary": "Samsung'da Ayarlar → Bağlantılar → SIM yöneticisi → eSIM ekle; Pixel'de Ayarlar → Ağ ve internet → SIM'ler → SIM ekle yolunu izleyip QR kodunu okutun veya etkinleştirme kodunu elle girin.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Telefonunuz kurulum sırasında internete (tercihen Wi-Fi'a) bağlı olmalı. QR kodunu başka bir ekranda açın veya yazdırın. Menü adları Android sürümüne ve üreticiye göre biraz farklı olabilir."
+        },
+        {
+          "type": "h",
+          "text": "Samsung Galaxy"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Ayarlar → Bağlantılar → SIM yöneticisi (bazı sürümlerde \"SIM kart yöneticisi\") bölümünü açın.",
+            "\"eSIM ekle\"ye dokunun.",
+            "\"Servis sağlayıcıdan QR kodu tara\"yı seçin ve QR kodunu okutun.",
+            "Onaylayın ve kurulumun bitmesini bekleyin. Ardından hatta \"PrimeSIM\" gibi bir ad verin."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Google Pixel"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Ayarlar → Ağ ve internet → SIM'ler bölümünü açın.",
+            "\"SIM ekle\"ye (veya + simgesine) dokunun; \"Bunun yerine SIM indirilsin mi?\" sorusunda \"İleri\"yi seçin.",
+            "QR kodunu okutun ve \"İndir\" / \"Etkinleştir\"e dokunun.",
+            "Kurulum bitince PrimeSIM hattını mobil veri için seçin."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "QR okutamıyorsanız: elle giriş"
+        },
+        {
+          "type": "p",
+          "text": "QR tarama ekranında \"Yardım mı gerekiyor?\" veya \"Etkinleştirme kodunu gir\" seçeneğine dokunun. Android çoğunlukla kodun tamamını tek satırda ister:"
+        },
+        {
+          "type": "p",
+          "text": "LPA:1$<SM-DP+ adresi>$<etkinleştirme kodu>"
+        },
+        {
+          "type": "p",
+          "text": "Örneğin SM-DP+ adresi rsp.ornek.com ve etkinleştirme kodu ABC123 ise LPA:1$rsp.ornek.com$ABC123 yazarsınız. İki bilgiyi de \"eSIM'lerim\"deki \"Elle kurulum bilgilerini göster\" bölümünde bulursunuz."
+        },
+        {
+          "type": "h",
+          "text": "Kurulumdan sonra"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Mobil veri için PrimeSIM hattını seçin; arama ve SMS için asıl hattınızı bırakın.",
+            "PrimeSIM hattının ayarlarında \"Dolaşım\"ı açın (seyahatte gereklidir).",
+            "Seyahate kadar hattı kapalı tutabilirsiniz (SIM yöneticisi / SIM'ler ekranındaki anahtar)."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Kurulu eSIM'i silmeyin ve telefonu sıfırlarken \"eSIM'leri sil\" seçeneğini işaretlemeyin; eSIM genellikle yeniden indirilemez."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/esims",
+              "label": "eSIM'lerim"
+            },
+            {
+              "href": "/help/when-to-install",
+              "label": "Ne zaman kurmalıyım?"
+            }
+          ]
+        }
+      ]
+    },
+    "when-to-install": {
+      "title": "eSIM'i ne zaman kurmalıyım ve nasıl etkinleştiririm?",
+      "summary": "eSIM'i seyahatten önce evde, Wi-Fi'dayken kurun ve hattı kapalı tutun. Vardığınızda PrimeSIM hattını açın, mobil veri için seçin ve bu hatta veri dolaşımını açın. Asıl hattınız arama ve SMS için açık kalabilir.",
+      "body": [
+        {
+          "type": "h",
+          "text": "Seyahatten önce (evde)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "eSIM'i Wi-Fi'a bağlıyken kurun. Havalimanında internet aramak zorunda kalmazsınız.",
+            "Kurulumdan sonra PrimeSIM hattını kapalı tutun; böylece paket gereksiz yere bağlanmaz.",
+            "Asıl hattınızda veri dolaşımını kapatın ki operatörünüz dolaşım ücreti yansıtmasın."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Vardığınızda"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "PrimeSIM hattını açın.",
+            "Mobil veri için PrimeSIM hattını seçin.",
+            "PrimeSIM hattında veri dolaşımını (iPhone: \"Veri Dolaşımı\", Android: \"Dolaşım\") açın. PrimeSIM eSIM'leri yurt dışında yerel şebekelere dolaşımla bağlanır; bu ayar kapalıyken internet çalışmaz. Bu dolaşım için ek ücret ödemezsiniz; paketiniz önceden ödenmiştir.",
+            "Telefon birkaç dakika içinde bir şebekeye bağlanır. Bağlanmazsa uçak modunu 10 saniye açıp kapatın."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Asıl hattınız"
+        },
+        {
+          "type": "p",
+          "text": "Asıl hattınızı arama ve SMS için açık bırakabilirsiniz (ör. banka doğrulama mesajları için). Gelen aramalar ve SMS'ler için kendi operatörünüzün yurt dışı tarifesi geçerli olabilir; emin değilseniz operatörünüze sorun."
+        },
+        {
+          "type": "tip",
+          "text": "Kurduğunuz ülke paketinizin kapsamındaysa (ör. Türkiye'yi kapsayan bir bölge paketi), hattı açtığınız anda bağlanıp paket süresini başlatabilir. Bu yüzden seyahate kadar hattı kapalı tutun."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/help/plan-validity-fup",
+              "label": "Paket süresi ne zaman başlar?"
+            },
+            {
+              "href": "/help/no-internet-troubleshooting",
+              "label": "İnternet çalışmıyor"
+            }
+          ]
+        }
+      ]
+    },
+    "deleted-esim": {
+      "title": "eSIM'i silersem ne olur?",
+      "summary": "Silinen bir eSIM genellikle aynı QR koduyla yeniden kurulamaz. Kullanmadığınız eSIM'i silmek yerine kapatın. Yanlışlıkla sildiyseniz sipariş numaranızla hemen destek ekibimize yazın.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Bir eSIM profili telefona indirildiğinde, güvenlik nedeniyle o kod çoğunlukla \"kullanılmış\" olarak işaretlenir. Profili silerseniz aynı QR kodu veya etkinleştirme koduyla yeniden indirmek genellikle mümkün olmaz."
+        },
+        {
+          "type": "h",
+          "text": "Silmek yerine kapatın"
+        },
+        {
+          "type": "list",
+          "items": [
+            "iPhone: Ayarlar → Hücresel → PrimeSIM hattı → \"Bu Hattı Aç\" anahtarını kapatın.",
+            "Android: SIM yöneticisi / SIM'ler ekranında PrimeSIM hattını kapatın.",
+            "Telefonu sıfırlarken veya ağ ayarlarını sıfırlarken eSIM'leri silmeyi teklif eden seçeneklere dikkat edin."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Yanlışlıkla sildiyseniz"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Aynı QR kodunu tekrar denemeyin; çoğu durumda hata verir.",
+            "Destek sayfasından ya da support@primesimobile.com adresinden sipariş numaranızla bize yazın.",
+            "Ekibimiz tedarikçimizle birlikte eSIM'in yeniden indirilip indirilemeyeceğini kontrol eder."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Kurulu bir eSIM'in silinmesi iade kapsamında değildir. Yeni telefona geçiyorsanız eSIM'i silmeden önce bize danışın."
+        }
+      ]
+    },
+    "no-internet-troubleshooting": {
+      "title": "Veri dolaşımı ve APN ayarları: internet çalışmıyorsa",
+      "summary": "PrimeSIM hattının açık ve mobil veri için seçili olduğunu, bu hatta veri dolaşımının açık olduğunu kontrol edin; telefonu yeniden başlatın, gerekirse şebekeyi elle seçin ve sipariş bilgilerinizde APN verilmişse girin.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Sorunların çoğu birkaç ayarla çözülür. Adımları sırayla deneyin:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Kapsamı kontrol edin: Bulunduğunuz ülke paketinizin kapsamında mı ve paketin süresi/verisi bitmedi mi? (\"eSIM'lerim\" sayfası)",
+            "PrimeSIM hattı açık ve mobil veri için seçili olmalı.",
+            "PrimeSIM hattında veri dolaşımı açık olmalı (iPhone: Ayarlar → Hücresel → PrimeSIM hattı → Veri Dolaşımı; Android: SIM ayarları → Dolaşım).",
+            "Uçak modunu 10 saniye açıp kapatın; olmazsa telefonu yeniden başlatın.",
+            "Şebekeyi elle seçin: iPhone'da Ayarlar → Hücresel → PrimeSIM hattı → Şebeke Seçimi → \"Otomatik\"i kapatın; Android'de SIM ayarları → Şebeke operatörleri → \"Otomatik seç\"i kapatın. Listenin yüklenmesini bekleyip başka bir yerel şebekeyi deneyin.",
+            "APN: PrimeSIM eSIM'lerinde APN çoğunlukla kendiliğinden ayarlanır. Sipariş sayfanızda veya e-postanızda bir APN yazıyorsa onu girin (aşağıya bakın).",
+            "VPN veya özel DNS kullanıyorsanız geçici olarak kapatıp deneyin."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "APN nasıl girilir?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "iPhone: Ayarlar → Hücresel → PrimeSIM hattı → Hücresel Veri Şebekesi → \"APN\" alanı.",
+            "Samsung: Ayarlar → Bağlantılar → Mobil ağlar → Erişim Noktası Adları → Ekle.",
+            "Pixel: Ayarlar → Ağ ve internet → SIM'ler → PrimeSIM hattı → Erişim Noktası Adları → +."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Yalnızca size verilen APN değerini girin; diğer alanları boş bırakın ve kaydettikten sonra yeni APN'i seçili hâle getirin."
+        },
+        {
+          "type": "h",
+          "text": "Hâlâ çalışmıyorsa"
+        },
+        {
+          "type": "p",
+          "text": "Destek ekibimize yazın ve şunları ekleyin: sipariş numarası, telefon modeli ve yazılım sürümü, bulunduğunuz şehir/ülke, ekranın üstünde görünen şebeke adı ve sinyal, mümkünse hücresel ayarlar ekranının görüntüsü."
+        },
+        {
+          "type": "tip",
+          "text": "Sorun yaşarken eSIM'i silip yeniden kurmayı denemeyin; eSIM'ler genellikle yalnızca bir kez indirilebilir."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/support",
+              "label": "Destek ile konuşun"
+            },
+            {
+              "href": "/esims",
+              "label": "eSIM'lerim"
+            }
+          ]
+        }
+      ]
+    },
+    "plan-validity-fup": {
+      "title": "Paket süresi ne zaman başlar? Sınırsız paketler nasıl çalışır?",
+      "summary": "Paket süresi, eSIM aktif olarak kullanılmaya başlandığında (kapsanan bir ülkede ilk veri kullanımıyla) başlar; satın alma ve yükleme süreyi başlatmaz. Sınırsız paketlerde ilk 50 GB tam hızdadır (adil kullanım); sonrasında süre bitene kadar düşük hızla bağlantı devam eder.",
+      "body": [
+        {
+          "type": "h",
+          "text": "Süre ne zaman başlar?"
+        },
+        {
+          "type": "p",
+          "text": "Satın alma ve kurulum süreyi başlatmaz. Süre, eSIM'i aktif olarak kullanmaya başladığınızda, yani paketinizin kapsadığı bir ülkede ilk kez mobil veri kullandığınızda başlar; örneğin 7 günlük bir paket o andan itibaren 7 gün geçerlidir."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Gün hesabı saat bazında işler: 7 günlük paket ilk veri kullanımından 7 × 24 saat sonra sona erer.",
+            "Veri bittiğinde veya süre dolduğunda bağlantı kesilir; yeni bir paket satın alabilirsiniz.",
+            "Hiç kullanılmamış paketler için iade talep edebilirsiniz (İade politikası)."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Sınırsız paketler ve adil kullanım (FUP)"
+        },
+        {
+          "type": "p",
+          "text": "Sınırsız paketlerde ilk 50 GB tam hızda kullanılır. 50 GB'ı aştıktan sonra bağlantınız kesilmez; paket süresi bitene kadar düşük hızla devam eder. Mesajlaşma, harita ve e-posta için genellikle yeterlidir, yüksek çözünürlüklü video için yavaş kalabilir."
+        },
+        {
+          "type": "p",
+          "text": "Adil kullanım sınırı, şebekenin tüm kullanıcılar için hızlı kalmasını sağlar. Sınır sonrası hız düşüşü iade nedeni değildir."
+        },
+        {
+          "type": "tip",
+          "text": "Kalan veri ve süreyi \"eSIM'lerim\" sayfasında görebilirsiniz. Telefonunuzun Ayarlar → Hücresel ekranı da hat bazında kullanım gösterir (bu sayaç yaklaşık bir değerdir)."
+        }
+      ]
+    },
+    "wallet-cashback-tiers": {
+      "title": "Cüzdan, cashback ve kademeler",
+      "summary": "Kartla ödediğiniz kısım üzerinden cashback kazanırsınız: Silver %5, Gold %7 (son 12 ayda 100 USD harcama), Platinum %10 (300 USD). Cashback 365 gün sonra sona erer; cüzdana yüklediğiniz para hiç sona ermez.",
+      "body": [
+        {
+          "type": "p",
+          "text": "PrimeSIM cüzdanı, hesabınızdaki USD bakiyesidir. Bakiyenizi ödeme sırasında paket fiyatının bir kısmı veya tamamı için kullanabilirsiniz."
+        },
+        {
+          "type": "h",
+          "text": "Cüzdana nasıl para gelir?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Cashback: her kartlı ödemenin bir yüzdesi.",
+            "Davet bonusu: davet ettiğiniz arkadaşınızın ilk siparişi tamamlandığında.",
+            "Yükleme: Cüzdan sayfasından bakiye yükleyebilirsiniz.",
+            "İadeler: cüzdana yapılan iadeler."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Kademeler"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Silver — %5 cashback (herkes buradan başlar).",
+            "Gold — %7 cashback: son 12 ayda toplam 100 USD harcama.",
+            "Platinum — %10 cashback: son 12 ayda toplam 300 USD harcama."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Harcama, son 12 ayda tamamlanan siparişlerinizde ödediğiniz tutardan iadeler düşülerek hesaplanır. Bir sonraki kademeye ne kadar kaldığını Hesap ve Cüzdan sayfalarında görürsünüz. Cashback, siparişten önceki kademenize göre hesaplanır."
+        },
+        {
+          "type": "h",
+          "text": "Cashback nasıl hesaplanır?"
+        },
+        {
+          "type": "p",
+          "text": "Cashback yalnızca kartla ödenen kısım üzerinden verilir; cüzdan bakiyesiyle ödenen kısım için cashback kazanılmaz. Örnek: 20 USD'lik paketin 5 USD'sini cüzdandan, 15 USD'sini kartla öderseniz, Silver kademede 15 × %5 = 0,75 USD cashback kazanırsınız. Ek cashback sağlayan bir promosyon kodu bu oranı artırır."
+        },
+        {
+          "type": "h",
+          "text": "Son kullanma"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Cashback ve davet bonusu, kazanıldıktan 365 gün sonra sona erer.",
+            "Yüklediğiniz para ve iadeler hiçbir zaman sona ermez.",
+            "Harcarken önce süresi en yakın kredi kullanılır. Süresi yaklaşan tutar Cüzdan sayfasında uyarı olarak gösterilir."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Bir sipariş iade edilirse o siparişten kazanılan cashback orantılı olarak geri alınır."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/wallet",
+              "label": "Cüzdanım"
+            },
+            {
+              "href": "/account",
+              "label": "Hesabım"
+            }
+          ]
+        }
+      ]
+    },
+    "refer-a-friend": {
+      "title": "Arkadaşını davet et",
+      "summary": "Hesap sayfanızdaki davet bağlantısını paylaşın. Arkadaşınız bu bağlantıyla kaydolup ilk siparişini tamamladığında cüzdanınıza 3 USD eklenir.",
+      "body": [
+        {
+          "type": "steps",
+          "items": [
+            "Hesap sayfanızı açın; \"Arkadaşlarını davet et\" kartında kişisel davet bağlantınızı görürsünüz.",
+            "\"Bağlantıyı kopyala\" ile bağlantıyı kopyalayıp arkadaşınızla paylaşın.",
+            "Arkadaşınız bağlantıyla PrimeSIM'e kaydolur. Bağlantıyı kullanmadıysa, ilk satın alımından önce Hesap sayfasındaki \"Davet kodunuz var mı?\" alanına davet kodunuzu girebilir.",
+            "Arkadaşınızın ilk siparişi tamamlandığında 3 USD davet bonusu cüzdanınıza eklenir."
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Davet bonusu, cashback gibi kazanıldıktan 365 gün sonra sona erer.",
+            "Davet kodu yalnızca ilk satın alımdan önce uygulanabilir ve kişi kendi kodunu kullanamaz.",
+            "Davet bonusunu bir sonraki eSIM alımınızda cüzdan bakiyesi olarak kullanabilirsiniz."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/account",
+              "label": "Davet bağlantım"
+            },
+            {
+              "href": "/help/wallet-cashback-tiers",
+              "label": "Cüzdan ve cashback"
+            }
+          ]
+        }
+      ]
+    },
+    "account-sign-in": {
+      "title": "Hesap ve giriş seçenekleri",
+      "summary": "Şifre gerekmez: e-postanıza gelen giriş bağlantısıyla ya da Google, Apple, LinkedIn veya Facebook hesabınızla giriş yapabilirsiniz. Aynı e-postayla hangi yoldan girerseniz girin aynı hesabı, cüzdanı ve eSIM'leri görürsünüz.",
+      "body": [
+        {
+          "type": "h",
+          "text": "E-posta bağlantısı"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Hesap sayfasında e-posta adresinizi yazın ve bağlantı isteyin.",
+            "Gelen kutunuzdaki PrimeSIM e-postasını açıp bağlantıya dokunun. Göremiyorsanız gereksiz/spam klasörüne bakın.",
+            "Bağlantı tek kullanımlıktır ve kısa süre geçerlidir; süresi dolduysa yenisini isteyin."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Sosyal giriş"
+        },
+        {
+          "type": "p",
+          "text": "Google, Apple, LinkedIn veya Facebook ile devam et düğmelerinden birine dokunun ve o hizmetin ekranında onay verin. İlk girişte PrimeSIM hesabınız otomatik oluşturulur. Bir seçenek henüz etkinleştirilmediyse ekranda bunu belirten bir mesaj görürsünüz; o durumda e-posta bağlantısını kullanın."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Hesabınız e-posta adresinize bağlıdır. Aynı e-postayla Google'dan veya e-posta bağlantısıyla girerseniz aynı cüzdanı ve eSIM'leri görürsünüz.",
+            "Apple ile girişte \"E-postamı Gizle\" seçerseniz Apple size özel bir yönlendirme adresi verir; bu farklı bir e-posta olduğundan ayrı bir hesap oluşur.",
+            "PrimeSIM, sosyal hesaplarınızın şifresini hiçbir zaman görmez."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Satın alma sırasında giriş yaptıysanız, giriş sonrası seçtiğiniz pakete geri dönersiniz."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/account",
+              "label": "Giriş yap / Hesabım"
+            },
+            {
+              "href": "/privacy",
+              "label": "Gizlilik Politikası"
+            }
+          ]
+        }
+      ]
+    },
+    "contact-support": {
+      "title": "Destek ile iletişim",
+      "summary": "Destek sayfasındaki yapay zekâ asistanımız 7/24, birçok dilde yanıt verir ve gerektiğinde konuşmayı ekibimizden bir kişiye devreder. E-posta: support@primesimobile.com.",
+      "body": [
+        {
+          "type": "h",
+          "text": "7/24 destek asistanı"
+        },
+        {
+          "type": "p",
+          "text": "Destek sayfasında bir konuşma başlatın. Giriş yaptıysanız asistan siparişlerinizi ve eSIM'lerinizi görerek size özel yanıt verir. Türkçe, İngilizce ve diğer birçok dilde yazabilirsiniz."
+        },
+        {
+          "type": "h",
+          "text": "Ekibimizden bir kişiye ulaşmak"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Asistan çözemediği konuları veya sizin talep ettiğiniz durumları ekibimize devreder.",
+            "İade talepleri her zaman bir kişi tarafından incelenir.",
+            "Konuşma geçmişiniz Destek sayfasında kalır; yanıt geldiğinde aynı konuşmadan devam edersiniz."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "E-posta"
+        },
+        {
+          "type": "p",
+          "text": "support@primesimobile.com adresine yazabilirsiniz. Daha hızlı yardım için sipariş numaranızı, telefon modelinizi ve bulunduğunuz ülkeyi ekleyin."
+        },
+        {
+          "type": "warn",
+          "text": "Kart numaranızı, şifrelerinizi veya doğrulama kodlarınızı hiçbir zaman sohbete ya da e-postaya yazmayın. PrimeSIM bunları asla istemez."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/support",
+              "label": "Destek sayfası"
+            },
+            {
+              "href": "mailto:support@primesimobile.com",
+              "label": "support@primesimobile.com"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

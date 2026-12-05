@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Cuenta"
+  },
+  "signin": {
+    "title": "Entra en PrimeSIM",
+    "newHere": "¿Primera vez aquí? Al entrar se crea tu cuenta.",
+    "noPassword": "Sin contraseña: te enviamos por correo un enlace de acceso seguro.",
+    "email": "Correo electrónico",
+    "send": "Enviar enlace de acceso",
+    "sent": "Hemos enviado un enlace de acceso a {email}. Ábrelo en este dispositivo.",
+    "agree": "Al continuar aceptas las <a>Condiciones</a> y la <p>Política de privacidad</p>."
+  },
+  "social": {
+    "cta": "Continuar con {name}",
+    "notEnabled": "Esta opción de acceso se está activando; por ahora usa el correo electrónico.",
+    "cancelled": "Se canceló el acceso. Puedes intentarlo de nuevo o usar el correo electrónico.",
+    "failed": "No hemos podido iniciar tu sesión con esa opción. Inténtalo de nuevo o usa el correo electrónico.",
+    "or": "o"
+  },
+  "page": {
+    "title": "Tu cuenta",
+    "walletBalance": "Saldo del monedero",
+    "walletLink": "Recargar o ver el historial",
+    "cashback": "Cashback",
+    "cashbackSub": "de cada pago con tarjeta, de vuelta a tu monedero",
+    "esims": "Mis eSIM",
+    "esimsLink": "Instalar y gestionar",
+    "signOut": "Cerrar sesión"
+  },
+  "invite": {
+    "title": "Invita a tus amigos y gana {amount}",
+    "text": "Cuando un amigo haga su primera compra con tu enlace, recibirás {amount} en tu monedero.",
+    "copy": "Copiar enlace",
+    "copied": "Copiado"
+  },
+  "referral": {
+    "title": "¿Tienes un código de invitación?",
+    "text": "Aplícalo antes de tu primera compra.",
+    "placeholder": "p. ej. C348AF05",
+    "apply": "Aplicar",
+    "applied": "Código de invitación aplicado."
+  }
+}

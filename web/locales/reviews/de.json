@@ -1,0 +1,42 @@
+{
+  "home": {
+    "title": "Das sagen Reisende",
+    "intro": "Echte Bewertungen von verifizierten PrimeSIM-Kunden — gute wie schlechte. Jede Bewertung stammt aus einer abgeschlossenen Bestellung.",
+    "outOf": "von 5",
+    "count_one": "{count} verifizierte Bewertung",
+    "count_other": "{count} verifizierte Bewertungen",
+    "label": "Kundenbewertungen",
+    "pause": "Bewertungslaufband anhalten",
+    "play": "Bewertungslaufband starten"
+  },
+  "card": {
+    "verified": "Verifizierter Kauf",
+    "anonymous": "Anonymer Reisender",
+    "stars": "{n} von 5 Sternen"
+  },
+  "prompt": {
+    "title": "Wie war Ihre Verbindung auf der Reise?",
+    "intro": "Bewerten Sie Ihre eSIM. Ihre Bewertung wird nach einer kurzen Prüfung durch unser Team veröffentlicht — ob positiv oder negativ.",
+    "rating": "Ihre Bewertung",
+    "titleLabel": "Titel (optional)",
+    "titlePh": "z. B. Hat sofort nach der Landung funktioniert",
+    "bodyLabel": "Ihr Text (optional)",
+    "bodyPh": "Netzabdeckung, Geschwindigkeit, Einrichtung, Support… Bitte keine Telefonnummern, E-Mail-Adressen oder Links angeben.",
+    "anonymous": "Als „Anonymer Reisender“ veröffentlichen",
+    "submit": "Bewertung senden",
+    "sending": "Wird gesendet…",
+    "later": "Nicht jetzt",
+    "pickRating": "Bitte wählen Sie 1 bis 5 Sterne.",
+    "thanks": "Vielen Dank! Ihre Bewertung erscheint nach der Prüfung.",
+    "pending": "Ihre Bewertung wartet auf die Prüfung.",
+    "published": "Ihre Bewertung ist veröffentlicht. Vielen Dank!",
+    "rejected": "Ihre Bewertung wurde nicht veröffentlicht.",
+    "reason": "Grund",
+    "edit": "Bearbeiten",
+    "error": "Ihre Bewertung konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
+    "order": "Bestellung {no}",
+    "star_one": "{count} Stern",
+    "star_other": "{count} Sterne",
+    "shownAs": "Angezeigt als „{name}“"
+  }
+}

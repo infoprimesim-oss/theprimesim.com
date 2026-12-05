@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "refund": "Refund Policy"
+  },
+  "note": {
+    "binding": "Legally binding version: English",
+    "bindingText": "The text below is shown in English, the legally binding version. Headings are translated for your convenience.",
+    "translated": "This translation is provided for your convenience. If the versions differ, the English version is legally binding.",
+    "viewEnglish": "Read the English version"
+  },
+  "terms": {
+    "title": "Terms & Conditions"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "updated": "Last updated: {date}"
+  },
+  "privacyH": {
+    "collect": "Data we collect",
+    "why": "Why we use it",
+    "ai": "AI-assisted support",
+    "share": "Who we share data with",
+    "keep": "How long we keep it",
+    "rights": "Your rights",
+    "contact": "Contact"
+  },
+  "privacyBody": {
+    "intro": "This policy explains how Prime Telekom & Teknoloji A.S. (“PrimeSIM”, “we”), established in Türkiye, processes personal data when you use theprimesim.com, primesimobile.com and the PrimeSIM apps. We act as data controller under the Turkish Personal Data Protection Law No. 6698 (KVKK) and, where it applies, the EU General Data Protection Regulation (GDPR).",
+    "c1": "<b>Account data:</b> e-mail address and, if you provide it, your name.",
+    "c2": "<b>Order data:</b> plans purchased, eSIM identifiers (ICCID), activation status and data usage, wallet, cashback and referral records.",
+    "c3": "<b>Payment data:</b> processed by Stripe. We receive the payment status and a reference, never your full card number.",
+    "c4": "<b>Support data:</b> messages you send to our support team or AI assistant.",
+    "c5": "<b>Technical data:</b> IP address, device and browser information and security logs.",
+    "w1": "To create your account, deliver and support your eSIM and manage your wallet (performance of the contract).",
+    "w2": "To prevent fraud and abuse and keep the service secure (legitimate interest).",
+    "w3": "To meet accounting, tax and telecommunications obligations (legal obligation).",
+    "w4": "To send marketing messages only if you have agreed to receive them (consent, which you can withdraw at any time).",
+    "ai": "Our support assistant uses an AI model to answer your questions. It sees your message and the account information needed to help (for example your eSIM status). It cannot approve refunds or change your account; those requests go to a person.",
+    "share": "Only service providers that help us run PrimeSIM, under data processing agreements: our mobile network partners (to issue and operate your eSIM), Stripe (payments), Supabase (database, hosted in the EU – Frankfurt), Vercel (website hosting and AI gateway) and the AI model provider used by our support assistant. Some providers process data outside Türkiye; where required we rely on appropriate safeguards and, under KVKK, your explicit consent or the applicable transfer mechanisms. We do not sell personal data.",
+    "keep": "Account and order data for as long as your account is active and afterwards for the periods required by law (generally up to 10 years for accounting records). Support messages for up to 3 years.",
+    "rights": "You may request access to, correction or deletion of your data, object to processing, request restriction or data portability, and withdraw consent, as provided by KVKK Article 11 and the GDPR. Write to <a>support@primesimobile.com</a>. You may also complain to the Turkish Personal Data Protection Authority (KVKK) or your local EU supervisory authority."
+  },
+  "refund": {
+    "title": "Refund Policy",
+    "updated": "Last updated: {date} (unused-eSIM refunds)",
+    "partOf": "Part of the <a>Terms & Conditions</a> (article 5.4)"
+  },
+  "refundH": {
+    "when": "When you are entitled to a remedy",
+    "not": "Not covered",
+    "how": "How to ask"
+  },
+  "refundBody": {
+    "intro": "eSIM plans are digital services delivered instantly. Customer satisfaction comes first: <b>any plan whose eSIM profile has not been installed or used can be refunded on request.</b> Each request is reviewed and approved by our team.",
+    "r1": "<b>Unused eSIM</b> — the eSIM profile was never installed on a device and no data was used. Full refund to your PrimeSIM wallet or to the original card, after review by our team.",
+    "r2": "<b>We could not deliver the service through our fault</b> — for example the eSIM could not be installed on a compatible, unlocked device, or there is no network service in a covered destination, and our support team could not fix it. You receive credit to your PrimeSIM wallet for the affected plan, or a replacement eSIM.",
+    "r3": "<b>Duplicate or erroneous charge</b> — refunded to the original payment method.",
+    "r4": "<b>Contract terminated by you for cause</b> (Terms, article 7.5) — refund in proportion to the part of the service you could not use.",
+    "n1": "Devices that are not eSIM-compatible or are carrier-locked.",
+    "n2": "Deleting or removing an installed eSIM.",
+    "n3": "Speed reduction after the fair-use limit on unlimited plans (full speed up to 50 GB).",
+    "how": "Open a conversation on our <a>help page</a> or write to <m>support@primesimobile.com</m> with your order number. For an unused eSIM, ask before the plan's validity ends. We answer within 2 business days. Cashback earned on a refunded order is deducted from the amount credited."
+  }
+}

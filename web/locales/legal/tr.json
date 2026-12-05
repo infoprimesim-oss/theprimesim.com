@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "terms": "Kullanım Koşulları",
+    "privacy": "Gizlilik Politikası",
+    "refund": "İade Politikası"
+  },
+  "note": {
+    "binding": "Hukuken bağlayıcı sürüm: İngilizce",
+    "bindingText": "Aşağıdaki metin, hukuken bağlayıcı sürüm olan İngilizce olarak gösterilmektedir. Başlıklar kolaylık sağlamak için çevrilmiştir.",
+    "translated": "Bu çeviri size kolaylık sağlamak için sunulmuştur. Sürümler arasında fark olması hâlinde İngilizce sürüm hukuken bağlayıcıdır.",
+    "viewEnglish": "İngilizce sürümü oku"
+  },
+  "terms": {
+    "title": "Kullanım Koşulları"
+  },
+  "privacy": {
+    "title": "Gizlilik Politikası",
+    "updated": "Son güncelleme: {date}"
+  },
+  "privacyH": {
+    "collect": "Topladığımız veriler",
+    "why": "Verileri neden kullanıyoruz",
+    "ai": "Yapay zekâ destekli destek",
+    "share": "Verileri kimlerle paylaşıyoruz",
+    "keep": "Verileri ne kadar süre saklıyoruz",
+    "rights": "Haklarınız",
+    "contact": "İletişim"
+  },
+  "privacyBody": {
+    "intro": "Bu politika, Türkiye'de kurulu Prime Telekom & Teknoloji A.Ş.'nin (“PrimeSIM”, “biz”) theprimesim.com, primesimobile.com ve PrimeSIM uygulamalarını kullandığınızda kişisel verileri nasıl işlediğini açıklar. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve uygulanabildiği durumlarda AB Genel Veri Koruma Tüzüğü (GDPR) kapsamında veri sorumlusu olarak hareket ederiz.",
+    "c1": "<b>Hesap verileri:</b> e-posta adresiniz ve paylaşmanız hâlinde adınız.",
+    "c2": "<b>Sipariş verileri:</b> satın alınan paketler, eSIM tanımlayıcıları (ICCID), etkinleştirme durumu ve veri kullanımı, cüzdan, cashback ve davet kayıtları.",
+    "c3": "<b>Ödeme verileri:</b> Stripe tarafından işlenir. Bize yalnızca ödeme durumu ve bir referans ulaşır; kart numaranızın tamamı hiçbir zaman ulaşmaz.",
+    "c4": "<b>Destek verileri:</b> destek ekibimize veya yapay zekâ asistanımıza gönderdiğiniz mesajlar.",
+    "c5": "<b>Teknik veriler:</b> IP adresi, cihaz ve tarayıcı bilgileri ile güvenlik kayıtları.",
+    "w1": "Hesabınızı oluşturmak, eSIM'inizi teslim etmek ve desteklemek, cüzdanınızı yönetmek için (sözleşmenin ifası).",
+    "w2": "Dolandırıcılığı ve kötüye kullanımı önlemek, hizmeti güvende tutmak için (meşru menfaat).",
+    "w3": "Muhasebe, vergi ve telekomünikasyon yükümlülüklerini yerine getirmek için (hukuki yükümlülük).",
+    "w4": "Yalnızca kabul etmeniz hâlinde pazarlama iletileri göndermek için (açık rıza; dilediğiniz zaman geri alabilirsiniz).",
+    "ai": "Destek asistanımız sorularınızı yanıtlamak için bir yapay zekâ modeli kullanır. Asistan, mesajınızı ve size yardımcı olmak için gereken hesap bilgilerini (örneğin eSIM durumunuzu) görür. İadeleri onaylayamaz ve hesabınızda değişiklik yapamaz; bu talepler bir yetkiliye iletilir.",
+    "share": "Verileri yalnızca PrimeSIM'i işletmemize yardımcı olan hizmet sağlayıcılarla, veri işleme sözleşmeleri kapsamında paylaşırız: mobil şebeke ortaklarımız (eSIM'inizi oluşturmak ve işletmek için), Stripe (ödemeler), Supabase (veritabanı; AB'de, Frankfurt'ta barındırılır), Vercel (web sitesi barındırma ve yapay zekâ ağ geçidi) ve destek asistanımızın kullandığı yapay zekâ modeli sağlayıcısı. Bazı sağlayıcılar verileri Türkiye dışında işler; gerekli hâllerde uygun güvencelere ve KVKK kapsamında açık rızanıza veya geçerli aktarım mekanizmalarına dayanırız. Kişisel verileri satmayız.",
+    "keep": "Hesap ve sipariş verilerini hesabınız etkin olduğu sürece ve sonrasında mevzuatın öngördüğü süreler boyunca (muhasebe kayıtları için genellikle 10 yıla kadar) saklarız. Destek mesajları en fazla 3 yıl saklanır.",
+    "rights": "KVKK'nın 11. maddesi ve GDPR uyarınca verilerinize erişim, verilerin düzeltilmesi veya silinmesi, işlemeye itiraz, işlemenin kısıtlanması, veri taşınabilirliği ve rızanızı geri alma haklarına sahipsiniz. Talepleriniz için <a>support@primesimobile.com</a> adresine yazabilirsiniz. Ayrıca Kişisel Verileri Koruma Kurumu'na (KVKK) veya bulunduğunuz AB ülkesindeki denetim makamına şikâyette bulunabilirsiniz."
+  },
+  "refund": {
+    "title": "İade Politikası",
+    "updated": "Son güncelleme: {date} (kullanılmamış eSIM iadeleri)",
+    "partOf": "<a>Kullanım Koşulları</a>'nın bir parçasıdır (madde 5.4)"
+  },
+  "refundH": {
+    "when": "Hangi durumlarda telafi hakkınız var",
+    "not": "Kapsam dışı",
+    "how": "Nasıl talep edilir"
+  },
+  "refundBody": {
+    "intro": "eSIM paketleri anında teslim edilen dijital hizmetlerdir. Müşteri memnuniyeti önceliğimizdir: <b>eSIM profili yüklenmemiş ve kullanılmamış her paket için iade talep edilebilir.</b> Her talep ekibimiz tarafından incelenir ve onaylanır.",
+    "r1": "<b>Kullanılmamış eSIM</b> — eSIM profili hiçbir cihaza yüklenmemiş ve veri kullanılmamıştır. Ekibimizin incelemesinin ardından PrimeSIM cüzdanınıza veya ödeme yaptığınız karta tam iade yapılır.",
+    "r2": "<b>Hizmeti bizden kaynaklanan bir nedenle sunamadık</b> — örneğin eSIM uyumlu ve kilitsiz bir cihaza kurulamadı veya kapsanan bir destinasyonda şebeke hizmeti yok ve destek ekibimiz sorunu çözemedi. Etkilenen paket için PrimeSIM cüzdanınıza kredi ya da yeni bir eSIM verilir.",
+    "r3": "<b>Mükerrer veya hatalı ödeme</b> — ödemenin yapıldığı yönteme iade edilir.",
+    "r4": "<b>Sözleşmenin tarafınızca haklı nedenle feshi</b> (Koşullar, madde 7.5) — hizmetin kullanamadığınız kısmı oranında iade yapılır.",
+    "n1": "eSIM uyumlu olmayan veya operatöre kilitli cihazlar.",
+    "n2": "Kurulmuş bir eSIM'in silinmesi veya kaldırılması.",
+    "n3": "Sınırsız paketlerde adil kullanım sınırından sonraki hız düşüşü (50 GB'a kadar tam hız).",
+    "how": "<a>Yardım sayfamızdan</a> bir konuşma başlatın ya da sipariş numaranızla <m>support@primesimobile.com</m> adresine yazın. Kullanılmamış bir eSIM için talebinizi paketin geçerlilik süresi bitmeden iletin. 2 iş günü içinde yanıt veririz. İade edilen siparişten kazanılan cashback, iade edilen tutardan düşülür."
+  }
+}

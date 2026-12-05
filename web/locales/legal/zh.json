@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "terms": "服务条款",
+    "privacy": "隐私政策",
+    "refund": "退款政策"
+  },
+  "note": {
+    "binding": "具有法律约束力的版本：英文",
+    "bindingText": "以下正文以具有法律约束力的英文版本显示。标题已翻译，仅为方便阅读。",
+    "translated": "本译文仅为方便阅读而提供。如有不一致，以具有法律约束力的英文版本为准。",
+    "viewEnglish": "阅读英文版本"
+  },
+  "terms": {
+    "title": "服务条款"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "updated": "最近更新：{date}"
+  },
+  "privacyH": {
+    "collect": "我们收集的数据",
+    "why": "我们为何使用这些数据",
+    "ai": "AI 辅助客服",
+    "share": "我们与谁共享数据",
+    "keep": "我们保存数据的期限",
+    "rights": "您的权利",
+    "contact": "联系方式"
+  },
+  "refund": {
+    "title": "退款政策",
+    "updated": "最近更新：{date}（未使用 eSIM 的退款）",
+    "partOf": "属于<a>服务条款</a>的一部分（第 5.4 条）"
+  },
+  "refundH": {
+    "when": "您有权获得补救的情形",
+    "not": "不在范围内的情形",
+    "how": "如何申请"
+  }
+}

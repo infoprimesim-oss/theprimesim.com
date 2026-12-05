@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "eSIM'lerim"
+  },
+  "page": {
+    "title": "eSIM'lerim",
+    "empty": "Henüz eSIM'iniz yok.",
+    "browse": "Planları incele"
+  },
+  "card": {
+    "iccid": "eSIM · ICCID {iccid}",
+    "test": "Test eSIM'i — test modunda oluşturuldu, bir şebekeye bağlanmaz.",
+    "qrAlt": "eSIM QR kodu",
+    "installIos": "iPhone'a yükle (tek dokunuş)",
+    "step1": "Wi-Fi'a bağlanın.",
+    "step2": "<b>iPhone:</b> yukarıdaki düğmeye dokunun ya da Ayarlar › Hücresel › eSIM Ekle › QR Kodu Kullan yolunu izleyin.",
+    "step3": "<b>Android:</b> Ayarlar › Ağ ve internet › SIM'ler › eSIM ekle yolunu izleyip QR kodunu okutun.",
+    "step4": "Varışta: mobil veri için bu hattı açın ve bu hat için <b>Veri Dolaşımı</b>'nı etkinleştirin.",
+    "showManual": "Elle kurulum bilgilerini göster",
+    "hideManual": "Elle kurulum bilgilerini gizle",
+    "smdp": "SM-DP+ adresi",
+    "activation": "Etkinleştirme kodu"
+  },
+  "status": {
+    "pending": "Beklemede",
+    "issued": "Kuruluma hazır",
+    "released": "Kuruluma hazır",
+    "installed": "Kuruldu",
+    "active": "Etkin",
+    "inactive": "Etkin değil",
+    "suspended": "Askıda",
+    "depleted": "Veri tükendi",
+    "expired": "Süresi doldu",
+    "cancelled": "İptal edildi"
+  }
+}

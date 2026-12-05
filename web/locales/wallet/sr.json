@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "title": "Novčanik"
+  },
+  "page": {
+    "title": "Novčanik",
+    "balance": "Stanje",
+    "balanceSub": "Koristi se automatski pri plaćanju. Na plaćanja karticom dobijate {pct} cashback-a.",
+    "topupTitle": "Dopuna",
+    "amountLabel": "Iznos (USD, 5–500)",
+    "redirecting": "Preusmeravanje…",
+    "topupBtn": "Dopuni {amount}",
+    "topupOk": "Dopuna je primljena. Hvala!",
+    "toppedUp": "Novčanik je dopunjen.",
+    "history": "Istorija",
+    "noTx": "Još nema transakcija."
+  },
+  "cols": {
+    "date": "Datum",
+    "type": "Vrsta",
+    "amount": "Iznos"
+  },
+  "kind": {
+    "topup": "Dopuna",
+    "purchase": "Kupovina eSIM-a",
+    "cashback": "Cashback",
+    "cashbackReversed": "Cashback poništen",
+    "refund": "Povraćaj",
+    "referral": "Bonus za preporuku",
+    "adjustment": "Korekcija",
+    "expiry": "Istekao kredit"
+  },
+  "tier": {
+    "label": "Cashback nivo",
+    "progress": "Napredak do sledećeg nivoa",
+    "next": "Potrošite još {amount} da biste dostigli nivo {tier} ({pct} cashback-a).",
+    "top": "Na našem ste najvišem nivou.",
+    "spent_one": "{amount} potrošeno u poslednjih mesec dana.",
+    "spent_other": "{amount} potrošeno u poslednjih {count} meseci.",
+    "spent_few": "{amount} potrošeno u poslednja {count} meseca."
+  },
+  "expiring": {
+    "line": "{amount} cashback-a ističe {date}",
+    "note_one": "Kredit od cashback-a i preporuka troši se prvi i ističe {count} dan nakon što je zarađen. Dopune nikada ne ističu.",
+    "note_other": "Kredit od cashback-a i preporuka troši se prvi i ističe {count} dana nakon što je zarađen. Dopune nikada ne ističu."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Vaša porudžbina"
+  },
+  "state": {
+    "confirming": "Potvrđujemo vašu uplatu kod Stripe-a…",
+    "notConfirmed": "Uplata još nije potvrđena. Ako vam je novac skinut, eSIM će se uskoro pojaviti u odeljku Moji eSIM-ovi.",
+    "missing": "Porudžbina nije pronađena.",
+    "orderNo": "Porudžbina {no}"
+  },
+  "error": {
+    "title": "Nešto zahteva vašu pažnju",
+    "contact": "Kontaktirajte podršku"
+  },
+  "cancelled": {
+    "title": "Plaćanje je otkazano",
+    "text": "Novac nije naplaćen. Možete pokušati ponovo.",
+    "retry": "Pokušaj plaćanje ponovo"
+  },
+  "pending": {
+    "title": "Čeka se uplata",
+    "complete": "Završi plaćanje"
+  },
+  "done": {
+    "title": "Vaš eSIM je spreman 🎉",
+    "total": "Ukupno {amount}",
+    "paid": "Plaćeno: {list}",
+    "wallet": "novčanik {amount}",
+    "card": "kartica {amount}",
+    "cashback": "<b>{amount} cashback-a</b> dodato je u vaš novčanik",
+    "find": "Ovaj eSIM uvek možete pronaći u odeljku <a>Moji eSIM-ovi</a>. Treba vam pomoć? Naš <s>asistent je tu 24/7</s>."
+  }
+}

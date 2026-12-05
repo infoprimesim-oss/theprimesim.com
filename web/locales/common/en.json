@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "PrimeSIM — One eSIM. 200+ destinations. Roaming fees, solved.",
+    "description": "Instant eSIM data plans for 200+ destinations. Roaming fees, solved. Secure payment by Stripe, instant QR delivery, cashback wallet and 24/7 AI support. Connectivity platform for airlines, banks and travel brands.",
+    "ogTitle": "PrimeSIM — The Future of Connection",
+    "ogDescription": "One eSIM. 200+ destinations. Roaming fees, solved.",
+    "keywords": "travel eSIM, data plan, roaming, mobile internet abroad"
+  },
+  "nav": {
+    "main": "Main menu",
+    "plans": "Plans",
+    "business": "For business",
+    "help": "Help",
+    "signIn": "Sign in",
+    "profile": "Your profile",
+    "esims": "My eSIMs",
+    "wallet": "Wallet",
+    "calls": "Calls",
+    "account": "Account",
+    "signOut": "Sign out"
+  },
+  "lang": {
+    "label": "Language"
+  },
+  "footer": {
+    "tagline": "The Future of Connection",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "refund": "Refund policy",
+    "help": "Help center",
+    "support": "Support"
+  },
+  "ui": {
+    "loading": "Loading…",
+    "breadcrumb": "Breadcrumb"
+  },
+  "regions": {
+    "europe": "Europe",
+    "asia": "Asia",
+    "balkans": "Balkans",
+    "middleEast": "Middle East",
+    "caribbean": "Caribbean",
+    "northAmerica": "North America",
+    "southAmerica": "South America",
+    "oceania": "Oceania",
+    "africa": "Africa",
+    "global": "Global"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist or has moved.",
+    "home": "Back to the home page"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "text": "Please try again. If the problem continues, contact our support team.",
+    "retry": "Try again",
+    "generic": "Something went wrong. Please try again.",
+    "rateLimit": "Too many attempts. Please wait a minute and try again.",
+    "network": "Connection problem. Check your internet and try again.",
+    "session": "Your session has expired. Please sign in again."
+  },
+  "ticker": {
+    "pause": "Pause ticker",
+    "play": "Play ticker"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "terms": "Kushtet e përdorimit",
+    "privacy": "Politika e privatësisë",
+    "refund": "Politika e rimbursimit"
+  },
+  "note": {
+    "binding": "Versioni ligjërisht i detyrueshëm: anglisht",
+    "bindingText": "Teksti më poshtë shfaqet në anglisht, që është versioni ligjërisht i detyrueshëm. Titujt janë përkthyer për lehtësinë tuaj.",
+    "translated": "Ky përkthim ofrohet për lehtësinë tuaj. Në rast mospërputhjeje, ligjërisht i detyrueshëm është versioni në anglisht.",
+    "viewEnglish": "Lexo versionin në anglisht"
+  },
+  "terms": {
+    "title": "Kushtet e përdorimit"
+  },
+  "privacy": {
+    "title": "Politika e privatësisë",
+    "updated": "Përditësuar së fundi: {date}"
+  },
+  "privacyH": {
+    "collect": "Të dhënat që mbledhim",
+    "why": "Pse i përdorim",
+    "ai": "Mbështetje me ndihmën e IA-së",
+    "share": "Me kë i ndajmë të dhënat",
+    "keep": "Sa gjatë i ruajmë",
+    "rights": "Të drejtat tuaja",
+    "contact": "Kontakt"
+  },
+  "refund": {
+    "title": "Politika e rimbursimit",
+    "updated": "Përditësuar së fundi: {date} (rimbursime për eSIM të papërdorura)",
+    "partOf": "Pjesë e <a>Kushteve të përdorimit</a> (neni 5.4)"
+  },
+  "refundH": {
+    "when": "Kur keni të drejtë për zgjidhje",
+    "not": "Çfarë nuk mbulohet",
+    "how": "Si të bëni kërkesë"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "ui": {
+    "title": "ヘルプセンター",
+    "metaDesc": "eSIMとは何か、購入方法、iPhone・Androidへのインストール方法、ウォレットとキャッシュバックの仕組み。PrimeSIMのヘルプ記事。",
+    "intro": "eSIMの購入・インストール・ご利用に必要な情報をまとめました。",
+    "search": "ヘルプ記事を検索",
+    "searchPlaceholder": "例：iPhone インストール、キャッシュバック、つながらない",
+    "noResults": "結果が見つかりません。別の言葉で試すか、サポートチームにご連絡ください。",
+    "stillNeed": "解決しませんか？",
+    "stillNeedText": "24時間365日対応のAIサポートアシスタントがご注文を確認しながらすぐにお答えし、必要なときは担当者に会話を引き継ぎます。",
+    "contact": "サポートに相談",
+    "emailUs": "メールを送る",
+    "back": "ヘルプセンター",
+    "related": "関連記事",
+    "tip": "ヒント",
+    "warn": "ご注意",
+    "stepsLabel": "手順",
+    "results_one": "{count}件の結果",
+    "results_other": "{count}件の結果",
+    "articles_one": "記事{count}件",
+    "articles_other": "記事{count}件"
+  },
+  "categories": {
+    "basics": {
+      "title": "eSIMの基本",
+      "desc": "eSIMとは何か、対応するスマートフォン"
+    },
+    "buying": {
+      "title": "購入と返金",
+      "desc": "プラン選び、お支払い、プロモコード、返金"
+    },
+    "setup": {
+      "title": "インストールと開通",
+      "desc": "iPhone・Androidでの設定手順"
+    },
+    "usage": {
+      "title": "使い方とトラブル解決",
+      "desc": "データローミング、APN、プランの有効期間"
+    },
+    "wallet": {
+      "title": "ウォレットと特典",
+      "desc": "キャッシュバック、ランク、紹介ボーナス"
+    },
+    "account": {
+      "title": "アカウントとサポート",
+      "desc": "ログイン方法とお問い合わせ先"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Portefeuille"
+  },
+  "page": {
+    "title": "Portefeuille",
+    "balance": "Solde",
+    "balanceSub": "Utilisé automatiquement au paiement. Vous gagnez {pct} de cashback sur les paiements par carte.",
+    "topupTitle": "Recharger",
+    "amountLabel": "Montant (USD, 5–500)",
+    "redirecting": "Redirection…",
+    "topupBtn": "Recharger {amount}",
+    "topupOk": "Recharge reçue. Merci !",
+    "toppedUp": "Portefeuille rechargé.",
+    "history": "Historique",
+    "noTx": "Aucune transaction pour le moment."
+  },
+  "cols": {
+    "date": "Date",
+    "type": "Type",
+    "amount": "Montant"
+  },
+  "kind": {
+    "topup": "Recharge",
+    "purchase": "Achat d'eSIM",
+    "cashback": "Cashback",
+    "cashbackReversed": "Cashback annulé",
+    "refund": "Remboursement",
+    "referral": "Bonus de parrainage",
+    "adjustment": "Ajustement",
+    "expiry": "Crédit expiré"
+  },
+  "tier": {
+    "label": "Niveau de cashback",
+    "progress": "Progression vers le niveau suivant",
+    "next": "Dépensez encore {amount} pour atteindre {tier} ({pct} de cashback).",
+    "top": "Vous êtes à notre niveau le plus élevé.",
+    "spent_one": "{amount} dépensés au cours du dernier mois.",
+    "spent_other": "{amount} dépensés au cours des {count} derniers mois."
+  },
+  "expiring": {
+    "line": "{amount} de cashback expirent le {date}",
+    "note_one": "Le crédit de cashback et de parrainage est utilisé en premier et expire {count} jour après son obtention. Les recharges n'expirent jamais.",
+    "note_other": "Le crédit de cashback et de parrainage est utilisé en premier et expire {count} jours après son obtention. Les recharges n'expirent jamais."
+  }
+}

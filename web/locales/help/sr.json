@@ -1,0 +1,51 @@
+{
+  "ui": {
+    "title": "Centar za pomoć",
+    "metaDesc": "Šta je eSIM, kako se kupuje, kako se instalira na iPhone i Android i kako rade novčanik i cashback. PrimeSIM članci pomoći.",
+    "intro": "Sve što vam treba da kupite, instalirate i koristite svoj eSIM.",
+    "search": "Pretraži članke pomoći",
+    "searchPlaceholder": "npr. iPhone instalacija, cashback, nema interneta",
+    "noResults": "Nema rezultata. Probajte drugu reč ili pišite našem timu podrške.",
+    "stillNeed": "I dalje vam treba pomoć?",
+    "stillNeedText": "Naš AI asistent podrške dostupan je 24/7, vidi vaše porudžbine i odmah odgovara, a kad god zatreba predaje razgovor osobi iz našeg tima.",
+    "contact": "Razgovarajte sa podrškom",
+    "emailUs": "Pišite nam",
+    "back": "Centar za pomoć",
+    "related": "Povezani članci",
+    "tip": "Savet",
+    "warn": "Pažnja",
+    "stepsLabel": "Koraci",
+    "results_one": "{count} rezultat",
+    "results_other": "{count} rezultata",
+    "articles_one": "{count} članak",
+    "articles_other": "{count} članaka",
+    "results_few": "{count} rezultata",
+    "articles_few": "{count} članka"
+  },
+  "categories": {
+    "basics": {
+      "title": "Osnove eSIM-a",
+      "desc": "Šta je eSIM i koji telefoni ga podržavaju"
+    },
+    "buying": {
+      "title": "Kupovina i povraćaj",
+      "desc": "Izbor paketa, plaćanje, promo kodovi, povraćaj novca"
+    },
+    "setup": {
+      "title": "Instalacija i aktivacija",
+      "desc": "Podešavanje korak po korak na iPhone-u i Androidu"
+    },
+    "usage": {
+      "title": "Korišćenje i rešavanje problema",
+      "desc": "Roming podataka, APN, važenje paketa"
+    },
+    "wallet": {
+      "title": "Novčanik i nagrade",
+      "desc": "Cashback, nivoi, bonus za preporuku"
+    },
+    "account": {
+      "title": "Nalog i podrška",
+      "desc": "Opcije prijave i kako da nas kontaktirate"
+    }
+  }
+}

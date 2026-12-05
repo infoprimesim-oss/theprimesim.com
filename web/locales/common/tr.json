@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "PrimeSIM — Bir adet eSIM. 200'den fazla destinasyon. Dolaşım ücretleri sorunu çözüldü.",
+    "description": "200'den fazla destinasyon için anında eSIM veri paketleri. Dolaşım ücretleri sorunu çözüldü. Stripe ile güvenli ödeme, anında QR teslimi, cashback cüzdanı ve 7/24 yapay zekâ destek. Havayolları, bankalar ve seyahat markaları için bağlantı platformu.",
+    "ogTitle": "PrimeSIM — Bağlantının Geleceği",
+    "ogDescription": "Bir adet eSIM. 200'den fazla destinasyon. Dolaşım ücretleri sorunu çözüldü.",
+    "keywords": "seyahat eSIM'i, veri paketi, dolaşım, yurt dışında mobil internet"
+  },
+  "nav": {
+    "main": "Ana menü",
+    "plans": "Planlar",
+    "business": "İşletmeler İçin",
+    "help": "Yardım",
+    "signIn": "Giriş yap",
+    "profile": "Profiliniz",
+    "esims": "eSIM'lerim",
+    "wallet": "Cüzdan",
+    "calls": "Aramalar",
+    "account": "Hesap",
+    "signOut": "Çıkış yap"
+  },
+  "lang": {
+    "label": "Dil"
+  },
+  "footer": {
+    "tagline": "Bağlantının Geleceği",
+    "terms": "Koşullar",
+    "privacy": "Gizlilik",
+    "refund": "İade politikası",
+    "help": "Yardım merkezi",
+    "support": "Destek"
+  },
+  "ui": {
+    "loading": "Yükleniyor…",
+    "breadcrumb": "Sayfa yolu"
+  },
+  "regions": {
+    "europe": "Avrupa",
+    "asia": "Asya",
+    "balkans": "Balkanlar",
+    "middleEast": "Orta Doğu",
+    "caribbean": "Karayipler",
+    "northAmerica": "Kuzey Amerika",
+    "southAmerica": "Güney Amerika",
+    "oceania": "Okyanusya",
+    "africa": "Afrika",
+    "global": "Küresel"
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "text": "Aradığınız sayfa mevcut değil ya da taşınmış.",
+    "home": "Ana sayfaya dön"
+  },
+  "error": {
+    "title": "Bir sorun oluştu",
+    "text": "Lütfen tekrar deneyin. Sorun devam ederse destek ekibimize yazın.",
+    "retry": "Tekrar dene",
+    "generic": "Bir sorun oluştu. Lütfen tekrar deneyin.",
+    "rateLimit": "Çok fazla deneme yapıldı. Lütfen bir dakika bekleyip tekrar deneyin.",
+    "network": "Bağlantı sorunu. İnternetinizi kontrol edip tekrar deneyin.",
+    "session": "Oturumunuzun süresi doldu. Lütfen yeniden giriş yapın."
+  },
+  "ticker": {
+    "pause": "Bandı durdur",
+    "play": "Bandı oynat"
+  }
+}

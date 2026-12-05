@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Il tuo ordine"
+  },
+  "state": {
+    "confirming": "Conferma del pagamento con Stripe in corso…",
+    "notConfirmed": "Pagamento non ancora confermato. Se l'addebito è avvenuto, la tua eSIM comparirà a breve in Le mie eSIM.",
+    "missing": "Ordine non trovato.",
+    "orderNo": "Ordine {no}"
+  },
+  "error": {
+    "title": "C'è qualcosa da verificare",
+    "contact": "Contatta il supporto"
+  },
+  "cancelled": {
+    "title": "Pagamento annullato",
+    "text": "Non è stato addebitato nulla. Puoi riprovare.",
+    "retry": "Riprova il pagamento"
+  },
+  "pending": {
+    "title": "In attesa di pagamento",
+    "complete": "Completa il pagamento"
+  },
+  "done": {
+    "title": "La tua eSIM è pronta 🎉",
+    "total": "Totale {amount}",
+    "paid": "Pagato: {list}",
+    "wallet": "portafoglio {amount}",
+    "card": "carta {amount}",
+    "cashback": "<b>{amount} di cashback</b> aggiunti al tuo portafoglio",
+    "find": "Trovi sempre questa eSIM in <a>Le mie eSIM</a>. Serve aiuto? Il nostro <s>assistente 24/7</s> è qui."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "home": {
+    "title": "Ce que disent les voyageurs",
+    "intro": "De vrais avis de clients PrimeSIM vérifiés — bons comme mauvais. Chaque avis provient d'une commande terminée.",
+    "outOf": "sur 5",
+    "count_one": "{count} avis vérifié",
+    "count_other": "{count} avis vérifiés",
+    "label": "Avis clients",
+    "pause": "Mettre en pause le bandeau des avis",
+    "play": "Relancer le bandeau des avis"
+  },
+  "card": {
+    "verified": "Achat vérifié",
+    "anonymous": "Voyageur anonyme",
+    "stars": "{n} étoiles sur 5"
+  },
+  "prompt": {
+    "title": "Comment était votre connexion pendant le voyage ?",
+    "intro": "Notez votre eSIM. Votre avis est publié après une vérification rapide par notre équipe — qu'il soit positif ou négatif.",
+    "rating": "Votre note",
+    "titleLabel": "Titre (facultatif)",
+    "titlePh": "ex. A fonctionné dès l'atterrissage",
+    "bodyLabel": "Votre avis (facultatif)",
+    "bodyPh": "Couverture, débit, installation, assistance… Merci de ne pas indiquer de numéro de téléphone, d'e-mail ni de lien.",
+    "anonymous": "Publier en tant que « Voyageur anonyme »",
+    "submit": "Envoyer l'avis",
+    "sending": "Envoi…",
+    "later": "Plus tard",
+    "pickRating": "Veuillez choisir de 1 à 5 étoiles.",
+    "thanks": "Merci ! Votre avis apparaîtra après modération.",
+    "pending": "Votre avis est en attente de modération.",
+    "published": "Votre avis est publié. Merci !",
+    "rejected": "Votre avis n'a pas été publié.",
+    "reason": "Motif",
+    "edit": "Modifier",
+    "error": "Impossible d'envoyer votre avis. Veuillez réessayer.",
+    "order": "Commande {no}",
+    "star_one": "{count} étoile",
+    "star_other": "{count} étoiles",
+    "shownAs": "Affiché sous le nom « {name} »"
+  }
+}

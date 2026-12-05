@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "title": "Mbështetja"
+  },
+  "page": {
+    "title": "Ndihmë dhe mbështetje",
+    "intro": "Asistenti ynë përgjigjet 24/7 në gjuhën tuaj dhe ia kalon bisedën një personi kur nevojitet. Mund të na shkruani edhe në <a>support@primesimobile.com</a>.",
+    "signin": "Ju lutemi <a>hyni</a> që të mund të shohim eSIM-et dhe porositë tuaja.",
+    "new": "Bisedë e re",
+    "empty": "Pyesni çfarëdo: instalimi i eSIM-it, nuk ka lidhje, rimbushje, cilën paketë të zgjidhni…",
+    "typing": "Po shkruan…",
+    "handoff": "Një koleg i mbështetjes është njoftuar dhe do t'ju përgjigjet këtu.",
+    "placeholder": "Shkruani mesazhin tuaj…",
+    "send": "Dërgo",
+    "helpCenter": "Kërkoni një përgjigje të shpejtë? Vizitoni <a>Qendrën e ndihmës</a>."
+  },
+  "who": {
+    "customer": "Ju",
+    "ai": "Asistenti PrimeSIM",
+    "agent": "Mbështetja PrimeSIM",
+    "system": "Sistemi"
+  },
+  "status": {
+    "open": "E hapur",
+    "pending": "Në pritje",
+    "in_progress": "Në proces",
+    "waiting_customer": "Në pritje të përgjigjes suaj",
+    "escalated": "Te ekipi ynë",
+    "resolved": "E zgjidhur",
+    "closed": "E mbyllur"
+  }
+}

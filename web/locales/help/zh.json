@@ -1,0 +1,49 @@
+{
+  "ui": {
+    "title": "帮助中心",
+    "metaDesc": "什么是 eSIM、如何购买、如何在 iPhone 和 Android 上安装，以及钱包和返现如何运作。PrimeSIM 帮助文章。",
+    "intro": "购买、安装和使用 eSIM 所需的一切。",
+    "search": "搜索帮助文章",
+    "searchPlaceholder": "例如 iPhone 安装、返现、无法上网",
+    "noResults": "没有结果。请换个关键词，或联系我们的客服团队。",
+    "stillNeed": "还需要帮助？",
+    "stillNeedText": "我们的全天候 AI 客服助手可以查看您的订单并立即解答，必要时会将对话转交给团队成员。",
+    "contact": "联系客服",
+    "emailUs": "发送邮件",
+    "back": "帮助中心",
+    "related": "相关文章",
+    "tip": "提示",
+    "warn": "注意",
+    "stepsLabel": "步骤",
+    "results_one": "{count} 条结果",
+    "results_other": "{count} 条结果",
+    "articles_one": "{count} 篇文章",
+    "articles_other": "{count} 篇文章"
+  },
+  "categories": {
+    "basics": {
+      "title": "eSIM 基础知识",
+      "desc": "什么是 eSIM，哪些手机支持"
+    },
+    "buying": {
+      "title": "购买与退款",
+      "desc": "选择套餐、付款、优惠码、退款"
+    },
+    "setup": {
+      "title": "安装与激活",
+      "desc": "iPhone 和 Android 分步设置"
+    },
+    "usage": {
+      "title": "使用与故障排除",
+      "desc": "数据漫游、APN、套餐有效期"
+    },
+    "wallet": {
+      "title": "钱包与奖励",
+      "desc": "返现、等级、邀请奖励"
+    },
+    "account": {
+      "title": "账户与支持",
+      "desc": "登录方式以及如何联系我们"
+    }
+  }
+}

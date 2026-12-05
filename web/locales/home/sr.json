@@ -1,0 +1,177 @@
+{
+  "hero": {
+    "eyebrow": "Podešavanje jednim dodirom • Podrška 24/7",
+    "title": "Jedan eSIM. Više od 200 destinacija. Troškovi rominga, rešeni.",
+    "subtitle": "Uz PrimeSIM sa sobom nosite vezu, a ne broj. Budite onlajn za manje od minuta uz trenutnu aktivaciju eSIM-a, uštedite do 70% na romingu i uživajte u višejezičnoj podršci 24/7 — sve na jednoj platformi.",
+    "searchLabel": "Pretraži destinacije",
+    "searchPlaceholder": "Kuda putujete? npr. Turska, Evropa, Dubai… ili kod zemlje kao TR",
+    "ctaPlans": "Pogledaj pakete",
+    "ctaCompat": "Proveri kompatibilnost uređaja"
+  },
+  "stats": {
+    "label": "PrimeSIM u brojkama",
+    "items": [
+      {
+        "value": "100k+",
+        "label": "Uspešnih aktivacija eSIM-a"
+      },
+      {
+        "value": "200+",
+        "label": "Destinacija širom sveta"
+      },
+      {
+        "value": "99,9%",
+        "label": "Dostupnost mreže"
+      },
+      {
+        "value": "",
+        "label": "Infrastruktura usklađena sa propisima"
+      }
+    ]
+  },
+  "ticker": {
+    "label": "Akcije i funkcije",
+    "pause": "Pauziraj traku sa akcijama",
+    "play": "Pokreni traku sa akcijama"
+  },
+  "campaigns": {
+    "cashback": {
+      "badge": "Cashback",
+      "text": "5–10% cashback-a na svaku kupovinu karticom — nivoi Silver, Gold i Platinum"
+    },
+    "referral": {
+      "text": "Pozovite prijatelja — 3 $ bonusa u novčanik posle njegove prve kupovine"
+    },
+    "promo": {
+      "text": "Promo kodovi se prihvataju pri plaćanju"
+    },
+    "coverage": {
+      "text": "Više od 200 destinacija · trenutna isporuka QR kodom"
+    },
+    "unlimited": {
+      "text": "Neograničeni paketi sa 50 GB fer korišćenja"
+    },
+    "support": {
+      "text": "AI podrška 24/7 na vašem jeziku"
+    },
+    "crypto": {
+      "badge": "Uskoro",
+      "text": "Plaćanje kriptovalutama — uskoro"
+    }
+  },
+  "preview": {
+    "pill": "Pregled",
+    "text": "Test režim: plaćanja idu preko Stripe test kartica (4242 4242 4242 4242), a eSIM-ovi su test profili koji se ne povezuju. Prodaja uživo počinje kada se poveže naš mrežni partner."
+  },
+  "plans": {
+    "popular": "Međunarodni eSIM-ovi",
+    "popularIntro": "Pametni eSIM paketi za popularne destinacije. Bilo da je reč o jednodnevnom izletu ili jednomesečnom poslovnom putu, PrimeSIM bira za vas najbolju kombinaciju interneta, cene i lokalnog operatera. Vi samo odlučite kuda idete.",
+    "results": "Paketi za „{q}“",
+    "loading": "Učitavanje paketa…",
+    "none": "Nema paketa za „{q}“.",
+    "buy": "Kupi",
+    "buyLabel": "Kupi {name}"
+  },
+  "how": {
+    "title": "Budite onlajn u 3 jednostavna koraka",
+    "intro": "PrimeSIM čini podešavanje eSIM-a jednostavnim i brzim za svakoga. Samo pratite tri koraka.",
+    "steps": [
+      {
+        "title": "Izaberite paket",
+        "body": "Izaberite zemlju ili region u koji putujete, a zatim količinu interneta i trajanje koji odgovaraju vašem putovanju. Svi dostupni paketi na jednom ekranu."
+      },
+      {
+        "title": "Skenirajte QR kod",
+        "body": "Posle kupovine, QR kod vas čeka u vašem PrimeSIM nalogu. eSIM se dodaje u podešavanja uređaja u nekoliko dodira — na iPhone-u jednim dodirom."
+      },
+      {
+        "title": "Povežite se na 4G ili 5G",
+        "body": "Vaša linija je spremna čim avion sleti."
+      }
+    ]
+  },
+  "benefits": {
+    "title": "Zašto PrimeSIM?",
+    "items": [
+      {
+        "title": "Pametno Phoenix rutiranje",
+        "body": "PrimeSIM se u svakoj zemlji povezuje sa više operatera i dinamički balansira kvalitet i cenu. Kada kupite eSIM jednim dodirom, u pozadini se za vas procenjuju stotine opcija."
+      },
+      {
+        "title": "Bez skrivenih troškova i neprijatnih iznenađenja",
+        "body": "Pre plaćanja jasno vidite sve poreze i naknade. Iznos koji izaberete je iznos koji plaćate."
+      },
+      {
+        "title": "Trenutna aktivacija",
+        "body": "Bez dostave, bez fizičke SIM kartice, bez čekanja. Skenirajte QR kod, potvrdite nekoliko koraka i eSIM je spreman. Linija vas čeka čim sletite."
+      },
+      {
+        "title": "Globalna podrška 24/7",
+        "body": "Gde god da ste i koliko god da je sati, naš tim podrške je na jednu poruku od vas — na više jezika, uključujući turski i engleski."
+      },
+      {
+        "title": "Novčanik sa cashback-om",
+        "body": "Vratite 5–10% od dela svake porudžbine plaćenog karticom — nivoi Silver, Gold i Platinum — i potrošite ga na sledeći paket."
+      },
+      {
+        "title": "Neograničeni paketi",
+        "body": "Neograničeni paketi interneta sa politikom fer korišćenja od 50 GB za zahtevne korisnike."
+      }
+    ]
+  },
+  "flags": {
+    "title": "Popularne destinacije",
+    "label": "Popularne destinacije",
+    "pause": "Pauziraj traku sa destinacijama",
+    "play": "Pokreni traku sa destinacijama"
+  },
+  "business": {
+    "kicker": "PrimeSIM za kompanije",
+    "title": "Napravljen za avio-kompanije, onlajn turističke agencije i globalne timove",
+    "intro": "PrimeSIM je potpuno digitalan sloj povezivanja koji kompanijama i partnerima značajno smanjuje troškove rominga. Vaši timovi, klijenti i gosti dobijaju bezbedan i povoljan pristup internetu širom sveta sa jedne platforme.",
+    "cards": [
+      {
+        "title": "Ugrađeni eSIM",
+        "body": "Ugrađena eSIM integracija za avio-kompanije, turoperatore i onlajn agencije."
+      },
+      {
+        "title": "Portal za upravljanje",
+        "body": "Centralni portal za upravljanje sa detaljnim izveštajima o korišćenju za poslovne linije."
+      },
+      {
+        "title": "API / SDK",
+        "body": "API / SDK integracija u vaše aplikacije i programe lojalnosti."
+      },
+      {
+        "title": "Podela prihoda",
+        "body": "Fleksibilni modeli provizije i podele prihoda za partnerstva koja rastu."
+      }
+    ],
+    "cta": "Razgovarajte sa našim timom za partnerstva",
+    "mailSubject": "PrimeSIM partnerstvo"
+  },
+  "app": {
+    "kicker": "PrimeSIM aplikacija",
+    "title": "Svi vaši eSIM-ovi u džepu",
+    "body": "Upravljajte svim eSIM-ovima na jednom mestu, pratite preostali internet, dopunite za nekoliko sekundi i kontaktirajte podršku jednim dodirom. Kuda god da krenete, vaša veza je potpuno pod vašom kontrolom.",
+    "soon": "Aplikacije za iOS i Android — uskoro",
+    "web": "Do tada, upravljajte eSIM-ovima na vebu"
+  },
+  "trust": {
+    "label": "Naša obećanja",
+    "items": [
+      {
+        "title": "Bezbedno plaćanje preko Stripe-a",
+        "body": "Podatke o kartici obrađuje Stripe — PrimeSIM ih nikada ne čuva."
+      },
+      {
+        "title": "AI podrška 24/7",
+        "body": "Pomoć na vašem jeziku u bilo koje doba, uz predaju našem timu."
+      },
+      {
+        "title": "Trenutna isporuka QR kodom",
+        "body": "Vaš eSIM je spreman u nalogu odmah posle plaćanja."
+      }
+    ]
+  }
+}

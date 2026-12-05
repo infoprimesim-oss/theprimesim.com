@@ -1,0 +1,49 @@
+{
+  "ui": {
+    "title": "Qendra e ndihmës",
+    "metaDesc": "Çfarë është eSIM-i, si blihet, si instalohet në iPhone dhe Android dhe si funksionojnë portofoli e cashback-u. Artikujt e ndihmës së PrimeSIM.",
+    "intro": "Gjithçka që ju duhet për të blerë, instaluar dhe përdorur eSIM-in tuaj.",
+    "search": "Kërko në artikujt e ndihmës",
+    "searchPlaceholder": "p.sh. instalim në iPhone, cashback, nuk ka internet",
+    "noResults": "Nuk ka rezultate. Provoni një fjalë tjetër ose shkruajini ekipit tonë të mbështetjes.",
+    "stillNeed": "Ju duhet ende ndihmë?",
+    "stillNeedText": "Asistenti ynë i mbështetjes me IA, i disponueshëm 24/7, i sheh porositë tuaja dhe përgjigjet menjëherë, e kur nevojitet ia kalon bisedën një personi nga ekipi ynë.",
+    "contact": "Fol me mbështetjen",
+    "emailUs": "Na shkruani",
+    "back": "Qendra e ndihmës",
+    "related": "Artikuj të ngjashëm",
+    "tip": "Këshillë",
+    "warn": "Kujdes",
+    "stepsLabel": "Hapat",
+    "results_one": "{count} rezultat",
+    "results_other": "{count} rezultate",
+    "articles_one": "{count} artikull",
+    "articles_other": "{count} artikuj"
+  },
+  "categories": {
+    "basics": {
+      "title": "Bazat e eSIM-it",
+      "desc": "Çfarë është eSIM-i dhe cilët telefona e mbështesin"
+    },
+    "buying": {
+      "title": "Blerja dhe rimbursimet",
+      "desc": "Zgjedhja e paketës, pagesa, kodet promocionale, rimbursimet"
+    },
+    "setup": {
+      "title": "Instalimi dhe aktivizimi",
+      "desc": "Konfigurim hap pas hapi në iPhone dhe Android"
+    },
+    "usage": {
+      "title": "Përdorimi dhe zgjidhja e problemeve",
+      "desc": "Roaming-u i të dhënave, APN, vlefshmëria e paketës"
+    },
+    "wallet": {
+      "title": "Portofoli dhe shpërblimet",
+      "desc": "Cashback, nivele, bonus ftese"
+    },
+    "account": {
+      "title": "Llogaria dhe mbështetja",
+      "desc": "Opsionet e hyrjes dhe si të na kontaktoni"
+    }
+  }
+}

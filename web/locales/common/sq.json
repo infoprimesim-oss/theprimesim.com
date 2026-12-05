@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "PrimeSIM — Një eSIM. Mbi 200 destinacione. Tarifat e roaming-ut, të zgjidhura.",
+    "description": "Paketa interneti eSIM të menjëhershme për mbi 200 destinacione. Tarifat e roaming-ut, të zgjidhura. Pagesë e sigurt me Stripe, dorëzim i menjëhershëm me kod QR, portofol me cashback dhe mbështetje me IA 24/7. Platformë lidhjeje për linja ajrore, banka dhe marka udhëtimi.",
+    "ogTitle": "PrimeSIM — E ardhmja e lidhjes",
+    "ogDescription": "Një eSIM. Mbi 200 destinacione. Tarifat e roaming-ut, të zgjidhura.",
+    "keywords": "eSIM për udhëtime, paketë interneti, roaming, internet celular jashtë vendit"
+  },
+  "nav": {
+    "main": "Menyja kryesore",
+    "plans": "Paketat",
+    "business": "Për biznese",
+    "help": "Ndihmë",
+    "signIn": "Hyr",
+    "profile": "Profili juaj",
+    "esims": "eSIM-et e mia",
+    "wallet": "Portofoli",
+    "calls": "Thirrjet",
+    "account": "Llogaria",
+    "signOut": "Dil"
+  },
+  "lang": {
+    "label": "Gjuha"
+  },
+  "footer": {
+    "tagline": "E ardhmja e lidhjes",
+    "terms": "Kushtet",
+    "privacy": "Privatësia",
+    "refund": "Politika e rimbursimit",
+    "help": "Qendra e ndihmës",
+    "support": "Mbështetja"
+  },
+  "ui": {
+    "loading": "Po ngarkohet…",
+    "breadcrumb": "Shtegu i faqes"
+  },
+  "regions": {
+    "europe": "Evropa",
+    "asia": "Azia",
+    "balkans": "Ballkani",
+    "middleEast": "Lindja e Mesme",
+    "caribbean": "Karaibet",
+    "northAmerica": "Amerika e Veriut",
+    "southAmerica": "Amerika e Jugut",
+    "oceania": "Oqeania",
+    "africa": "Afrika",
+    "global": "Global"
+  },
+  "notFound": {
+    "title": "Faqja nuk u gjet",
+    "text": "Faqja që kërkoni nuk ekziston ose është zhvendosur.",
+    "home": "Kthehu te kreu"
+  },
+  "error": {
+    "title": "Diçka shkoi keq",
+    "text": "Ju lutemi provoni përsëri. Nëse problemi vazhdon, kontaktoni ekipin tonë të mbështetjes.",
+    "retry": "Provo përsëri",
+    "generic": "Diçka shkoi keq. Ju lutemi provoni përsëri.",
+    "rateLimit": "Shumë përpjekje. Prisni një minutë dhe provoni përsëri.",
+    "network": "Problem me lidhjen. Kontrolloni internetin dhe provoni përsëri.",
+    "session": "Sesioni juaj ka skaduar. Ju lutemi hyni përsëri."
+  },
+  "ticker": {
+    "pause": "Ndalo shiritin",
+    "play": "Luaj shiritin"
+  }
+}

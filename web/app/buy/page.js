@@ -1,24 +1,21 @@
 "use client";
 import { useEffect, useState } from "react";
-import { supabase, money } from "../../lib/supabase";
-import { requireSession, callFn, gbLabel } from "../../lib/session";
+import { supabase } from "../../lib/supabase";
+import { requireSession, callFn } from "../../lib/session";
 import SiteHeader, { SiteFooter } from "../../components/SiteHeader";
 import Flag from "../../components/Flag";
+import { tierName } from "../../components/TierCard";
+import { formatData, formatDays, formatMoney, formatPercent, useLang, useT } from "../../lib/i18n";
+import { countryLabel, planTitle } from "../../lib/plan-names";
+import { errorText } from "../../lib/errors";
 
-// Promo error codes returned by validate_promo / checkout → shopper-friendly text.
-const PROMO_ERR = {
-  promo_invalid: "This promo code does not exist.",
-  promo_inactive: "This promo code is no longer active.",
-  promo_not_started: "This promo code is not valid yet.",
-  promo_expired: "This promo code has expired.",
-  promo_min_order: "This plan does not reach the code's minimum order.",
-  promo_exhausted: "This promo code has been fully used.",
-  promo_already_used: "You have already used this promo code.",
-  promo_unavailable: "A promo code cannot be added to this order.",
-};
-const errText = (m) => PROMO_ERR[m] || m;
+// Promo error codes returned by validate_promo / checkout (texts: locales/buy → promoErr.*).
+const PROMO_CODES = ["promo_invalid", "promo_inactive", "promo_not_started", "promo_expired", "promo_min_order", "promo_exhausted", "promo_already_used", "promo_unavailable"];
 
 export default function Buy() {
+  const { lang, href } = useLang();
+  const t = useT("buy");
+  const tc = useT("common");
   const [plan, setPlan] = useState(null);
   const [acct, setAcct] = useState(null);
   const [useWallet, setUseWallet] = useState(true);
@@ -29,6 +26,9 @@ export default function Buy() {
   const [promo, setPromo] = useState(null);        // validated quote from validate_promo
   const [promoMsg, setPromoMsg] = useState(null);
   const [checking, setChecking] = useState(false);
+  const money = (v) => formatMoney(v, lang);
+  const promoCode = (m) => PROMO_CODES.find((c) => String(m || "").includes(c));
+  const errText = (m) => (promoCode(m) ? t(`promoErr.${promoCode(m)}`) : errorText(m, tc));
 
   useEffect(() => {
     const id = new URLSearchParams(window.location.search).get("p");
@@ -44,9 +44,11 @@ export default function Buy() {
     const { data, error } = await supabase.rpc("validate_promo", { p_code: code.trim(), p_product: plan.id });
     setChecking(false);
     if (error) return setPromoMsg({ t: "bad", m: errText(error.message) });
-    if (!data.ok) return setPromoMsg({ t: "bad", m: data.message || errText(data.error) });
+    if (!data.ok) return setPromoMsg({ t: "bad", m: errText(data.error || data.message) });
     setPromo(data);
-    setPromoMsg({ t: "good", m: data.type === "bonus_cashback" ? `Code applied: +${Number(data.bonus_cashback_pct)}% extra cashback.` : `Code applied: −${money(data.discount_usd)}.` });
+    setPromoMsg({ t: "good", m: data.type === "bonus_cashback"
+      ? t("promo.appliedCashback", { pct: formatPercent(data.bonus_cashback_pct, lang) })
+      : t("promo.appliedDiscount", { amount: money(data.discount_usd) }) });
   }
 
   async function buy() {
@@ -61,66 +63,71 @@ export default function Buy() {
         const { url } = await callFn("payments", { action: "create", order_id: data.order_id });
         window.location.href = url; return;
       }
-      window.location.href = `/order?id=${data.order_id}`;
+      window.location.href = href(`/order?id=${data.order_id}`);
     } catch (e) {
       setErr(errText(e.message));
-      if (PROMO_ERR[e.message]) { setPromo(null); setPromoMsg({ t: "bad", m: errText(e.message) }); }
+      if (promoCode(e.message)) { setPromo(null); setPromoMsg({ t: "bad", m: errText(e.message) }); }
       setBusy(false);
     }
   }
 
-  if (plan === null) return <><SiteHeader /><main className="page"><p className="note">Loading…</p></main></>;
-  if (plan === false) return <><SiteHeader /><main className="page"><h1>Plan not found</h1><a href="/">Back to plans</a></main></>;
+  if (plan === null) return <><SiteHeader /><main className="page"><p className="note">{tc("ui.loading")}</p></main></>;
+  if (plan === false) return <><SiteHeader /><main className="page"><h1>{t("page.notFound")}</h1><a href={href("/")}>{t("page.backToPlans")}</a></main><SiteFooter /></>;
   const bal = Number(acct?.wallet_balance_usd || 0), price = Number(plan.retail_price_usd);
   const discount = Number(promo?.discount_usd || 0), net = Math.max(0, price - discount);
   const fromWallet = useWallet ? Math.min(bal, net) : 0, card = Math.round((net - fromWallet) * 100) / 100;
   const cbPct = Number(acct?.cashback_pct || 0) + Number(promo?.bonus_cashback_pct || 0);
+  const title = planTitle(plan, lang, tc);
+  const earnVars = { amount: money(Math.round(card * cbPct) / 100), pct: formatPercent(cbPct, lang), tier: tierName(acct?.tier) };
 
   return (
     <>
       <SiteHeader />
       <main className="page">
-        <a href="/" className="note">← All plans</a>
-        <div className="row2" style={{ marginTop: 12 }}>
+        <a href={href("/")} className="note"><span className="i18n-arrow" aria-hidden="true">←</span> {t("page.allPlans")}</a>
+        <div className="row2 i18n-gap-top">
           <div className="card">
-            <div className="note">{plan.coverage === "country" ? "Local plan" : plan.coverage === "global" ? "Global plan" : "Regional plan"}</div>
+            <div className="note">{t(`coverage.${plan.coverage === "country" ? "country" : plan.coverage === "global" ? "global" : "region"}`)}</div>
             <div className="buy-title">
-              <Flag name={plan.name} coverage={plan.coverage} countries={plan.countries} size="lg" />
-              <h1>{plan.name}</h1>
+              <Flag name={plan.name} coverage={plan.coverage} countries={plan.countries} size="lg" label={title} />
+              <h1>{title}</h1>
             </div>
             <div className="plan-facts">
-              <div><span>Data</span><b>{gbLabel(plan.data_mb)}</b></div>
-              <div><span>Validity</span><b>{plan.validity_days} days</b></div>
-              <div><span>Network</span><b>{plan.network_speed}</b></div>
+              <div><span>{t("facts.data")}</span><b>{formatData(plan.data_mb, lang)}</b></div>
+              <div><span>{t("facts.validity")}</span><b>{formatDays(plan.validity_days, lang)}</b></div>
+              <div><span>{t("facts.network")}</span><b dir="ltr">{plan.network_speed}</b></div>
             </div>
-            {plan.data_mb == null && <p className="note">Fair use: full speed up to {plan.fair_use_gb || 50} GB, then reduced speed.</p>}
-            {plan.countries?.length > 1 && <p className="note">Covers {plan.countries.length} destinations: {plan.countries.join(", ")}</p>}
-            <h3 style={{ marginTop: 18 }}>Before you buy</h3>
+            {plan.data_mb == null && <p className="note">{t("info.fairUse", { gb: formatData((plan.fair_use_gb || 50) * 1024, lang) })}</p>}
+            {plan.countries?.length > 1 && <p className="note">{t("info.covers", { count: plan.countries.length, list: plan.countries.map((c) => countryLabel(c, lang)).join(", ") })}</p>}
+            <h3 className="i18n-gap-top-lg">{t("before.title")}</h3>
             <ul className="note">
-              <li>Your phone must support eSIM and be carrier-unlocked.</li>
-              <li>Validity starts when the plan first connects in a covered destination.</li>
-              <li>Data only — keep your own SIM for calls and SMS.</li>
+              <li>{t("before.i1")}</li>
+              <li>{t("before.i2")}</li>
+              <li>{t("before.i3")}</li>
             </ul>
           </div>
           <div className="card">
-            <h3>Order summary</h3>
+            <h3>{t("summary.title")}</h3>
             <table><tbody>
-              <tr><td>{plan.name}</td><td className="r">{money(price)}</td></tr>
-              {discount > 0 && <tr><td>Promo {promo.code}</td><td className="r">−{money(discount)}</td></tr>}
-              {acct && bal > 0 && <tr><td><label style={{ margin: 0 }}><input type="checkbox" checked={useWallet} onChange={(e) => setUseWallet(e.target.checked)} /> Use wallet ({money(bal)})</label></td><td className="r">−{money(fromWallet)}</td></tr>}
-              <tr><td><b>Pay by card</b></td><td className="r"><b>{money(card)}</b></td></tr>
+              <tr><td>{title}</td><td className="r">{money(price)}</td></tr>
+              {discount > 0 && <tr><td>{t("summary.promo", { code: promo.code })}</td><td className="r">−{money(discount)}</td></tr>}
+              {acct && bal > 0 && <tr><td><label className="i18n-inline-label"><input type="checkbox" checked={useWallet} onChange={(e) => setUseWallet(e.target.checked)} /> {t("summary.useWallet", { amount: money(bal) })}</label></td><td className="r">−{money(fromWallet)}</td></tr>}
+              <tr><td><b>{t("summary.payByCard")}</b></td><td className="r"><b>{money(card)}</b></td></tr>
             </tbody></table>
-            <form onSubmit={applyPromo} style={{ display: "flex", gap: 8, marginTop: 12 }}>
-              <input className="input" placeholder="Promo code" value={code} maxLength={32} aria-label="Promo code"
+            <form onSubmit={applyPromo} className="i18n-row i18n-gap-top">
+              <input className="input" placeholder={t("promo.label")} value={code} maxLength={32} aria-label={t("promo.label")} dir="ltr"
                 onChange={(e) => { setCode(e.target.value.toUpperCase()); if (promo) { setPromo(null); setPromoMsg(null); } }} />
-              <button className="btn secondary small" disabled={checking || !code.trim()}>{checking ? "Checking…" : "Apply"}</button>
+              <button className="btn secondary small" disabled={checking || !code.trim()}>{checking ? t("promo.checking") : t("promo.apply")}</button>
             </form>
             {promoMsg && <p className={`pill ${promoMsg.t} block`}>{promoMsg.m}</p>}
-            {card > 0 && acct && <p className="note">You earn {money(Math.round(card * cbPct) / 100)} cashback ({cbPct}%{acct.tier ? `, ${acct.tier[0].toUpperCase() + acct.tier.slice(1)} tier` : ""}) to your wallet.</p>}
-            <label style={{ marginTop: 14 }}><input type="checkbox" checked={agree} onChange={(e) => setAgree(e.target.checked)} /> I agree to the <a href="/terms" target="_blank">Terms</a> and the <a href="/refund" target="_blank">Refund policy</a>.</label>
-            <button className="btn wide" disabled={!agree || busy} onClick={buy}>{busy ? "Processing…" : card > 0 ? `Pay ${money(card)}` : "Get my eSIM"}</button>
-            {err && <p className="pill bad block">{err}</p>}
-            <p className="note small">Secure payment by Stripe. Test mode: card 4242 4242 4242 4242, any future date, any CVC.</p>
+            {card > 0 && acct && <p className="note">{acct.tier ? t("pay.earnTier", earnVars) : t("pay.earn", earnVars)}</p>}
+            <label className="i18n-gap-top"><input type="checkbox" checked={agree} onChange={(e) => setAgree(e.target.checked)} /> {t.rich("pay.agree", null, {
+              a: (text, i) => <a key={i} href={href("/terms")} target="_blank">{text}</a>,
+              r: (text, i) => <a key={i} href={href("/refund")} target="_blank">{text}</a>,
+            })}</label>
+            <button className="btn wide" disabled={!agree || busy} onClick={buy}>{busy ? t("pay.processing") : card > 0 ? t("pay.pay", { amount: money(card) }) : t("pay.getEsim")}</button>
+            {err && <p className="pill bad block" role="alert">{err}</p>}
+            <p className="note small">{t("pay.secure")}</p>
           </div>
         </div>
       </main>

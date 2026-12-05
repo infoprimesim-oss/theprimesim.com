@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Checkout"
+  },
+  "page": {
+    "notFound": "Plan not found",
+    "backToPlans": "Back to plans",
+    "allPlans": "All plans"
+  },
+  "coverage": {
+    "country": "Local plan",
+    "global": "Global plan",
+    "region": "Regional plan"
+  },
+  "facts": {
+    "data": "Data",
+    "validity": "Validity",
+    "network": "Network"
+  },
+  "info": {
+    "fairUse": "Fair use: full speed up to {gb}, then reduced speed.",
+    "covers_one": "Covers {count} destination: {list}",
+    "covers_other": "Covers {count} destinations: {list}"
+  },
+  "before": {
+    "title": "Before you buy",
+    "i1": "Your phone must support eSIM and be carrier-unlocked.",
+    "i2": "Validity starts when the plan first connects in a covered destination.",
+    "i3": "Data only — keep your own SIM for calls and SMS."
+  },
+  "summary": {
+    "title": "Order summary",
+    "promo": "Promo code {code}",
+    "useWallet": "Use wallet ({amount})",
+    "payByCard": "Pay by card"
+  },
+  "promo": {
+    "label": "Promo code",
+    "apply": "Apply",
+    "checking": "Checking…",
+    "appliedCashback": "Code applied: +{pct} extra cashback.",
+    "appliedDiscount": "Code applied: −{amount}."
+  },
+  "promoErr": {
+    "promo_invalid": "This promo code does not exist.",
+    "promo_inactive": "This promo code is no longer active.",
+    "promo_not_started": "This promo code is not valid yet.",
+    "promo_expired": "This promo code has expired.",
+    "promo_min_order": "This plan does not reach the code's minimum order.",
+    "promo_exhausted": "This promo code has been fully used.",
+    "promo_already_used": "You have already used this promo code.",
+    "promo_unavailable": "A promo code cannot be added to this order."
+  },
+  "pay": {
+    "earn": "You earn {amount} cashback ({pct}) to your wallet.",
+    "earnTier": "You earn {amount} cashback ({pct}, {tier} tier) to your wallet.",
+    "agree": "I agree to the <a>Terms</a> and the <r>Refund policy</r>.",
+    "processing": "Processing…",
+    "pay": "Pay {amount}",
+    "getEsim": "Get my eSIM",
+    "secure": "Secure payment by Stripe. Test mode: card 4242 4242 4242 4242, any future date, any CVC."
+  }
+}

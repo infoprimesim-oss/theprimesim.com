@@ -1,0 +1,49 @@
+{
+  "ui": {
+    "title": "Centre d'aide",
+    "metaDesc": "Qu'est-ce qu'une eSIM, comment l'acheter, comment l'installer sur iPhone et Android, comment fonctionnent le portefeuille et le cashback ? Les articles d'aide PrimeSIM.",
+    "intro": "Tout ce qu'il faut pour acheter, installer et utiliser votre eSIM.",
+    "search": "Rechercher dans les articles d'aide",
+    "searchPlaceholder": "ex. installation iPhone, cashback, pas d'internet",
+    "noResults": "Aucun résultat. Essayez un autre mot ou écrivez à notre équipe d'assistance.",
+    "stillNeed": "Encore besoin d'aide ?",
+    "stillNeedText": "Notre assistant IA, disponible 24 h/24, 7 j/7, voit vos commandes et répond tout de suite ; il passe la conversation à un membre de notre équipe dès que nécessaire.",
+    "contact": "Parler à l'assistance",
+    "emailUs": "Nous écrire",
+    "back": "Centre d'aide",
+    "related": "Articles associés",
+    "tip": "Astuce",
+    "warn": "Attention",
+    "stepsLabel": "Étapes",
+    "results_one": "{count} résultat",
+    "results_other": "{count} résultats",
+    "articles_one": "{count} article",
+    "articles_other": "{count} articles"
+  },
+  "categories": {
+    "basics": {
+      "title": "Les bases de l'eSIM",
+      "desc": "Ce qu'est une eSIM et quels téléphones sont compatibles"
+    },
+    "buying": {
+      "title": "Achat et remboursement",
+      "desc": "Choix du forfait, paiement, codes promo, remboursements"
+    },
+    "setup": {
+      "title": "Installation et activation",
+      "desc": "Installation pas à pas sur iPhone et Android"
+    },
+    "usage": {
+      "title": "Utilisation et dépannage",
+      "desc": "Données à l'étranger, APN, validité du forfait"
+    },
+    "wallet": {
+      "title": "Portefeuille et récompenses",
+      "desc": "Cashback, niveaux, bonus de parrainage"
+    },
+    "account": {
+      "title": "Compte et assistance",
+      "desc": "Options de connexion et comment nous joindre"
+    }
+  }
+}

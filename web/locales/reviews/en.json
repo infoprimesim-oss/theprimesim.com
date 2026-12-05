@@ -1,0 +1,42 @@
+{
+  "home": {
+    "title": "What travellers say",
+    "intro": "Real reviews from verified PrimeSIM customers — good and bad. Every review comes from a completed order.",
+    "outOf": "out of 5",
+    "count_one": "{count} verified review",
+    "count_other": "{count} verified reviews",
+    "label": "Customer reviews",
+    "pause": "Pause reviews ticker",
+    "play": "Play reviews ticker"
+  },
+  "card": {
+    "verified": "Verified purchase",
+    "anonymous": "Anonymous traveler",
+    "stars": "{n} out of 5 stars"
+  },
+  "prompt": {
+    "title": "How was your trip connection?",
+    "intro": "Rate your eSIM. Your review is published after a quick check by our team — positive or negative.",
+    "rating": "Your rating",
+    "titleLabel": "Title (optional)",
+    "titlePh": "e.g. Worked as soon as I landed",
+    "bodyLabel": "Your review (optional)",
+    "bodyPh": "Coverage, speed, setup, support… Please do not include phone numbers, e-mails or links.",
+    "anonymous": "Post as “Anonymous traveler”",
+    "submit": "Send review",
+    "sending": "Sending…",
+    "later": "Not now",
+    "pickRating": "Please choose 1 to 5 stars.",
+    "thanks": "Thank you! Your review will appear after moderation.",
+    "pending": "Your review is waiting for moderation.",
+    "published": "Your review is published. Thank you!",
+    "rejected": "Your review was not published.",
+    "reason": "Reason",
+    "edit": "Edit",
+    "error": "Could not send your review. Please try again.",
+    "order": "Order {no}",
+    "star_one": "{count} star",
+    "star_other": "{count} stars",
+    "shownAs": "Shown as “{name}”"
+  }
+}

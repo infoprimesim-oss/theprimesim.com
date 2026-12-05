@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Account"
+  },
+  "signin": {
+    "title": "Sign in to PrimeSIM",
+    "newHere": "New here? Signing in creates your account.",
+    "noPassword": "No password needed — we e-mail you a secure sign-in link.",
+    "email": "E-mail",
+    "send": "Send sign-in link",
+    "sent": "We sent a sign-in link to {email}. Open it on this device.",
+    "agree": "By continuing you agree to the <a>Terms</a> and <p>Privacy Policy</p>."
+  },
+  "social": {
+    "cta": "Continue with {name}",
+    "notEnabled": "This sign-in option is being activated — please use e-mail for now.",
+    "cancelled": "Sign-in was cancelled. You can try again or use e-mail.",
+    "failed": "We couldn't sign you in with that option. Please try again or use e-mail.",
+    "or": "or"
+  },
+  "page": {
+    "title": "Your account",
+    "walletBalance": "Wallet balance",
+    "walletLink": "Top up or view history",
+    "cashback": "Cashback",
+    "cashbackSub": "of every card payment, back to your wallet",
+    "esims": "My eSIMs",
+    "esimsLink": "Install & manage",
+    "signOut": "Sign out"
+  },
+  "invite": {
+    "title": "Invite friends, earn {amount}",
+    "text": "When a friend makes their first purchase with your link, {amount} lands in your wallet.",
+    "copy": "Copy link",
+    "copied": "Copied"
+  },
+  "referral": {
+    "title": "Have a referral code?",
+    "text": "Apply it before your first purchase.",
+    "placeholder": "e.g. C348AF05",
+    "apply": "Apply",
+    "applied": "Referral code applied."
+  }
+}

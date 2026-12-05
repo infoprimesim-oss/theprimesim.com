@@ -1,0 +1,42 @@
+{
+  "home": {
+    "title": "旅行者怎么说",
+    "intro": "来自已验证 PrimeSIM 客户的真实评价——好评差评都有。每条评价都对应一笔已完成的订单。",
+    "outOf": "/ 5",
+    "count_one": "{count} 条已验证评价",
+    "count_other": "{count} 条已验证评价",
+    "label": "客户评价",
+    "pause": "暂停评价滚动条",
+    "play": "播放评价滚动条"
+  },
+  "card": {
+    "verified": "已验证购买",
+    "anonymous": "匿名旅行者",
+    "stars": "{n} 星（满分 5 星）"
+  },
+  "prompt": {
+    "title": "旅途中的网络体验如何？",
+    "intro": "为您的 eSIM 评分。无论好评还是差评，评价经团队简单审核后都会发布。",
+    "rating": "您的评分",
+    "titleLabel": "标题（选填）",
+    "titlePh": "例如 一落地就能用",
+    "bodyLabel": "您的评价（选填）",
+    "bodyPh": "覆盖、速度、设置、客服… 请勿填写电话号码、电子邮箱或链接。",
+    "anonymous": "以“匿名旅行者”身份发布",
+    "submit": "提交评价",
+    "sending": "提交中…",
+    "later": "以后再说",
+    "pickRating": "请选择 1 到 5 星。",
+    "thanks": "谢谢！您的评价将在审核后显示。",
+    "pending": "您的评价正在等待审核。",
+    "published": "您的评价已发布，谢谢！",
+    "rejected": "您的评价未发布。",
+    "reason": "原因",
+    "edit": "编辑",
+    "error": "无法提交评价，请重试。",
+    "order": "订单 {no}",
+    "star_one": "{count} 星",
+    "star_other": "{count} 星",
+    "shownAs": "显示为“{name}”"
+  }
+}

@@ -3,10 +3,13 @@ import { useEffect, useRef, useState } from "react";
 import { supabase } from "../../lib/supabase";
 import { callFn } from "../../lib/session";
 import SiteHeader, { SiteFooter } from "../../components/SiteHeader";
-
-const WHO = { customer: "You", ai: "PrimeSIM Assistant", agent: "PrimeSIM Support", system: "System" };
+import { useLang, useT } from "../../lib/i18n";
+import { errorText } from "../../lib/errors";
 
 export default function Support() {
+  const { href } = useLang();
+  const t = useT("support");
+  const tc = useT("common");
   const [session, setSession] = useState(undefined);
   const [tickets, setTickets] = useState([]);
   const [active, setActive] = useState(null);
@@ -17,6 +20,8 @@ export default function Support() {
   const end = useRef(null);
   const input = useRef(null);
   const startNew = () => { setActive(null); setTimeout(() => { input.current?.scrollIntoView({ block: "center" }); input.current?.focus(); }, 50); };
+  const who = (author) => (t.raw(`who.${author}`) ? t(`who.${author}`) : author);
+  const status = (s) => (t.raw(`status.${s}`) ? t(`status.${s}`) : String(s || "").replace(/_/g, " "));
 
   async function loadTickets(uid) {
     const { data } = await supabase.from("tickets").select("id,case_no,subject,status,created_at,customers!inner(auth_user_id)")
@@ -39,46 +44,47 @@ export default function Support() {
     try {
       const r = await callFn("support-ai", { ticket_id: active, message: body });
       if (!active) { setActive(r.ticket_id); loadTickets(session.user.id); } else loadMsgs(active);
-    } catch (e2) { setErr(e2.message); }
+    } catch (e2) { setErr(errorText(e2.message, tc)); }
     setBusy(false);
   }
 
-  const current = tickets.find((t) => t.id === active);
+  const current = tickets.find((x) => x.id === active);
   return (
     <>
       <SiteHeader />
       <main className="page">
-        <h1>Help &amp; support</h1>
-        <p className="note">Our assistant answers 24/7 in your language and hands over to a person when needed. You can also e-mail <a href="mailto:support@primesimobile.com">support@primesimobile.com</a>.</p>
-        {session === undefined ? <p className="note">Loading…</p> : !session ? (
-          <div className="card"><p>Please <a href="/account?next=/support">sign in</a> so we can see your eSIMs and orders.</p></div>
+        <h1>{t("page.title")}</h1>
+        <p className="note">{t.rich("page.intro", null, { a: (label, i) => <a key={i} href="mailto:support@primesimobile.com" dir="ltr">{label}</a> })}{" "}
+          {t.rich("page.helpCenter", null, { a: (label, i) => <a key={i} href={href("/help")}>{label}</a> })}</p>
+        {session === undefined ? <p className="note">{tc("ui.loading")}</p> : !session ? (
+          <div className="card"><p>{t.rich("page.signin", null, { a: (label, i) => <a key={i} href={`${href("/account")}?next=${encodeURIComponent(href("/support"))}`}>{label}</a> })}</p></div>
         ) : (
           <div className="chat-wrap">
             <aside className="card chat-list">
-              <button className="btn wide small" onClick={startNew}>+ New conversation</button>
-              {tickets.map((t) => (
-                <a key={t.id} href="#" className={`chat-item ${t.id === active ? "on" : ""}`} onClick={(e) => { e.preventDefault(); setActive(t.id); }}>
-                  <b>{t.subject.slice(0, 40)}</b><span className="note">{t.case_no} · {t.status.replace("_", " ")}</span>
+              <button className="btn wide small" onClick={startNew}>+ {t("page.new")}</button>
+              {tickets.map((x) => (
+                <a key={x.id} href="#" className={`chat-item ${x.id === active ? "on" : ""}`} onClick={(e) => { e.preventDefault(); setActive(x.id); }}>
+                  <b dir="auto">{x.subject.slice(0, 40)}</b><span className="note">{x.case_no} · {status(x.status)}</span>
                 </a>
               ))}
             </aside>
             <section className="card chat">
               <div className="chat-msgs">
-                {!active && msgs.length === 0 && <p className="note">Ask anything: installing your eSIM, no connection, top-ups, which plan to choose…</p>}
+                {!active && msgs.length === 0 && <p className="note">{t("page.empty")}</p>}
                 {msgs.map((m, i) => (
-                  <div key={m.id + "-" + i} className={`bubble ${m.author === "customer" ? "me" : "them"}`}>
-                    <div className="who">{WHO[m.author]}</div>{m.body}
+                  <div key={m.id + "-" + i} className={`bubble ${m.author === "customer" ? "me" : "them"}`} dir="auto">
+                    <div className="who">{who(m.author)}</div>{m.body}
                   </div>
                 ))}
-                {busy && <div className="bubble them"><div className="who">PrimeSIM Assistant</div>Typing…</div>}
+                {busy && <div className="bubble them"><div className="who">{t("who.ai")}</div>{t("page.typing")}</div>}
                 <div ref={end} />
               </div>
-              {current?.status === "open" && current && msgs.some((m) => m.author === "ai") && <p className="pill warn block">A support colleague has been notified and will reply here.</p>}
+              {current?.status === "open" && current && msgs.some((m) => m.author === "ai") && <p className="pill warn block">{t("page.handoff")}</p>}
               <form className="chat-input" onSubmit={send}>
-                <input ref={input} className="input" value={text} onChange={(e) => setText(e.target.value)} placeholder="Type your message…" maxLength={4000} disabled={busy} />
-                <button className="btn" disabled={busy || !text.trim()}>Send</button>
+                <input ref={input} className="input" value={text} onChange={(e) => setText(e.target.value)} placeholder={t("page.placeholder")} aria-label={t("page.placeholder")} maxLength={4000} disabled={busy} dir="auto" />
+                <button className="btn" disabled={busy || !text.trim()}>{t("page.send")}</button>
               </form>
-              {err && <p className="pill bad block">{err}</p>}
+              {err && <p className="pill bad block" role="alert">{err}</p>}
             </section>
           </div>
         )}

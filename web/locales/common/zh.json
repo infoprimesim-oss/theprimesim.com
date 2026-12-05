@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "PrimeSIM — 一张 eSIM，200 多个目的地，告别漫游费。",
+    "description": "覆盖 200 多个目的地的 eSIM 流量套餐，即买即用，告别漫游费。Stripe 安全支付、二维码即时交付、返现钱包以及全天候 AI 客服。面向航空公司、银行和旅行品牌的连接平台。",
+    "ogTitle": "PrimeSIM — 连接的未来",
+    "ogDescription": "一张 eSIM，200 多个目的地，告别漫游费。",
+    "keywords": "旅行 eSIM, 流量套餐, 漫游, 境外手机上网"
+  },
+  "nav": {
+    "main": "主菜单",
+    "plans": "套餐",
+    "business": "企业合作",
+    "help": "帮助",
+    "signIn": "登录",
+    "profile": "个人资料",
+    "esims": "我的 eSIM",
+    "wallet": "钱包",
+    "calls": "通话",
+    "account": "账户",
+    "signOut": "退出登录"
+  },
+  "lang": {
+    "label": "语言"
+  },
+  "footer": {
+    "tagline": "连接的未来",
+    "terms": "服务条款",
+    "privacy": "隐私",
+    "refund": "退款政策",
+    "help": "帮助中心",
+    "support": "客服支持"
+  },
+  "ui": {
+    "loading": "加载中…",
+    "breadcrumb": "面包屑导航"
+  },
+  "regions": {
+    "europe": "欧洲",
+    "asia": "亚洲",
+    "balkans": "巴尔干",
+    "middleEast": "中东",
+    "caribbean": "加勒比",
+    "northAmerica": "北美",
+    "southAmerica": "南美",
+    "oceania": "大洋洲",
+    "africa": "非洲",
+    "global": "全球"
+  },
+  "notFound": {
+    "title": "页面不存在",
+    "text": "您访问的页面不存在或已被移动。",
+    "home": "返回首页"
+  },
+  "error": {
+    "title": "出了点问题",
+    "text": "请重试。如果问题仍然存在，请联系我们的客服团队。",
+    "retry": "重试",
+    "generic": "出了点问题，请重试。",
+    "rateLimit": "尝试次数过多，请稍等一分钟后再试。",
+    "network": "连接出现问题，请检查网络后重试。",
+    "session": "登录已过期，请重新登录。"
+  },
+  "ticker": {
+    "pause": "暂停滚动条",
+    "play": "播放滚动条"
+  }
+}

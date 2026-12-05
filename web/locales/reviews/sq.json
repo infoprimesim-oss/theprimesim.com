@@ -1,0 +1,42 @@
+{
+  "home": {
+    "title": "Çfarë thonë udhëtarët",
+    "intro": "Vlerësime të vërteta nga klientë të verifikuar të PrimeSIM — të mira dhe të këqija. Çdo vlerësim vjen nga një porosi e përfunduar.",
+    "outOf": "nga 5",
+    "count_one": "{count} vlerësim i verifikuar",
+    "count_other": "{count} vlerësime të verifikuara",
+    "label": "Vlerësimet e klientëve",
+    "pause": "Ndalo shiritin e vlerësimeve",
+    "play": "Luaj shiritin e vlerësimeve"
+  },
+  "card": {
+    "verified": "Blerje e verifikuar",
+    "anonymous": "Udhëtar anonim",
+    "stars": "{n} nga 5 yje"
+  },
+  "prompt": {
+    "title": "Si ishte lidhja gjatë udhëtimit?",
+    "intro": "Vlerësoni eSIM-in tuaj. Vlerësimi publikohet pas një kontrolli të shpejtë nga ekipi ynë — qoftë pozitiv apo negativ.",
+    "rating": "Vlerësimi juaj",
+    "titleLabel": "Titulli (opsional)",
+    "titlePh": "p.sh. Punoi sapo zbrita",
+    "bodyLabel": "Komenti juaj (opsional)",
+    "bodyPh": "Mbulimi, shpejtësia, konfigurimi, mbështetja… Ju lutemi mos shkruani numra telefoni, adresa email-i ose lidhje.",
+    "anonymous": "Publiko si „Udhëtar anonim“",
+    "submit": "Dërgo vlerësimin",
+    "sending": "Po dërgohet…",
+    "later": "Jo tani",
+    "pickRating": "Ju lutemi zgjidhni nga 1 deri në 5 yje.",
+    "thanks": "Faleminderit! Vlerësimi juaj do të shfaqet pas moderimit.",
+    "pending": "Vlerësimi juaj pret moderimin.",
+    "published": "Vlerësimi juaj u publikua. Faleminderit!",
+    "rejected": "Vlerësimi juaj nuk u publikua.",
+    "reason": "Arsyeja",
+    "edit": "Ndrysho",
+    "error": "Vlerësimi nuk u dërgua dot. Ju lutemi provoni përsëri.",
+    "order": "Porosia {no}",
+    "star_one": "{count} yll",
+    "star_other": "{count} yje",
+    "shownAs": "Shfaqet si „{name}“"
+  }
+}

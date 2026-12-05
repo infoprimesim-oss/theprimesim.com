@@ -1,0 +1,42 @@
+{
+  "home": {
+    "title": "Cosa dicono i viaggiatori",
+    "intro": "Recensioni reali di clienti PrimeSIM verificati, positive e negative. Ogni recensione proviene da un ordine completato.",
+    "outOf": "su 5",
+    "count_one": "{count} recensione verificata",
+    "count_other": "{count} recensioni verificate",
+    "label": "Recensioni dei clienti",
+    "pause": "Metti in pausa il nastro delle recensioni",
+    "play": "Riavvia il nastro delle recensioni"
+  },
+  "card": {
+    "verified": "Acquisto verificato",
+    "anonymous": "Viaggiatore anonimo",
+    "stars": "{n} stelle su 5"
+  },
+  "prompt": {
+    "title": "Com'è andata la connessione in viaggio?",
+    "intro": "Valuta la tua eSIM. La recensione viene pubblicata dopo un rapido controllo del nostro team, positiva o negativa che sia.",
+    "rating": "La tua valutazione",
+    "titleLabel": "Titolo (facoltativo)",
+    "titlePh": "es. Ha funzionato appena atterrato",
+    "bodyLabel": "La tua recensione (facoltativa)",
+    "bodyPh": "Copertura, velocità, configurazione, supporto… Non inserire numeri di telefono, e-mail o link.",
+    "anonymous": "Pubblica come “Viaggiatore anonimo”",
+    "submit": "Invia recensione",
+    "sending": "Invio…",
+    "later": "Non ora",
+    "pickRating": "Scegli da 1 a 5 stelle.",
+    "thanks": "Grazie! La tua recensione comparirà dopo la moderazione.",
+    "pending": "La tua recensione è in attesa di moderazione.",
+    "published": "La tua recensione è pubblicata. Grazie!",
+    "rejected": "La tua recensione non è stata pubblicata.",
+    "reason": "Motivo",
+    "edit": "Modifica",
+    "error": "Impossibile inviare la recensione. Riprova.",
+    "order": "Ordine {no}",
+    "star_one": "{count} stella",
+    "star_other": "{count} stelle",
+    "shownAs": "Mostrato come “{name}”"
+  }
+}

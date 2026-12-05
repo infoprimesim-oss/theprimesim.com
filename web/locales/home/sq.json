@@ -1,0 +1,177 @@
+{
+  "hero": {
+    "eyebrow": "Konfigurim me një prekje • Mbështetje 24/7",
+    "title": "Një eSIM. Mbi 200 destinacione. Tarifat e roaming-ut, të zgjidhura.",
+    "subtitle": "Me PrimeSIM merrni me vete lidhjen, jo linjën. Dilni në internet për më pak se një minutë me aktivizimin e menjëhershëm të eSIM-it, kurseni deri në 70% në tarifat e roaming-ut dhe përfitoni mbështetje shumëgjuhëshe 24/7 — të gjitha në një platformë.",
+    "searchLabel": "Kërko destinacione",
+    "searchPlaceholder": "Ku po shkoni? p.sh. Turqi, Evropë, Dubai… ose një kod shteti si TR",
+    "ctaPlans": "Shiko paketat",
+    "ctaCompat": "Kontrollo përputhshmërinë e pajisjes"
+  },
+  "stats": {
+    "label": "PrimeSIM në shifra",
+    "items": [
+      {
+        "value": "100k+",
+        "label": "Aktivizime të suksesshme eSIM"
+      },
+      {
+        "value": "200+",
+        "label": "Destinacione në mbarë botën"
+      },
+      {
+        "value": "99,9%",
+        "label": "Disponueshmëria e rrjetit"
+      },
+      {
+        "value": "",
+        "label": "Infrastrukturë në përputhje me rregullatorët"
+      }
+    ]
+  },
+  "ticker": {
+    "label": "Oferta dhe veçori",
+    "pause": "Ndalo shiritin e ofertave",
+    "play": "Luaj shiritin e ofertave"
+  },
+  "campaigns": {
+    "cashback": {
+      "badge": "Cashback",
+      "text": "5–10% cashback për çdo blerje me kartë — nivelet Silver, Gold dhe Platinum"
+    },
+    "referral": {
+      "text": "Ftoni një mik — 3 $ bonus në portofol me blerjen e tij të parë"
+    },
+    "promo": {
+      "text": "Kodet promocionale pranohen gjatë pagesës"
+    },
+    "coverage": {
+      "text": "Mbi 200 destinacione · dorëzim i menjëhershëm me QR"
+    },
+    "unlimited": {
+      "text": "Paketa pa limit me 50 GB përdorim të drejtë"
+    },
+    "support": {
+      "text": "Mbështetje me IA 24/7 në gjuhën tuaj"
+    },
+    "crypto": {
+      "badge": "Së shpejti",
+      "text": "Pagesa me kriptomonedha — së shpejti"
+    }
+  },
+  "preview": {
+    "pill": "Parapamje",
+    "text": "Modaliteti i testit: pagesat bëhen me karta testi të Stripe (4242 4242 4242 4242) dhe eSIM-et janë profile testi që nuk lidhen. Shitjet reale hapen kur të lidhet partneri ynë i rrjetit."
+  },
+  "plans": {
+    "popular": "eSIM ndërkombëtare",
+    "popularIntro": "Paketa të zgjuara eSIM për destinacionet më të kërkuara. Qoftë një udhëtim njëditor në qytet apo një udhëtim pune njëmujor, PrimeSIM zgjedh për ju kombinimin më të mirë të internetit, çmimit dhe operatorit vendor. Ju vetëm vendosni ku do të shkoni.",
+    "results": "Paketa për „{q}“",
+    "loading": "Po ngarkohen paketat…",
+    "none": "Nuk u gjetën paketa për „{q}“.",
+    "buy": "Bli",
+    "buyLabel": "Bli {name}"
+  },
+  "how": {
+    "title": "Dilni në internet me 3 hapa të thjeshtë",
+    "intro": "PrimeSIM e bën konfigurimin e eSIM-it të thjeshtë dhe të shpejtë për të gjithë. Ndiqni vetëm tre hapa.",
+    "steps": [
+      {
+        "title": "Zgjidhni një paketë",
+        "body": "Zgjidhni shtetin ose rajonin ku po udhëtoni, pastaj sasinë e internetit dhe kohëzgjatjen që i përshtaten udhëtimit tuaj. Të gjitha paketat në një ekran."
+      },
+      {
+        "title": "Skanoni kodin QR",
+        "body": "Pas blerjes, kodi QR ju pret në llogarinë tuaj PrimeSIM. eSIM-i shtohet te cilësimet e pajisjes me pak prekje — në iPhone me vetëm një prekje."
+      },
+      {
+        "title": "Lidhuni me 4G ose 5G",
+        "body": "Linja juaj është gati sapo të ulet avioni."
+      }
+    ]
+  },
+  "benefits": {
+    "title": "Pse PrimeSIM?",
+    "items": [
+      {
+        "title": "Rrugëzim i zgjuar Phoenix",
+        "body": "PrimeSIM lidhet me disa operatorë në çdo shtet dhe balancon në mënyrë dinamike cilësinë dhe çmimin. Kur blini një eSIM me një prekje, qindra opsione vlerësohen për ju në sfond."
+      },
+      {
+        "title": "Pa tarifa të fshehura, pa fatura të papritura",
+        "body": "Shihni qartë të gjitha taksat dhe tarifat para se të paguani. Shuma që zgjidhni është shuma që paguani."
+      },
+      {
+        "title": "Aktivizim i menjëhershëm",
+        "body": "Pa dërgesë, pa SIM fizik, pa pritje. Skanoni një kod QR, konfirmoni disa hapa dhe eSIM-i është gati. Linja ju pret kur të zbrisni."
+      },
+      {
+        "title": "Mbështetje globale 24/7",
+        "body": "Kudo që të jeni dhe në çdo orë, ekipi ynë i mbështetjes është vetëm një mesazh larg — në disa gjuhë, përfshirë turqishten dhe anglishten."
+      },
+      {
+        "title": "Portofol me cashback",
+        "body": "Fitoni mbrapsht 5–10% nga pjesa e paguar me kartë e çdo porosie — nivelet Silver, Gold dhe Platinum — dhe shpenzojeni për paketën tjetër."
+      },
+      {
+        "title": "Paketa pa limit",
+        "body": "Paketa interneti pa limit me politikë përdorimi të drejtë prej 50 GB për përdoruesit intensivë."
+      }
+    ]
+  },
+  "flags": {
+    "title": "Destinacione të njohura",
+    "label": "Destinacione të njohura",
+    "pause": "Ndalo shiritin e destinacioneve",
+    "play": "Luaj shiritin e destinacioneve"
+  },
+  "business": {
+    "kicker": "PrimeSIM për biznese",
+    "title": "Ndërtuar për linja ajrore, agjenci udhëtimi online dhe ekipe globale",
+    "intro": "PrimeSIM është një shtresë lidhjeje plotësisht dixhitale që ul ndjeshëm kostot e roaming-ut për kompanitë dhe partnerët. Ekipet, klientët dhe mysafirët tuaj kanë qasje të sigurt dhe të përballueshme në internet në mbarë botën nga një platformë e vetme.",
+    "cards": [
+      {
+        "title": "eSIM i integruar",
+        "body": "Integrim eSIM për linja ajrore, operatorë turistikë dhe agjenci online."
+      },
+      {
+        "title": "Portal menaxhimi",
+        "body": "Një portal qendror menaxhimi me raporte të hollësishme përdorimi për linjat e biznesit."
+      },
+      {
+        "title": "API / SDK",
+        "body": "Integrim API / SDK në aplikacionet dhe programet tuaja të besnikërisë."
+      },
+      {
+        "title": "Ndarje e të ardhurave",
+        "body": "Modele fleksibile komisioni dhe ndarjeje të të ardhurave për partneritete që rriten."
+      }
+    ],
+    "cta": "Flisni me ekipin tonë të partneriteteve",
+    "mailSubject": "Partneritet me PrimeSIM"
+  },
+  "app": {
+    "kicker": "Aplikacioni PrimeSIM",
+    "title": "Mbani të gjitha eSIM-et në xhep",
+    "body": "Menaxhoni të gjitha eSIM-et në një vend, ndiqni internetin e mbetur, rimbushni brenda sekondave dhe kontaktoni mbështetjen me një prekje. Kudo që të shkoni, lidhja është plotësisht nën kontrollin tuaj.",
+    "soon": "Aplikacionet për iOS dhe Android — së shpejti",
+    "web": "Deri atëherë, menaxhoni eSIM-et tuaja në ueb"
+  },
+  "trust": {
+    "label": "Angazhimet tona",
+    "items": [
+      {
+        "title": "Pagesë e sigurt me Stripe",
+        "body": "Të dhënat e kartës përpunohen nga Stripe — PrimeSIM nuk i ruan kurrë."
+      },
+      {
+        "title": "Mbështetje me IA 24/7",
+        "body": "Ndihmë në gjuhën tuaj në çdo orë, me kalim te ekipi ynë."
+      },
+      {
+        "title": "Dorëzim i menjëhershëm me QR",
+        "body": "eSIM-i juaj është gati në llogari menjëherë pas pagesës."
+      }
+    ]
+  }
+}

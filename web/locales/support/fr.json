@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "title": "Assistance"
+  },
+  "page": {
+    "title": "Aide et assistance",
+    "intro": "Notre assistant répond 24 h/24, 7 j/7 dans votre langue et passe le relais à une personne si nécessaire. Vous pouvez aussi écrire à <a>support@primesimobile.com</a>.",
+    "signin": "Veuillez <a>vous connecter</a> pour que nous puissions voir vos eSIM et vos commandes.",
+    "new": "Nouvelle conversation",
+    "empty": "Posez toutes vos questions : installation de l'eSIM, pas de connexion, recharges, quel forfait choisir…",
+    "typing": "Rédaction en cours…",
+    "handoff": "Un membre de l'assistance a été prévenu et vous répondra ici.",
+    "placeholder": "Saisissez votre message…",
+    "send": "Envoyer",
+    "helpCenter": "Vous cherchez une réponse rapide ? Consultez le <a>Centre d'aide</a>."
+  },
+  "who": {
+    "customer": "Vous",
+    "ai": "Assistant PrimeSIM",
+    "agent": "Assistance PrimeSIM",
+    "system": "Système"
+  },
+  "status": {
+    "open": "Ouvert",
+    "pending": "En attente",
+    "in_progress": "En cours",
+    "waiting_customer": "En attente de votre réponse",
+    "escalated": "Chez notre équipe",
+    "resolved": "Résolu",
+    "closed": "Fermé"
+  }
+}
