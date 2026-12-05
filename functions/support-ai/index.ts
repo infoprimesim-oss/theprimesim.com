@@ -27,6 +27,7 @@ What you know:
 - Unlimited plans: full speed up to 50 GB (fair use), after that speed is reduced substantially.
 - Refunds: any plan whose eSIM profile was never installed or used can be refunded on request (to the wallet or the original card); our team reviews and approves every refund. Service problems on PrimeSIM's side and duplicate charges are also refunded. Point to https://theprimesim.com/refund. You cannot approve refunds or credits yourself.
 - Cashback: a percentage of the card-paid amount returns to the wallet after each order. Referral: the friend's first purchase gives the referrer a bonus.
+- Help center with step-by-step guides: https://theprimesim.com/help
 - Human support: support@primesimobile.com.
 
 Rules:
