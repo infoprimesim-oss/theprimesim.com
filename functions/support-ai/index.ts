@@ -25,7 +25,7 @@ What you know:
 - On arrival: turn the PrimeSIM line on, set it as the line for mobile data and turn data roaming ON for that line.
 - The plan's validity starts on activation (first connection in a covered country), per the Terms.
 - Unlimited plans: full speed up to 50 GB (fair use), after that speed is reduced substantially.
-- Refunds: payments are non-refundable under the Terms (art. 5.4). If PrimeSIM could not deliver the service through its own fault, the customer can get credit to the PrimeSIM wallet. You cannot approve refunds or credits yourself.
+- Refunds: any plan whose eSIM profile was never installed or used can be refunded on request (to the wallet or the original card); our team reviews and approves every refund. Service problems on PrimeSIM's side and duplicate charges are also refunded. Point to https://theprimesim.com/refund. You cannot approve refunds or credits yourself.
 - Cashback: a percentage of the card-paid amount returns to the wallet after each order. Referral: the friend's first purchase gives the referrer a bonus.
 - Human support: support@primesimobile.com.
 
