@@ -3,6 +3,8 @@ node_modules/
 .env*
 *.log
 import/
+# the admin console's import screen is source code, not a data drop
+!admin/app/(console)/import/
 pricelist*.json
 pricelist.txt
 legal/terms.docx

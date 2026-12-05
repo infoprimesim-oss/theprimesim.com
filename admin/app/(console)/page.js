@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { supabase, money, num } from "../../lib/supabase";
+import { Gate, PageHead } from "../../components/Console";
 
 const MONTHS = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"];
 const label = (d) => `${MONTHS[Number(d.slice(5, 7)) - 1]} ${d.slice(2, 4)}`;
@@ -31,7 +32,11 @@ function MonthlyChart({ rows }) {
   );
 }
 
-export default function Dashboard() {
+export default function Page() {
+  return <Gate perms={["dashboard.view"]}><Dashboard /></Gate>;
+}
+
+function Dashboard() {
   const [d, setD] = useState(null);
 
   useEffect(() => {
@@ -59,8 +64,7 @@ export default function Dashboard() {
 
   return (
     <>
-      <h1>Genel bakış</h1>
-      <p className="note">Tüm kanallar: online siparişler + partner/toplu (QR) satışlar. Maliyeti bilinmeyen paketlerde %50 marj varsayımı kullanılır.</p>
+      <PageHead title="Genel bakış" sub="Tüm kanallar: online siparişler + partner/toplu (QR) satışlar. Maliyeti bilinmeyen paketlerde %50 marj varsayımı kullanılır." />
       <div className="kpis">
         <div className="card kpi"><div className="label">Satılan eSIM (tüm kanallar)</div><div className="value">{num(units)}</div><div className="sub">{num(free)} ücretsiz / partner dağıtımı</div></div>
         <div className="card kpi"><div className="label">Online tahsilat</div><div className="value">{money(revenue)}</div><div className="sub">{num(ok)} başarılı sipariş</div></div>
@@ -70,16 +74,16 @@ export default function Dashboard() {
         <div className="card kpi"><div className="label">eSIM kurulum oranı</div><div className="value">%{esims ? Math.round((100 * installed) / esims) : 0}</div><div className="sub">{num(installed)} / {num(esims)} eSIM</div></div>
       </div>
 
-      <div className="card"><h3>Aylık gelir ve kayıp</h3><MonthlyChart rows={d.monthly} /></div>
+      <div className="card" style={{ marginBottom: 14 }}><h3>Aylık gelir ve kayıp</h3><MonthlyChart rows={d.monthly} /></div>
 
-      <div className="row2" style={{ marginTop: 14 }}>
+      <div className="row2">
         <div className="card">
           <h3>Partner hak edişi (aylık)</h3>
-          <table><thead><tr><th>Ay</th><th>Partner</th><th className="r">Adet</th><th className="r">Net kâr</th><th className="r">Partner</th><th className="r">PrimeSIM</th></tr></thead>
+          <div className="table-wrap"><table><thead><tr><th>Ay</th><th>Partner</th><th className="r">Adet</th><th className="r">Net kâr</th><th className="r">Partner</th><th className="r">PrimeSIM</th></tr></thead>
             <tbody>{d.settle.slice(0, 12).map((r) => (
               <tr key={r.month + r.tenant_id}><td>{label(r.month)}</td><td>{r.tenant}</td><td className="r">{num(r.units)}</td>
                 <td className="r">{money(r.net_profit_usd)}</td><td className="r">{money(r.partner_payout_usd)}</td><td className="r">{money(r.primesim_profit_usd)}</td></tr>
-            ))}</tbody></table>
+            ))}</tbody></table></div>
         </div>
         <div className="card">
           <h3>En çok satan destinasyonlar</h3>

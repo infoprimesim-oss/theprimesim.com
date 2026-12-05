@@ -1,27 +1,24 @@
 "use client";
 import { useEffect, useState } from "react";
-import { supabase, money } from "../../../lib/supabase";
+import { supabase, money, errText } from "../../../lib/supabase";
 import { callFn } from "../../../lib/session";
+import { Gate, PageHead, Msg, useCan, usePii } from "../../../components/Console";
 
 const KIND = { topup: "Yükleme", purchase: "Satın alma", cashback: "Cashback", refund: "İade", referral: "Davet bonusu", adjustment: "Düzeltme", expiry: "Süresi doldu" };
 const TIER = { silver: "Silver", gold: "Gold", platinum: "Platinum" };
 const PTYPE = { percent_off: "% indirim", fixed_off: "$ indirim", bonus_cashback: "+% cashback" };
-const SETTINGS = [
-  ["cashback_pct", "Silver cashback (%)"], ["cashback_gold_pct", "Gold cashback (%)"], ["cashback_platinum_pct", "Platinum cashback (%)"],
-  ["tier_gold_min_spend_usd", "Gold eşiği (USD, 12 ay)"], ["tier_platinum_min_spend_usd", "Platinum eşiği (USD, 12 ay)"],
-  ["tier_window_months", "Kademe penceresi (ay)"], ["cashback_expiry_days", "Cashback geçerlilik (gün, 0 = süresiz)"],
-  ["referral_bonus_usd", "Davet bonusu (USD)"], ["promo_reservation_minutes", "Ödenmemiş siparişte kod rezervi (dk)"],
-  ["admin_adjust_max_usd", "Tek düzeltme üst sınırı (USD)"],
-];
 const EMPTY_PROMO = { id: "", code: "", type: "percent_off", value: "", min_order_usd: "", max_uses: "", per_customer_limit: "1", starts_at: "", ends_at: "", active: true, tenant_id: "", note: "" };
 const dt = (v) => (v ? new Date(v).toLocaleString("tr-TR") : "—");
 const d = (v) => (v ? new Date(v).toLocaleDateString("tr-TR") : "—");
 const local = (v) => (v ? new Date(v).toISOString().slice(0, 16) : "");
-const err = (e) => [e.message, e.details].filter(Boolean).join(" — ");
+const err = errText;
+const ALL = ["wallet.view", "wallet.adjust", "refunds.request", "refunds.approve", "promos.manage", "reports.view", "finance.export"];
 
-function Msg({ m }) { return m ? <p className={`pill ${m.t} block`} style={{ marginTop: 10 }}>{m.m}</p> : null; }
+export default function Page() { return <Gate perms={ALL}><AdminWallet /></Gate>; }
 
-export default function AdminWallet() {
+function AdminWallet() {
+  const can = useCan(); const mask = usePii();
+  const [pending, setPending] = useState([]);
   const [email, setEmail] = useState("");
   const [cust, setCust] = useState(null);
   const [msg, setMsg] = useState(null);
@@ -31,19 +28,24 @@ export default function AdminWallet() {
   const [tenants, setTenants] = useState([]);
   const [pf, setPf] = useState(EMPTY_PROMO);
   const [pmsg, setPmsg] = useState(null);
-  const [settings, setSettings] = useState(null);
-  const [smsg, setSmsg] = useState(null);
   const [report, setReport] = useState([]);
 
   async function loadPromos() {
     const { data } = await supabase.rpc("admin_list_promos"); setPromos(data || []);
   }
   useEffect(() => {
-    loadPromos();
-    supabase.from("tenants").select("id,name,type").order("name").then(({ data }) => setTenants(data || []));
-    supabase.rpc("admin_wallet_settings").then(({ data }) => setSettings(data));
-    supabase.rpc("admin_wallet_report", { p_months: 12 }).then(({ data }) => setReport(data || []));
+    if (can(["promos.manage", "wallet.view", "reports.view"])) loadPromos();
+    if (can("promos.manage")) supabase.from("tenants").select("id,name,type").order("name").then(({ data }) => setTenants(data || []));
+    if (can(["reports.view", "wallet.view", "finance.export"])) supabase.rpc("admin_wallet_report", { p_months: 12 }).then(({ data }) => setReport(data || []));
+    if (can("refunds.approve")) loadPending();
   }, []);
+
+  // Card refunds opened by someone with refunds.request wait here for refunds.approve.
+  async function loadPending() {
+    const { data, error } = await supabase.from("refunds").select("id,order_id,amount_usd,reason,created_at,status,method")
+      .eq("method", "card").eq("status", "pending").order("created_at").limit(50);
+    if (!error) setPending(data || []);
+  }
 
   async function lookup(e, keepMsg) {
     e?.preventDefault(); if (!keepMsg) setMsg(null);
@@ -68,7 +70,9 @@ export default function AdminWallet() {
     if (!confirm(`${r.order.order_no || r.order.id} siparişi için ${r.amount ? money(r.amount) : "kalan tutarın tamamı"} ${r.method === "card" ? "karta" : "cüzdana"} iade edilsin mi?`)) return;
     const { data, error } = await supabase.rpc("admin_refund_order", { p_order: r.order.id, p_method: r.method, p_amount: r.amount ? Number(r.amount) : null, p_reason: r.reason });
     if (error) return setMsg({ t: "bad", m: err(error) });
-    if (r.method === "card") {
+    if (r.method === "card" && !can("refunds.approve")) {
+      setMsg({ t: "warn", m: `Kart iadesi talebi açıldı (${money(data.amount_usd)}), onay bekliyor. refunds.approve yetkisine sahip biri “Bekleyen kart iadeleri” listesinden Stripe'a gönderir.` });
+    } else if (r.method === "card") {
       try {
         const res = await callFn("payments", { action: "refund", refund_id: data.refund_id });
         setMsg({ t: res.status === "failed" ? "bad" : "good", m: `Kart iadesi: ${res.status}${res.clawback_usd ? ` · geri alınan cashback ${money(res.clawback_usd)}` : ""}${Number(res.shortfall_usd) > 0 ? ` · bakiyede olmadığı için alınamayan ${money(res.shortfall_usd)}` : ""}` });
@@ -78,14 +82,14 @@ export default function AdminWallet() {
     } else {
       setMsg({ t: "good", m: `${money(data.amount_usd)} cüzdana iade edildi${Number(data.clawback_usd) > 0 ? `, ${money(data.clawback_usd)} cashback geri alındı` : ""}.` });
     }
-    setRefund(null); lookup(null, true);
+    setRefund(null); lookup(null, true); if (can("refunds.approve")) loadPending();
   }
 
   async function retryCard(refundId) {
     setMsg(null);
     try { const res = await callFn("payments", { action: "refund", refund_id: refundId }); setMsg({ t: "good", m: `Kart iadesi: ${res.status}` }); }
     catch (x) { setMsg({ t: "bad", m: x.message }); }
-    lookup(null, true);
+    if (cust) lookup(null, true); loadPending();
   }
 
   async function savePromo(e) {
@@ -110,25 +114,26 @@ export default function AdminWallet() {
   });
   const setP = (k) => (e) => setPf({ ...pf, [k]: e.target.type === "checkbox" ? e.target.checked : e.target.value });
 
-  async function saveSetting(key, value) {
-    setSmsg(null);
-    const { data, error } = await supabase.rpc("admin_set_wallet_setting", { p_key: key, p_value: Number(value) });
-    if (error) return setSmsg({ t: "bad", m: err(error) });
-    setSettings(data); setSmsg({ t: "good", m: "Ayar kaydedildi." });
-  }
-  async function runExpiry() {
-    const { data, error } = await supabase.rpc("admin_run_cashback_expiry");
-    setSmsg(error ? { t: "bad", m: err(error) } : { t: "good", m: `${data.entries} süresi dolan kayıt işlendi.` });
-  }
-
   const t = cust?.tier;
   return (
     <>
-      <h1>Cüzdan ve kampanya</h1>
-      <p className="note">Müşteri cüzdanı, cashback kademeleri, iadeler ve promosyon kodları. Tüm işlemler veritabanında kontrol edilir ve agent_actions'a kaydedilir.</p>
+      <PageHead title="Cüzdan ve kampanya" sub="Müşteri cüzdanı, cashback kademeleri, iadeler ve promosyon kodları. Tüm işlemler veritabanında yetki kontrolünden geçer ve denetim kaydına yazılır. Cashback/kademe ayarları: Ayarlar." />
 
-      <form className="card" onSubmit={lookup} style={{ display: "flex", gap: 8, alignItems: "flex-end" }}>
-        <div style={{ flex: 1 }}><label>Müşteri e-postası</label><input className="input" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} /></div>
+      {can("refunds.approve") && pending.length > 0 && (
+        <div className="card" style={{ marginBottom: 14, borderColor: "#f5d7a8" }}>
+          <h3>Bekleyen kart iadeleri ({pending.length})</h3>
+          <div className="table-wrap"><table><thead><tr><th>Tarih</th><th>Sipariş</th><th>Gerekçe</th><th className="r">Tutar</th><th></th></tr></thead>
+            <tbody>{pending.map((r) => (
+              <tr key={r.id}><td>{dt(r.created_at)}</td><td className="mono">{r.order_id.slice(0, 8)}</td><td className="note">{r.reason}</td>
+                <td className="r">{money(r.amount_usd)}</td>
+                <td><button className="btn small" onClick={() => { if (confirm(`${money(r.amount_usd)} karta iade edilsin mi?`)) retryCard(r.id); }}>Onayla ve Stripe'a gönder</button></td></tr>
+            ))}</tbody></table></div>
+        </div>
+      )}
+
+      {can("wallet.view") && <>
+      <form className="card toolbar" onSubmit={lookup} style={{ marginBottom: 0 }}>
+        <div className="grow"><label style={{ marginTop: 0 }}>Müşteri e-postası</label><input className="input" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} /></div>
         <button className="btn">Ara</button>
       </form>
       <Msg m={msg} />
@@ -137,7 +142,7 @@ export default function AdminWallet() {
         <>
           <div className="kpis" style={{ marginTop: 14 }}>
             <div className="card kpi"><div className="label">Bakiye</div><div className="value">{money(cust.balance_usd)}</div>
-              <div className="sub">{cust.customer.email} · kod {cust.customer.referral_code}</div></div>
+              <div className="sub">{mask(cust.customer.email)} · kod {cust.customer.referral_code}</div></div>
             <div className="card kpi"><div className="label">Kademe</div><div className="value">{TIER[t.tier]} · %{Number(t.cashback_pct)}</div>
               <div className="sub">12 ay harcama {money(t.spend_12m_usd)}{t.next_tier && ` · ${TIER[t.next_tier]} için ${money(t.to_next_tier_usd)}`}</div></div>
             <div className="card kpi"><div className="label">Süresi dolacak</div>
@@ -145,15 +150,15 @@ export default function AdminWallet() {
               <div className="sub">{(cust.expiring || []).slice(0, 2).map((x) => `${money(x.amount_usd)} → ${d(x.expires_at)}`).join(" · ") || "—"}</div></div>
           </div>
 
-          <div className="row2">
-            <form className="card" onSubmit={adjust}>
+          <div className={can("wallet.adjust") ? "row2" : ""}>
+            {can("wallet.adjust") && <form className="card" onSubmit={adjust}>
               <h3>Manuel düzeltme</h3>
               <p className="note small">Pozitif = cüzdana ekle, negatif = düş. Bakiye sıfırın altına inemez. Gerekçe zorunlu ve kayda geçer.</p>
               <label>Tutar (USD)</label><input className="input" type="number" step="0.01" required value={adj.amount} onChange={(e) => setAdj({ ...adj, amount: e.target.value })} />
               <label>Gerekçe</label><input className="input" required minLength={5} value={adj.reason} onChange={(e) => setAdj({ ...adj, reason: e.target.value })} placeholder="ör. Destek #1234 — bağlantı sorunu telafisi" />
               <button className="btn" style={{ marginTop: 10 }}>Kaydet</button>
-            </form>
-            <div className="card">
+            </form>}
+            <div className="card table-wrap">
               <h3>Siparişler</h3>
               <table><thead><tr><th>Sipariş</th><th>Durum</th><th className="r">Ödenen</th><th className="r">Kart</th><th className="r">İade</th><th></th></tr></thead>
                 <tbody>{cust.orders.map((o) => (
@@ -161,11 +166,11 @@ export default function AdminWallet() {
                     <td>{o.order_no || o.id.slice(0, 8)}<div className="note small">{d(o.created_at)}{Number(o.discount_usd) > 0 && ` · indirim ${money(o.discount_usd)}`}</div>
                       {o.refunds.map((r) => (
                         <div key={r.id} className="note small">{r.method === "card" ? "Kart" : "Cüzdan"} iadesi {money(r.amount_usd)} · {r.status}
-                          {r.method === "card" && r.status === "pending" && <> · <a href="#" onClick={(e) => { e.preventDefault(); retryCard(r.id); }}>Stripe'a tekrar gönder</a></>}</div>
+                          {r.method === "card" && r.status === "pending" && can("refunds.approve") && <> · <a href="#" onClick={(e) => { e.preventDefault(); retryCard(r.id); }}>Stripe'a tekrar gönder</a></>}</div>
                       ))}</td>
                     <td>{o.status}</td><td className="r">{money(o.paid_usd)}</td><td className="r">{money(o.stripe_usd)}</td><td className="r">{money(o.refunded_usd)}</td>
-                    <td>{["paid", "provisioning", "completed"].includes(o.status) && Number(o.paid_usd) > Number(o.refunded_usd) &&
-                      <button className="btn small secondary" onClick={() => setRefund({ order: o, method: "wallet", amount: "", reason: "" })}>İade</button>}</td>
+                    <td>{can(["refunds.request", "refunds.approve"]) && ["paid", "provisioning", "completed"].includes(o.status) && Number(o.paid_usd) > Number(o.refunded_usd) &&
+                      <button className="btn small secondary" onClick={() => setRefund({ order: o, method: can("refunds.approve") ? "wallet" : "card", amount: "", reason: "" })}>İade</button>}</td>
                   </tr>
                 ))}</tbody></table>
               {refund && (
@@ -173,8 +178,8 @@ export default function AdminWallet() {
                   <b>İade: {refund.order.order_no || refund.order.id.slice(0, 8)}</b>
                   <label>Yöntem</label>
                   <select className="input" value={refund.method} onChange={(e) => setRefund({ ...refund, method: e.target.value })}>
-                    <option value="wallet">Cüzdana (anında)</option>
-                    {Number(refund.order.stripe_usd) > 0 && <option value="card">Karta (Stripe)</option>}
+                    {can("refunds.approve") && <option value="wallet">Cüzdana (anında)</option>}
+                    {Number(refund.order.stripe_usd) > 0 && <option value="card">{can("refunds.approve") ? "Karta (Stripe)" : "Karta (Stripe) — onaya düşer"}</option>}
                   </select>
                   <label>Tutar (boş = kalan tutarın tamamı)</label>
                   <input className="input" type="number" step="0.01" min="0.01" value={refund.amount} onChange={(e) => setRefund({ ...refund, amount: e.target.value })} />
@@ -187,7 +192,7 @@ export default function AdminWallet() {
             </div>
           </div>
 
-          <div className="card" style={{ marginTop: 14 }}>
+          <div className="card table-wrap" style={{ marginTop: 14 }}>
             <h3>Cüzdan hareketleri</h3>
             <table><thead><tr><th>Tarih</th><th>Tür</th><th>Not</th><th>Son kullanma</th><th className="r">Tutar</th></tr></thead>
               <tbody>{cust.ledger.map((l) => (
@@ -198,10 +203,12 @@ export default function AdminWallet() {
           </div>
         </>
       )}
+      </>}
 
+      {can(["promos.manage", "wallet.view", "reports.view"]) && <>
       <h2 style={{ marginTop: 28 }}>Promosyon kodları</h2>
-      <div className="row2">
-        <div className="card">
+      <div className={can("promos.manage") ? "row2" : ""}>
+        <div className="card table-wrap">
           <table><thead><tr><th>Kod</th><th>Tür</th><th>Geçerlilik</th><th>Partner</th><th className="r">Kullanım</th><th className="r">İndirim</th><th></th></tr></thead>
             <tbody>{promos.map((p) => (
               <tr key={p.id} style={{ opacity: p.active ? 1 : 0.55 }}>
@@ -211,16 +218,16 @@ export default function AdminWallet() {
                 <td>{p.tenant_name || "—"}</td>
                 <td className="r">{p.uses}{p.max_uses ? ` / ${p.max_uses}` : ""}</td>
                 <td className="r">{money(p.discount_total_usd)}</td>
-                <td style={{ whiteSpace: "nowrap" }}>
+                <td style={{ whiteSpace: "nowrap" }}>{can("promos.manage") && <>
                   <button className="btn small secondary" onClick={() => edit(p)}>Düzenle</button>{" "}
                   <button className="btn small secondary" onClick={() => toggle(p)}>{p.active ? "Durdur" : "Aç"}</button>{" "}
-                  <button className="btn small secondary" onClick={() => remove(p)}>Sil</button>
+                  <button className="btn small secondary" onClick={() => remove(p)}>Sil</button></>}
                 </td>
               </tr>
             ))}</tbody></table>
           {!promos.length && <p className="note">Henüz kampanya yok.</p>}
         </div>
-        <form className="card" onSubmit={savePromo}>
+        {can("promos.manage") && <form className="card" onSubmit={savePromo}>
           <h3>{pf.id ? `Düzenle: ${pf.code}` : "Yeni kampanya"}</h3>
           <label>Kod (harf, rakam, - _ ; büyük/küçük harf fark etmez)</label>
           <input className="input" required pattern="[A-Za-z0-9_\-]{3,32}" value={pf.code} onChange={(e) => setPf({ ...pf, code: e.target.value.toUpperCase() })} />
@@ -244,11 +251,12 @@ export default function AdminWallet() {
           <button className="btn" style={{ marginTop: 10 }}>Kaydet</button>{" "}
           {pf.id && <button type="button" className="btn secondary" onClick={() => setPf(EMPTY_PROMO)}>Yeni</button>}
           <Msg m={pmsg} />
-        </form>
+        </form>}
       </div>
+      </>}
 
-      <div className="row2" style={{ marginTop: 14 }}>
-        <div className="card">
+      {can(["reports.view", "wallet.view", "finance.export"]) && (
+        <div className="card table-wrap" style={{ marginTop: 14 }}>
           <h3>Aylık rapor</h3>
           <table><thead><tr><th>Ay</th><th className="r">Cashback verilen</th><th className="r">Geri alınan</th><th className="r">Harcanan</th><th className="r">Süresi dolan</th><th className="r">Davet</th><th className="r">Promo indirimi</th></tr></thead>
             <tbody>{report.map((r) => (
@@ -258,18 +266,7 @@ export default function AdminWallet() {
             ))}</tbody></table>
           <p className="note small">Harcanan: cashback ve davet kredisinin satın almalarda kullanılan kısmı (önce süresi en yakın kredi kullanılır).</p>
         </div>
-        <div className="card">
-          <h3>Ayarlar</h3>
-          {settings && SETTINGS.map(([k, label]) => (
-            <form key={k} onSubmit={(e) => { e.preventDefault(); saveSetting(k, e.target.v.value); }} style={{ display: "flex", gap: 8, alignItems: "flex-end" }}>
-              <div style={{ flex: 1 }}><label>{label}</label><input className="input" name="v" type="number" step="0.01" min="0" defaultValue={settings[k]} /></div>
-              <button className="btn small secondary">Kaydet</button>
-            </form>
-          ))}
-          <button className="btn secondary" style={{ marginTop: 12 }} onClick={runExpiry}>Süresi dolan cashback'i şimdi işle</button>
-          <Msg m={smsg} />
-        </div>
-      </div>
+      )}
     </>
   );
 }

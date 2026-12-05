@@ -9,9 +9,10 @@ Sahip / karar verici: infoprimesim@gmail.com (platform admin). Destek adresi: su
 | Parça | Değer |
 | --- | --- |
 | Web (Next.js 16, App Router, JS) | `web/` → Vercel projesi `primesim-os` (team `team_fRRAAZUgUjYjSkxP3yexXyRT`, project `prj_eYyddoUE2J7sdaScy2XN44A7gfha`) |
+| Yönetim konsolu (Next.js 16, JS) | `admin/` → Vercel projesi `primesim-admin` (rootDirectory `admin`), https://admin.theprimesim.com. Ayrı yönetici hesapları, RBAC, zorunlu TOTP MFA, 30 dk hareketsizlik. Bkz. `docs/admin-console.md` |
 | Alan adları | https://theprimesim.com (ana), www.theprimesim.com, primesim-os.vercel.app. primesimobile.com henüz eski kiralık sistemde. |
 | Veritabanı | Supabase `primesim-connectivity-os` (id `lqcoqzqagdejxwnywaxq`, eu-central-1 Frankfurt) |
-| Sunucu fonksiyonları | Supabase Edge Functions: `payments` (Stripe Checkout create/confirm/reconcile), `support-ai` (AI destek). Kaynak: `functions/` |
+| Sunucu fonksiyonları | Supabase Edge Functions: `payments` (Stripe Checkout create/confirm/reconcile, admin kart iadesi), `support-ai` (AI destek), `admin-users` (yönetici davet/devre dışı). Kaynak: `functions/` |
 | Ödeme | Stripe — şu an TEST modu (`settings.payment_mode = 'stripe'`, test anahtarı). Canlı anahtar yalnızca sahibi tarafından Supabase → Edge Functions → Secrets'a girilir. |
 | AI | Vercel AI Gateway, model `anthropic/claude-haiku-5.5`, anahtar Supabase secret `AI_GATEWAY_API_KEY`, aylık $30 bütçe |
 | eSIM tedarik | `suppliers`: `legacy-current` (eski panel, sadece geçmiş), `new-operator` (status `testing`, API bekleniyor → şimdilik test eSIM üretir, SM-DP+ `rsp.test.primesim.io`) |
@@ -20,8 +21,9 @@ Sahip / karar verici: infoprimesim@gmail.com (platform admin). Destek adresi: su
 
 - **Tüm iş kuralları veritabanında** (Postgres fonksiyonları, RLS). Web istemcisi yalnızca publishable key kullanır; yetki RLS + `security definer` fonksiyonlarla.
   - Müşteri: `checkout`, `order_summary`, `my_account`, `apply_referral`, `topup_wallet`, `open_ticket`, `reply_ticket`, `resolve_my_ticket`
-  - Admin: `admin_import_orders|products|bulk`, `admin_upsert_partner`, `admin_refund_to_wallet` (hepsi `private.require_admin()` ile başlar)
-  - Sunucu (yalnız service_role): `svc_attach_session`, `svc_confirm_payment`, `svc_ai_reply`
+  - Admin: `admin_import_orders|products|bulk`, `admin_upsert_partner`, `admin_refund_to_wallet`, `admin_refund_order`, cüzdan/promosyon RPC'leri — 030'dan sonra her biri `private.require_perm('<yetki>')` sarmalayıcısı + `private.<fn>_core`. Konsol: `admin_me`, `admin_list_users`, `admin_set_user_role`, `admin_set_user_active`, `admin_upsert_role`, `admin_list_roles`, `admin_list_permissions`, `admin_audit_log`.
+  - Yönetici yetkisi: `admin_users` + `admin_roles` (rol = yetki paketi) + `admin_permissions`. `private.require_admin()` / `is_platform_admin()` = aktif yönetici **ve** JWT `aal2`. Yeni admin RPC'si: ilk satır `perform private.require_perm('<yetki>');`, yazma işlemi `private.admin_log(...)` ile `agent_actions`'a.
+  - Sunucu (yalnız service_role): `svc_attach_session`, `svc_confirm_payment`, `svc_ai_reply`, `svc_admin_has`, `svc_admin_*`
 - `private` şeması API'ye açık değil (`fulfil_order`, `reward_order`, `wallet_post`, `my_customer`, `ensure_product`, ayarlar).
 - Cüzdan = `wallet_ledger` toplamı; negatife düşemez (`wallet_post` advisory lock). Cashback yalnız kartla ödenen kısım üzerinden (`settings.cashback_pct`, şu an 5). Davet bonusu `settings.referral_bonus_usd` (3).
 - Kâr paylaşımı: partner net kârın `tenants.partner_share_pct`'i (varsayılan %25), PrimeSIM %75. Rapor: `v_partner_settlement_monthly`.
@@ -44,7 +46,8 @@ Kod GitHub'da: `infoprimesim-oss/theprimesim.com` (main). Bu ortamdan Vercel/Sup
    `{"name":"primesim-os","project":"prj_eYyddoUE2J7sdaScy2XN44A7gfha","target":"production","gitSource":{"type":"github","org":"infoprimesim-oss","repo":"theprimesim.com","ref":"main"},"projectSettings":{"rootDirectory":"web","framework":"nextjs"}}`
    — `projectSettings.rootDirectory: "web"` HER seferinde verilmeli (yoksa `missing_pages_app` hatası).
 3. `get_deployment` READY olana kadar bekle, sonra sayfayı yerleşik tarayıcıda kontrol et.
-4. Edge function: `deploy_edge_function` (verify_jwt true). Veritabanı: `apply_migration` (DDL), `execute_sql` (veri/test). Onay gerektiren `drop` ifadelerinden kaçın (sahibi onaylamadıkça).
+4. Yönetim konsolu (`admin/`): `cd admin && npm install && npx next build` hatasız; aynı `create_deployment`, ama `"name":"primesim-admin"`, `"project":"<primesim-admin proje id>"`, `"projectSettings":{"rootDirectory":"admin","framework":"nextjs"}`. Alan adı `admin.theprimesim.com`. Supabase Auth Redirect URLs'de `https://admin.theprimesim.com/**` olmalı. Ayrıntı: `docs/admin-console.md` §5.
+5. Edge function: `deploy_edge_function` (verify_jwt true). Veritabanı: `apply_migration` (DDL), `execute_sql` (veri/test). Onay gerektiren `drop` ifadelerinden kaçın (sahibi onaylamadıkça).
 
 ## Test yöntemi
 
@@ -54,7 +57,8 @@ Kod GitHub'da: `infoprimesim-oss/theprimesim.com` (main). Bu ortamdan Vercel/Sup
 
 ## Klasörler
 
-- `web/` Next.js uygulaması (vitrin `/`, `/buy`, `/order`, `/esims`, `/wallet`, `/support`, `/account`, yasal sayfalar; admin `/admin/*`, giriş `/login`)
+- `web/` müşteri sitesi (vitrin `/`, `/buy`, `/order`, `/esims`, `/wallet`, `/support`, `/account`, yasal sayfalar). `/admin/*` ve `/login` → admin.theprimesim.com yönlendirmesi.
+- `admin/` yönetim konsolu (ayrı Next.js uygulaması; `/login`, `/mfa`, `/accept-invite`, konsol ekranları `app/(console)/*`)
 - `functions/` Supabase Edge Functions kaynakları
 - `supabase/` SQL notları ve seed'ler (asıl şema Supabase migration geçmişinde)
 - `scripts/` veri dönüştürme betikleri

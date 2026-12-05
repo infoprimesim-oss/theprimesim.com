@@ -13,7 +13,8 @@ create function pg_temp.put(k text, v anyelement) returns void language sql as $
   insert into w2t values (k, v::text) on conflict (k) do update set v = excluded.v $$;
 create function pg_temp.get(k text) returns text language sql as $$ select v from w2t where k = $1 $$;
 create function pg_temp.as_user(p_auth uuid) returns void language sql as $$
-  select set_config('request.jwt.claims', jsonb_build_object('sub', p_auth, 'role', 'authenticated')::text, true) $$;
+  -- aal2: since 030 admin RPCs require an MFA-verified session (harmless for customers)
+  select set_config('request.jwt.claims', jsonb_build_object('sub', p_auth, 'role', 'authenticated', 'aal', 'aal2')::text, true) $$;
 create function pg_temp.as_service() returns void language sql as $$
   select set_config('request.jwt.claims', '{"role":"service_role"}', true) $$;
 create function pg_temp.bal(c uuid) returns numeric language sql as $$

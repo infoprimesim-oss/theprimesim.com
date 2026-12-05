@@ -22,6 +22,7 @@ Durumlar: `yapılacak` · `devam` · `engelli (neden)` · `test` · `bitti`. Sah
 | 8f | Gerçek müşteri yorumları sistemi (satın alma sonrası puan/yorum toplama, doğrulanmış alıcı) | frontend-ui + ai-ops | yapılacak | Uydurma yorum kullanılmaz (sahibi primesimobile.com'daki yorumların gerçek olmadığını bildirdi). |
 | 8h | Apple ile giriş | sahibi + auth-identity | ajanda (sahibi 5 Ara 2026: şimdilik e-posta, Google, LinkedIn yeterli) | Apple Developer Program üyeliği gerekli; kod hazır. |
 | 8g | İade politikası: kullanılmamış (profili yüklenmemiş/etkinleştirilmemiş) her paket iade edilebilir; karar yöneticide | frontend-ui | bitti (canlı) | /refund + yardım makalesi güncellendi; Koşullar (Terms) metni hukuki revizyonda uyumlanmalı |
+| 8i | Yönetim paneli ayrı alan adı + RBAC + MFA | qa-security + auth-identity | test (kod hazır, feat/admin; 030 uygulanması + Vercel projesi `primesim-admin` + DNS bekliyor) | admin.theprimesim.com ayrı uygulama (`admin/`), yalnız davetli yönetici hesapları, e-posta+şifre + zorunlu TOTP MFA (aal2 veritabanında da şart), 30 dk hareketsizlik. Roller: Owner, Operasyon, Destek, Finans, Bayi, API/Entegrasyon, Katalog, İçerik + Owner'ın özel rolleri (32 yetki). Kullanıcılar, Roller (matris), Denetim kaydı, Ayarlar ekranları. Kart iadesi: Destek talep açar (`refunds.request`), Finans onaylar (`refunds.approve`). Müşteri sitesinden /admin ve /login kaldırıldı. Bkz. `docs/admin-console.md`. Sonra: `031_admin_rls_scoping.sql` (RLS okumayı role bağlar), içerik editörü, bayi portalı (tenant kapsamı). |
 | 8 | Tedarikçi demo paketi | qa-security | yapılacak | Uçtan uca senaryo, ekran görüntüleri, güvenlik taraması, tanıtım dokümanı. |
 
 ## Dalga 2 — Operatör API'si gelince
@@ -46,5 +47,5 @@ Durumlar: `yapılacak` · `devam` · `engelli (neden)` · `test` · `bitti`. Sah
 - Vitrin, 198 destinasyon / 1.848 paket, bölge kapsamaları, FUP
 - Müşteri hesabı (e-posta link), satın alma, Stripe test ödemesi, eSIM teslimi (QR + iOS), cüzdan, cashback %5, davet bonusu
 - AI destek (7/24, çok dilli, hesap bağlamlı) + insana devir güvenlik ağı; yönetim paneli Destek kuyruğu
-- Yönetim paneli: genel bakış, veri aktarımı, partner hak edişi
+- Yönetim paneli: genel bakış, veri aktarımı, partner hak edişi (5 Ara 2026: ayrı konsola taşınıyor, bkz. 8i)
 - Yasal sayfalar (Koşullar, Gizlilik taslak, İade taslak)

@@ -4,8 +4,10 @@ import Stripe from "npm:stripe@17.7.0";
 import { createClient } from "npm:@supabase/supabase-js@2.120.0";
 
 const ORIGINS = ["https://theprimesim.com", "https://www.theprimesim.com", "https://primesim-os.vercel.app"];
+// The admin console (separate domain) calls only the "refund" action; it is never used as a Stripe return URL.
+const CORS_ORIGINS = [...ORIGINS, "https://admin.theprimesim.com", "https://primesim-admin.vercel.app"];
 const cors = (origin: string | null) => ({
-  "Access-Control-Allow-Origin": origin && ORIGINS.includes(origin) ? origin : ORIGINS[0],
+  "Access-Control-Allow-Origin": origin && CORS_ORIGINS.includes(origin) ? origin : ORIGINS[0],
   "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
   "Access-Control-Allow-Methods": "POST, OPTIONS",
   "Vary": "Origin",
@@ -89,8 +91,17 @@ Deno.serve(async (req) => {
 
     if (body.action === "refund") {
       // Admin only: the refund row was created by admin_refund_order(order, 'card', ...) and is 'pending'.
-      const { data: admin } = await svc.from("platform_admins").select("user_id").eq("user_id", user.id).maybeSingle();
-      if (!admin) return json({ error: "admin only" }, 403, origin);
+      // RBAC (migration 030): active admin with permission refunds.approve, on an MFA-verified session (aal2).
+      const token = auth.replace(/^Bearer\s+/i, "");
+      let aal: unknown = null;
+      try {
+        const part = token.split(".")[1] ?? "";
+        aal = JSON.parse(atob(part.replace(/-/g, "+").replace(/_/g, "/").padEnd(Math.ceil(part.length / 4) * 4, "="))).aal;
+      } catch { /* treated as no MFA */ }
+      if (aal !== "aal2") return json({ error: "mfa_required" }, 403, origin);
+      const { data: allowed, error: permErr } = await svc.rpc("svc_admin_has", { p_uid: user.id, p_perm: "refunds.approve" });
+      if (permErr) return json({ error: "permission check failed" }, 500, origin);
+      if (allowed !== true) return json({ error: "forbidden: refunds.approve required" }, 403, origin);
       if (!body.refund_id) return json({ error: "missing refund_id" }, 400, origin);
 
       const { data: ref } = await svc.from("refunds")
