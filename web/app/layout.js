@@ -1,5 +1,6 @@
 import "flag-icons/css/flag-icons.min.css";
 import "./globals.css";
+import CallProvider from "../components/calls/CallProvider";
 
 export const metadata = {
   metadataBase: new URL("https://theprimesim.com"),
@@ -21,7 +22,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body><CallProvider>{children}</CallProvider></body>
     </html>
   );
 }

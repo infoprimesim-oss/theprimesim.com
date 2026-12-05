@@ -327,14 +327,15 @@ export const HELP_ARTICLES = [
     category: "buying",
     title: { tr: "İade politikası", en: "Refund policy" },
     summary: {
-      tr: "eSIM dijital bir hizmettir ve anında teslim edilir. Hizmeti bizden kaynaklı bir nedenle kullanamadıysanız veya mükerrer ödeme olduysa iade alırsınız: cüzdanınıza kredi, yenisi ya da karta iade. Satın almadan sonraki 30 gün içinde sipariş numaranızla bize yazın.",
-      en: "eSIMs are digital services delivered instantly. If you could not use the service for a reason on our side, or you were charged twice, you get a remedy: wallet credit, a replacement or a card refund. Contact us within 30 days of purchase with your order number.",
+      tr: "eSIM profilini hiç yüklemediğiniz ve kullanmadığınız her paket için iade talep edebilirsiniz; talebi ekibimiz inceler ve onaylar. Hizmeti bizden kaynaklı bir nedenle kullanamadıysanız veya mükerrer ödeme olduysa da iade alırsınız: cüzdanınıza kredi ya da karta iade.",
+      en: "Any plan whose eSIM profile you never installed or used can be refunded on request; our team reviews and approves each request. You also get a remedy if you could not use the service for a reason on our side or were charged twice: wallet credit or a card refund.",
     },
     body: {
       tr: [
         { type: "p", text: "Bağlayıcı kurallar İade Politikası sayfamızdadır; bu makale onu sade bir dille özetler." },
         { type: "h", text: "Ne zaman iade alırsınız?" },
         { type: "list", items: [
+          "Kullanılmamış eSIM: profil hiçbir cihaza yüklenmediyse ve veri kullanılmadıysa, ekibimizin onayıyla cüzdanınıza veya kartınıza tam iade.",
           "Uyumlu ve kilitsiz bir cihaza eSIM kurulamıyorsa veya kapsanan bir ülkede şebeke hizmeti yoksa ve destek ekibimiz sorunu çözemezse: etkilenen paket için cüzdanınıza kredi ya da yeni bir eSIM.",
           "Mükerrer veya hatalı ödeme: kartınıza iade.",
           "Koşullarımızda belirtilen haklı nedenle fesih: kullanamadığınız kısım oranında iade.",
@@ -342,13 +343,12 @@ export const HELP_ARTICLES = [
         { type: "h", text: "Kapsam dışı" },
         { type: "list", items: [
           "eSIM uyumlu olmayan veya operatöre kilitli cihazlar.",
-          "Süresi dolmadan kurulmayan veya etkinleştirilmeyen paketler.",
           "Kurulan bir eSIM'in silinmesi.",
           "Sınırsız paketlerde adil kullanım sınırı (50 GB) sonrası hız düşüşü.",
         ] },
         { type: "h", text: "Nasıl talep edilir?" },
         { type: "steps", items: [
-          "Satın almadan sonraki 30 gün içinde Destek sayfasında bir konuşma başlatın veya support@primesimobile.com adresine yazın.",
+          "Paketin geçerlilik süresi bitmeden Destek sayfasında bir konuşma başlatın veya support@primesimobile.com adresine yazın.",
           "Sipariş numaranızı, cihaz modelinizi ve yaşadığınız sorunu belirtin. eSIM'i henüz kurmadıysanız bunu da yazın.",
           "İade talepleri her zaman ekibimizden bir kişiye devredilir; 2 iş günü içinde yanıt veririz.",
         ] },
@@ -359,6 +359,7 @@ export const HELP_ARTICLES = [
         { type: "p", text: "The binding rules are on our Refund Policy page; this article sums them up in plain words." },
         { type: "h", text: "When you get a remedy" },
         { type: "list", items: [
+          "Unused eSIM: the profile was never installed on a device and no data was used — full refund to your wallet or card after our team approves it.",
           "The eSIM cannot be installed on a compatible, unlocked device, or there is no network service in a covered destination, and our support team cannot fix it: wallet credit for the affected plan, or a replacement eSIM.",
           "Duplicate or erroneous charge: refund to your card.",
           "Contract terminated by you for cause under our Terms: refund for the part of the service you could not use.",
@@ -366,13 +367,12 @@ export const HELP_ARTICLES = [
         { type: "h", text: "Not covered" },
         { type: "list", items: [
           "Devices that are not eSIM-compatible or are carrier-locked.",
-          "Plans not installed or not activated before they expire.",
           "Deleting an installed eSIM.",
           "Reduced speed after the fair-use limit (50 GB) on unlimited plans.",
         ] },
         { type: "h", text: "How to ask" },
         { type: "steps", items: [
-          "Within 30 days of purchase, start a conversation on our Support page or write to support@primesimobile.com.",
+          "Before the plan's validity ends, start a conversation on our Support page or write to support@primesimobile.com.",
           "Include your order number, your device model and what went wrong. If you have not installed the eSIM yet, say so.",
           "Refund requests are always handed to a person on our team; we answer within 2 business days.",
         ] },

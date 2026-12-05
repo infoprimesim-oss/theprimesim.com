@@ -17,6 +17,7 @@ export default function SiteHeader() {
         <a href="/">Plans</a>
         {email && <a href="/esims">My eSIMs</a>}
         {email && <a href="/wallet">Wallet</a>}
+        {email && <a href="/calls">Calls</a>}
         <a href="/help">Help</a>
         <LangSwitch />
         <a className="btn small" href="/account">{email ? "Account" : "Sign in"}</a>

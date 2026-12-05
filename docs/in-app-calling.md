@@ -215,3 +215,39 @@ Fonksiyonlar. Müşteri tarafı: `set_handle`, `add_contact`, `block_contact`, `
 | `catalog-supply` | Aşama 2: Twilio/Telnyx fiyat tablosu içe aktarma ve `call_rates` güncellemesi (mevcut fiyat ajanı mantığıyla) |
 | `qa-security` | RLS testleri (başkasının arama kanalına katılamama), hız sınırları, dolandırıcılık senaryoları, `get_advisors(security)`, BAE kapatma testi |
 | Orkestratör | Birleştirme, migration uygulama, yayın (ajanlar kendi başına yayın yapmaz) |
+
+---
+
+## Uygulama durumu (Aşama 1, 5 Aralık 2026, dal `feat/calls`)
+
+Sahibinin kararları: Aşama 1 onaylandı, görüntülü arama dahil (varsayılan sesli, kamera düğmesi), BAE kapalı, kimlik = PrimeSIM handle (`@isim`) + davet linki/QR, SMS doğrulaması sonra.
+
+### Yapılanlar
+| Parça | Dosya | Not |
+| --- | --- | --- |
+| Veritabanı | `supabase/migrations-pending/020_calling.sql` | `user_handles`, `contacts`, `call_sessions`, `private.call_geo`; RPC'ler `my_call_profile`, `set_my_handle`, `find_user`, `add_contact`, `remove_contact`, `block_contact`, `my_contacts`, `start_call`, `answer_call`, `end_call`, `call_status`, `my_recent_calls`; sunucu `svc_calling_check` (yalnız service_role); `private.sweep_calls()`. `realtime.messages` üzerinde RLS: `call:<id>` kanalına yalnız arayan ve aranan (çalarken/görüşmedeyken), `user:<auth_uid>` gelen kutusunu yalnız sahibi okur; gelen kutusuna istemci yazamaz, zil veritabanından `realtime.send` ile gider. Ayarlar: `calling_enabled`, `calling_blocked_countries` `["AE"]`, `calling_max_starts_per_hour` 20, `calling_ring_seconds` 45. |
+| Testler | `supabase/tests/020_calling_test.sql` | handle kuralları, `find_user` gizliliği, engelleme, BAE, hız sınırı (agent_actions kaydı), durum geçişleri, tablo + Realtime RLS izolasyonu, yetkiler. Yerel Postgres 16 üzerinde Supabase taklidiyle geçti (`CALL TESTS PASSED`). |
+| Edge function | `functions/turn-credentials/index.ts` | Giriş zorunlu. İstek ülkesini (`cf-ipcountry` / `x-vercel-ip-country`) `svc_calling_check` ile kaydeder ve engeli kontrol eder. Cloudflare anahtarı varsa `generate-ice-servers` (TTL 3600, port 53 URL'leri ayıklanır), yoksa yalnız STUN `stun:stun.cloudflare.com:3478`. |
+| Web | `web/app/calls/page.js`, `web/components/calls/CallProvider.js`, `web/lib/calls.js`, `web/app/api/geo/route.js` | /calls: handle seçimi, kimlik kartı + davet linki (`https://theprimesim.com/calls?add=<handle>`) + QR, handle ile kişi ekleme, kişiler (Sesli/Görüntülü, engelle, kaldır), son aramalar. Her sayfada gelen arama penceresi (WebAudio zil, Kabul/Reddet) ve arama ekranı (sessiz, kamera aç/kapa, kapat, süre, bağlantı durumu). WebRTC perfect-negotiation, ICE yeniden başlatma, 45 sn zil süresi, sayfa kapanınca `end_call`. Üst menüde "Calls". |
+| Ayar | `web/next.config.mjs` | `Permissions-Policy` `camera=(self), microphone=(self)` yapıldı (eskisi mikrofonu tamamen engelliyordu). |
+
+### Ülke kontrolü (en iyi çaba)
+Engel, şu üçünden **herhangi biri** listede ise uygulanır: (1) `turn-credentials` fonksiyonunun gördüğü IP ülkesi (1 saat geçerli), (2) tarayıcının gönderdiği ülke (`/api/geo` → Vercel `x-vercel-ip-country`, yoksa saat dilimi), (3) `customers.country_iso2` (yalnız ilk ikisi bilinmiyorsa). VPN ile aşılabilir; BAE'de arama vaadi verilmez. Arayan ve **aranan** (kabul ederken) ayrı ayrı kontrol edilir.
+
+### İki tarayıcıyla test
+1. Orkestratör: 020'yi uygula, testi `execute_sql` ile çalıştır (`CALL TESTS PASSED` hatası = başarı), `turn-credentials`'ı `verify_jwt: true` ile yayınla, `get_advisors(security)` çalıştır, isteğe bağlı cron'u aç (dosyada yorum satırı).
+2. İki ayrı tarayıcı profili (ör. Chrome + Chrome gizli pencere veya Safari) ile iki farklı hesapla giriş yap.
+3. Her ikisinde /calls → handle seç. A, B'nin handle'ını ekler (veya B'nin davet linkini/QR'ını açar) → "Voice". B'nin ekranında (hangi sayfada olursa olsun) gelen arama çıkar → Kabul. Ses, süre, sessiz, "Camera on", kapat denenir. "Video" ile görüntülü arama ve reddetme/cevapsız (45 sn) senaryoları denenir.
+4. Veritabanından: `select status, end_reason, answered_at, ended_at from call_sessions order by created_at desc limit 5;`
+5. BAE: `update settings set value='["AE","TR"]' where key='calling_blocked_countries'` ile TR'den deneyip uyarıyı gör, sonra geri al.
+
+### Sahibinin yapması gerekenler (TURN)
+1. Cloudflare panosu → Realtime → TURN Server → "Create" (ücretsiz; ayda 1.000 GB).
+2. Çıkan **Token ID** ve **API Token**'ı Supabase → Edge Functions → Secrets'a `CF_TURN_KEY_ID` ve `CF_TURN_KEY_TOKEN` adlarıyla gir. Kod değişikliği gerekmez; fonksiyon bir sonraki istekte TURN'ü kullanır ve /calls sayfasındaki "relay not enabled" notu kaybolur.
+3. Anahtarlar olmadan da arama çalışır (yalnız STUN); sıkı otel/şirket ağlarında bağlantı kurulamayabilir.
+
+### Açık işler
+- Supabase Realtime ayarlarında "Allow public access" kapatılmalı mı: diğer özellikler herkese açık kanal kullanmıyorsa kapatılması önerilir (özel kanal politikası her durumda geçerli).
+- Mobil (superapp #14): CallKit/Telecom + VoIP push; uygulama kapalıyken çalma.
+- Arama kalitesi metrikleri (`relay_used`, `quality`), admin istatistiği, şikâyet düğmesi, "yalnız kişilerim arayabilir" ayarı.
+- Telefon numarası doğrulaması (SMS) sahibinin kararıyla sonra.
