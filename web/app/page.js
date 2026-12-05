@@ -1,21 +1,27 @@
 "use client";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { supabase, money } from "../lib/supabase";
 import { SiteFooter } from "../components/SiteHeader";
 import Flag, { destinationOf } from "../components/Flag";
+import Marquee, { Icon } from "../components/Marquee";
+import { CAMPAIGNS, POPULAR_DESTINATIONS } from "../lib/campaigns";
+import { HOME_LANG, getHomeCopy } from "../lib/home-copy";
 
 const FEATURED = ["Turkey · 5 GB · 30 days", "Europe · 10 GB · 30 days", "United Arab Emirates · 5 GB · 30 days", "Balkans · 5 GB · 30 days", "United States · 5 GB · 30 days", "Global One · 5 GB · 30 days", "Turkey · Unlimited · 7 days", "Saudi Arabia · 10 GB · 30 days"];
 const ALIAS = { dubai: "United Arab Emirates", uae: "United Arab Emirates", usa: "United States", america: "United States", uk: "United Kingdom", england: "United Kingdom", "türkiye": "Turkey", turkiye: "Turkey", korea: "South Korea", global: "Global One", world: "Global One" };
-const gb = (mb) => (mb == null ? "Unlimited" : mb < 1024 ? `${mb} MB` : `${Math.round(mb / 1024)} GB`);
 
 export default function Home() {
+  const lang = HOME_LANG;
+  const t = getHomeCopy(lang);
+  const gb = (mb) => (mb == null ? t.plans.unlimited : mb < 1024 ? `${mb} MB` : `${Math.round(mb / 1024)} GB`);
   const [plans, setPlans] = useState([]);
   const [q, setQ] = useState("");
   const [loading, setLoading] = useState(true);
+  const searchRef = useRef(null);
 
   useEffect(() => {
     const raw = q.trim(); const s = ALIAS[raw.toLowerCase()] || raw;
-    const t = setTimeout(async () => {
+    const timer = setTimeout(async () => {
       setLoading(true);
       let query = supabase.from("catalogue").select("*");
       if (!s) query = query.in("name", FEATURED);
@@ -24,69 +30,141 @@ export default function Home() {
       const { data } = await query.order("retail_price_usd").limit(60);
       setPlans(data || []); setLoading(false);
     }, 250);
-    return () => clearTimeout(t);
+    return () => clearTimeout(timer);
   }, [q]);
 
   const shown = useMemo(() => plans.slice(0, 24), [plans]);
+  const pickDestination = (code) => {
+    setQ(code);
+    document.getElementById("plans")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    searchRef.current?.focus({ preventScroll: true });
+  };
 
   return (
     <>
-      <header className="hero">
+      <header className="hero home-hero">
         <div className="hero-inner">
           <div className="topbar">
-            <div className="brand"><img src="/logo.png" alt="PrimeSIM" />primesim</div>
-            <nav className="topnav"><a href="/esims">My eSIMs</a><a href="/support">Help</a><a className="btn secondary" href="/account">Sign in</a></nav>
+            <a className="brand" href="/"><img src="/logo.png" alt="PrimeSIM" />primesim</a>
+            <nav className="topnav" aria-label="Main">
+              <a className="home-nav-extra" href="#business">{t.nav.business}</a>
+              <a href="/esims">{t.nav.esims}</a>
+              <a href="/support">{t.nav.help}</a>
+              <a className="btn secondary" href="/account">{t.nav.signIn}</a>
+            </nav>
           </div>
-          <div className="tagline">The future of connection</div>
-          <h1>Stay connected in 190+ destinations. No roaming, no contracts.</h1>
-          <p>Instant eSIM data plans for travellers — and a connectivity platform that airlines, banks and travel brands can sell under their own name.</p>
-          <div className="search">
-            <input className="input" placeholder="Where are you going? e.g. Turkey, Europe, Dubai… or a country code like TR" value={q} onChange={(e) => setQ(e.target.value)} />
-          </div>
+          <div className="tagline">{t.hero.tagline}</div>
+          <h1>{t.hero.title}</h1>
+          <p>{t.hero.subtitle}</p>
+          <form className="search" role="search" onSubmit={(e) => { e.preventDefault(); document.getElementById("plans")?.scrollIntoView({ behavior: "smooth" }); }}>
+            <label htmlFor="home-search" className="home-sr">{t.hero.searchLabel}</label>
+            <input id="home-search" ref={searchRef} className="input" type="search" autoComplete="off"
+              placeholder={t.hero.searchPlaceholder} value={q} onChange={(e) => setQ(e.target.value)} />
+          </form>
+          <ul className="home-hero-points">
+            {t.hero.points.map((p) => (
+              <li key={p}><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>{p}</li>
+            ))}
+          </ul>
         </div>
       </header>
 
-      <main className="wrap">
-        <div className="card" style={{ marginBottom: 14 }}>
-          <span className="pill warn">Preview</span>{" "}
-          <span className="note">Test mode: payments use Stripe test cards (4242 4242 4242 4242) and eSIMs are test profiles that do not connect. Live sales open when our network partner is connected.</span>
+      <Marquee items={CAMPAIGNS} lang={lang} label={t.ticker.label} pauseLabel={t.ticker.pause} playLabel={t.ticker.play} />
+
+      <main className="wrap home-main">
+        <div className="card home-preview">
+          <span className="pill warn">{t.preview.pill}</span>{" "}
+          <span className="note">{t.preview.text}</span>
         </div>
 
-        {loading ? <p className="note">Loading plans…</p> : (
-          <div className="grid">
-            {shown.map((p) => (
-              <div className="card plan" key={p.id}>
-                <div className="plan-title">
-                  <Flag name={p.name} coverage={p.coverage} countries={p.countries} />
-                  <span className="dest-name">{destinationOf(p.name)}</span>
-                </div>
-                <div className="gb">{gb(p.data_mb)}</div>
-                <div className="note">{p.validity_days} days · {p.network_speed}</div>
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 14 }}>
-                  <span className="price">{money(p.retail_price_usd)}</span>
-                  <a className="btn" href={`/buy?p=${p.id}`}>Buy</a>
-                </div>
-              </div>
-            ))}
-            {!shown.length && q.trim() && <p className="note">No plans found for “{q}”.</p>}
+        <section id="plans" className="home-section home-plans" aria-labelledby="plans-title">
+          <div className="home-head">
+            <h2 id="plans-title">{q.trim() ? t.plans.results(q.trim()) : t.plans.popular}</h2>
+            {!q.trim() && <p className="note">{t.plans.popularIntro}</p>}
           </div>
-        )}
-
-        <section className="section">
-          <h2>PrimeSIM for Business</h2>
-          <p className="note">One connectivity platform, four ways to sell it.</p>
-          <div className="b2b">
-            {[
-              ["Referral links", "Earn on every traveller you send. Live in a day."],
-              ["Embedded widget", "Add eSIM to your checkout or booking confirmation."],
-              ["White-label store", "Your brand, your domain, our network and AI support."],
-              ["API & SDK", "Provision eSIMs straight from your app or platform."],
-            ].map(([t, d]) => (
-              <div className="card" key={t}><h3>{t}</h3><p className="note">{d}</p></div>
-            ))}
+          <div aria-live="polite" aria-busy={loading}>
+            {loading ? <p className="note">{t.plans.loading}</p> : (
+              <div className="grid">
+                {shown.map((p) => (
+                  <div className="card plan" key={p.id}>
+                    <div className="plan-title">
+                      <Flag name={p.name} coverage={p.coverage} countries={p.countries} />
+                      <span className="dest-name">{destinationOf(p.name)}</span>
+                    </div>
+                    <div className="gb">{gb(p.data_mb)}</div>
+                    <div className="note">{p.validity_days} {t.plans.days} · {p.network_speed}</div>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 14 }}>
+                      <span className="price">{money(p.retail_price_usd)}</span>
+                      <a className="btn" href={`/buy?p=${p.id}`} aria-label={t.plans.buyLabel(p.name)}>{t.plans.buy}</a>
+                    </div>
+                  </div>
+                ))}
+                {!shown.length && q.trim() && <p className="note">{t.plans.none(q)}</p>}
+              </div>
+            )}
           </div>
         </section>
+
+        <section className="home-section" aria-labelledby="how-title">
+          <div className="home-head">
+            <h2 id="how-title">{t.how.title}</h2>
+            <p className="note">{t.how.intro}</p>
+          </div>
+          <ol className="home-steps">
+            {t.how.steps.map(([title, body], i) => (
+              <li className="home-step" key={title}>
+                <span className="home-step-num" aria-hidden="true">{i + 1}</span>
+                <h3>{title}</h3>
+                <p>{body}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section className="home-section" aria-labelledby="benefits-title">
+          <div className="home-head"><h2 id="benefits-title">{t.benefits.title}</h2></div>
+          <ul className="home-benefits">
+            {t.benefits.items.map(([icon, title, body]) => (
+              <li className="home-benefit" key={title}>
+                <span className="home-benefit-icon"><Icon name={icon} /></span>
+                <h3>{title}</h3>
+                <p>{body}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
       </main>
+
+      <section className="home-flags" aria-labelledby="flags-title">
+        <h2 id="flags-title" className="home-flags-title">{t.flags.title}</h2>
+        <Marquee variant="flags" flags={POPULAR_DESTINATIONS} lang={lang} label={t.flags.label}
+          pauseLabel={t.flags.pause} playLabel={t.flags.play} onFlag={pickDestination} />
+      </section>
+
+      <div className="wrap home-main home-after">
+        <section id="business" className="home-business" aria-labelledby="business-title">
+          <div className="home-business-copy">
+            <div className="home-kicker">{t.business.kicker}</div>
+            <h2 id="business-title">{t.business.title}</h2>
+            <p>{t.business.intro}</p>
+            <a className="btn home-cta" href={t.business.ctaHref}>{t.business.cta}</a>
+          </div>
+          <ul className="home-business-grid">
+            {t.business.cards.map(([title, body]) => (
+              <li key={title}><h3>{title}</h3><p>{body}</p></li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="home-trust" aria-label={t.trust.label}>
+          {t.trust.items.map(([icon, title, body]) => (
+            <div className="home-trust-item" key={title}>
+              <span className="home-trust-icon"><Icon name={icon} /></span>
+              <div><strong>{title}</strong><span>{body}</span></div>
+            </div>
+          ))}
+        </section>
+      </div>
       <SiteFooter />
     </>
   );
