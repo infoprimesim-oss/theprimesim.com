@@ -13,7 +13,7 @@ Durumlar: `yapılacak` · `devam` · `engelli (neden)` · `test` · `bitti`. Sah
 | 5 | Logo ve metin değişiklikleri | frontend-ui | engelli (yeni logo / metin bekleniyor) | Logo dosyaları (SVG tercih), marka renkleri, slogan, sayfa metinleri. |
 | 6 | E-posta altyapısı (eSIM teslim, giriş, fatura) | auth-identity | yapılacak | support@primesimobile.com gönderici, SPF/DKIM; Supabase özel SMTP. |
 | 7 | Çoklu dil (TR, EN, AR, DE, RU, ES) | frontend-ui | yapılacak | Arapça RTL. |
-| 8a | Uygulama içi arama (PrimeSIM kullanıcıları arası ücretsiz sesli/görüntülü, ileride ücretli dış arama ve sanal numara) | frontend-ui + ai-ops | tasarım | Roamless R2R benzeri. Bkz. docs/in-app-calling.md |
+| 8a | Uygulama içi arama (PrimeSIM kullanıcıları arası ücretsiz sesli/görüntülü, ileride ücretli dış arama ve sanal numara) | frontend-ui + ai-ops | test (feat/calls; 020 + turn-credentials uygulama/yayın bekliyor; TURN anahtarı sahibinde) | Aşama 1: handle + davet/QR, 1:1 sesli/görüntülü WebRTC, BAE kapalı. Bkz. docs/in-app-calling.md "Uygulama durumu" |
 | 8 | Tedarikçi demo paketi | qa-security | yapılacak | Uçtan uca senaryo, ekran görüntüleri, güvenlik taraması, tanıtım dokümanı. |
 
 ## Dalga 2 — Operatör API'si gelince
