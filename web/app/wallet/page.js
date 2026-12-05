@@ -3,8 +3,9 @@ import { useEffect, useState } from "react";
 import { supabase, money } from "../../lib/supabase";
 import { requireSession, callFn } from "../../lib/session";
 import SiteHeader, { SiteFooter } from "../../components/SiteHeader";
+import TierCard, { ExpiringNote } from "../../components/TierCard";
 
-const KIND = { topup: "Top-up", purchase: "eSIM purchase", cashback: "Cashback", refund: "Refund", referral: "Referral bonus", adjustment: "Adjustment" };
+const KIND = { topup: "Top-up", purchase: "eSIM purchase", cashback: "Cashback", refund: "Refund", referral: "Referral bonus", adjustment: "Adjustment", expiry: "Expired credit" };
 
 export default function Wallet() {
   const [acct, setAcct] = useState(null);
@@ -50,6 +51,7 @@ export default function Wallet() {
           <div className="card kpi">
             <div className="label">Balance</div><div className="value">{money(acct?.wallet_balance_usd)}</div>
             <div className="sub">Used automatically at checkout. You earn {acct?.cashback_pct ?? "—"}% cashback on card payments.</div>
+            <ExpiringNote acct={acct} />
           </div>
           <form className="card" onSubmit={topup}>
             <h3>Top up</h3>
@@ -62,12 +64,13 @@ export default function Wallet() {
           </form>
         </div>
         {msg && <p className={`pill ${msg.t} block`}>{msg.m}</p>}
+        <div style={{ marginTop: 14 }}><TierCard acct={acct} /></div>
         <div className="card" style={{ marginTop: 14 }}>
           <h3>History</h3>
           {ledger.length === 0 ? <p className="note">No transactions yet.</p> : (
             <table><thead><tr><th>Date</th><th>Type</th><th className="r">Amount</th></tr></thead>
               <tbody>{ledger.map((r) => (
-                <tr key={r.id}><td>{new Date(r.created_at).toLocaleString()}</td><td>{KIND[r.kind] || r.kind}</td>
+                <tr key={r.id}><td>{new Date(r.created_at).toLocaleString()}</td><td>{r.amount_usd < 0 && r.kind === "cashback" ? "Cashback reversed" : KIND[r.kind] || r.kind}</td>
                   <td className="r" style={{ color: r.amount_usd > 0 ? "var(--good)" : "inherit" }}>{r.amount_usd > 0 ? "+" : ""}{money(r.amount_usd)}</td></tr>
               ))}</tbody></table>
           )}

@@ -1,4 +1,4 @@
-// PrimeSIM payments: Stripe Checkout for eSIM orders and wallet top-ups.
+// PrimeSIM payments: Stripe Checkout for eSIM orders and wallet top-ups, and admin refunds to card.
 // Secrets: STRIPE_SECRET_KEY (set in Supabase dashboard). SUPABASE_* are provided by the platform.
 import Stripe from "npm:stripe@17.7.0";
 import { createClient } from "npm:@supabase/supabase-js@2.120.0";
@@ -85,6 +85,47 @@ Deno.serve(async (req) => {
         results.push(error ? { session: id, error: error.message } : { session: id, ...data });
       }
       return json(body.action === "confirm" ? (results[0] ?? { error: "missing session" }) : { results }, 200, origin);
+    }
+
+    if (body.action === "refund") {
+      // Admin only: the refund row was created by admin_refund_order(order, 'card', ...) and is 'pending'.
+      const { data: admin } = await svc.from("platform_admins").select("user_id").eq("user_id", user.id).maybeSingle();
+      if (!admin) return json({ error: "admin only" }, 403, origin);
+      if (!body.refund_id) return json({ error: "missing refund_id" }, 400, origin);
+
+      const { data: ref } = await svc.from("refunds")
+        .select("id,order_id,amount_usd,status,method,payment_id,payments(provider,provider_ref,status)")
+        .eq("id", body.refund_id).maybeSingle();
+      const pay = ref?.payments as { provider: string; provider_ref: string | null; status: string } | null;
+      if (!ref || ref.method !== "card") return json({ error: "refund not found" }, 404, origin);
+      if (ref.status !== "pending") return json({ refund_id: ref.id, status: ref.status, idempotent: true }, 200, origin);
+      if (!pay || pay.provider !== "stripe" || pay.status !== "succeeded" || !pay.provider_ref) {
+        return json({ error: "no refundable Stripe payment" }, 409, origin);
+      }
+
+      const cents = Math.round(Number(ref.amount_usd) * 100);
+      let stripeRefund: Stripe.Refund | null = null;
+      let failure: string | null = null;
+      try {
+        const s = await stripe.checkout.sessions.retrieve(pay.provider_ref, { expand: ["payment_intent"] });
+        const pi = typeof s.payment_intent === "string" ? s.payment_intent : s.payment_intent?.id;
+        if (!pi) throw new Error("checkout session has no payment_intent");
+        stripeRefund = await stripe.refunds.create(
+          { payment_intent: pi, amount: cents, reason: "requested_by_customer", metadata: { refund_id: ref.id, order_id: ref.order_id } },
+          { idempotencyKey: `primesim-refund-${ref.id}` },   // a retried click never refunds twice
+        );
+        if (stripeRefund.status === "failed" || stripeRefund.status === "canceled") failure = stripeRefund.failure_reason ?? stripeRefund.status;
+      } catch (e) {
+        failure = e instanceof Error ? e.message : "stripe refund error";
+      }
+
+      const status = failure ? "failed" : stripeRefund!.status === "succeeded" ? "succeeded" : "pending";
+      const { data, error } = await svc.rpc("svc_confirm_refund", {
+        p_refund: ref.id, p_stripe_refund: stripeRefund?.id ?? null,
+        p_amount_cents: stripeRefund?.amount ?? cents, p_status: status, p_error: failure,
+      });
+      if (error) return json({ error: error.message }, 500, origin);
+      return json(failure ? { ...data, error: failure } : data, failure ? 502 : 200, origin);
     }
 
     return json({ error: "unknown action" }, 400, origin);
