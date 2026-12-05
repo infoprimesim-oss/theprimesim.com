@@ -43,10 +43,18 @@ const LinkedInLogo = () => (
   </svg>
 );
 
+const FacebookLogo = () => (
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+    <circle cx="12" cy="12" r="12" fill="#fff" />
+    <path fill="#1877F2" d="M16.671 15.469 17.203 12h-3.328V9.75c0-.949.465-1.875 1.956-1.875h1.513V4.922s-1.374-.235-2.686-.235c-2.741 0-4.533 1.662-4.533 4.669V12H7.078v3.469h3.047v8.385a12.09 12.09 0 0 0 3.75 0v-8.385h2.796z" />
+  </svg>
+);
+
 export const PROVIDERS = [
   { id: "google", name: "Google", cls: "google", Logo: GoogleLogo },
   { id: "apple", name: "Apple", cls: "apple", Logo: AppleLogo },
   { id: "linkedin_oidc", name: "LinkedIn", cls: "linkedin", Logo: LinkedInLogo },
+  { id: "facebook", name: "Facebook", cls: "facebook", Logo: FacebookLogo },
 ];
 
 // Public Supabase Auth settings ({ external: { google: true, apple: false, ... } }).

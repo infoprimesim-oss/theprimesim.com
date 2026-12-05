@@ -16,7 +16,7 @@ export default function SiteHeader() {
         <a href="/">Plans</a>
         {email && <a href="/esims">My eSIMs</a>}
         {email && <a href="/wallet">Wallet</a>}
-        <a href="/support">Help</a>
+        <a href="/help">Help</a>
         <a className="btn small" href="/account">{email ? "Account" : "Sign in"}</a>
       </nav>
     </header>
@@ -27,7 +27,7 @@ export function SiteFooter() {
   return (
     <footer className="footer">
       © {new Date().getFullYear()} Prime Telekom &amp; Teknoloji A.S. · PrimeSIM — The Future of Connection<br />
-      <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="/refund">Refund policy</a> · <a href="mailto:support@primesimobile.com">support@primesimobile.com</a>
+      <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="/refund">Refund policy</a> · <a href="/help">Help center</a> · <a href="/support">Support</a> · <a href="mailto:support@primesimobile.com">support@primesimobile.com</a>
     </footer>
   );
 }

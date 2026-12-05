@@ -1,6 +1,6 @@
 # Sosyal giriş sağlayıcıları — sahibinin yapacağı ayarlar
 
-Kod tarafı hazır: müşteri girişi (`/account`) ve yönetim paneli girişi (`/login`) sayfalarında **Google**, **Apple** ve **LinkedIn** ile devam et butonları var (`web/components/SocialButtons.js`). Bir sağlayıcı Supabase'de etkin değilse butona basan kişi ham hata yerine "Bu giriş seçeneği etkinleştiriliyor — şimdilik lütfen e-posta ile giriş yapın" mesajını görür. Yani sağlayıcıları **istediğiniz sırayla, birer birer** açabilirsiniz; kodda değişiklik gerekmez.
+Kod tarafı hazır: müşteri girişi (`/account`) ve yönetim paneli girişi (`/login`) sayfalarında **Google**, **Apple**, **LinkedIn** ve **Facebook** ile devam et butonları var (`web/components/SocialButtons.js`). Bir sağlayıcı Supabase'de etkin değilse butona basan kişi ham hata yerine "Bu giriş seçeneği etkinleştiriliyor — şimdilik lütfen e-posta ile giriş yapın" mesajını görür. Yani sağlayıcıları **istediğiniz sırayla, birer birer** açabilirsiniz; kodda değişiklik gerekmez.
 
 > **Güvenlik kuralı:** İstemci kimliği (Client ID) ve özellikle **Client Secret / Secret Key / .p8 dosyası** hiçbir zaman koda, sohbete, e-postaya veya bu dokümana yazılmaz. Yalnızca Supabase panelindeki ilgili alana siz yapıştırırsınız.
 
@@ -11,7 +11,7 @@ Ortak bilgiler:
 | Supabase projesi | `lqcoqzqagdejxwnywaxq` (primesim-connectivity-os) |
 | **Callback (dönüş) URL'si** — tüm sağlayıcılarda aynı | `https://lqcoqzqagdejxwnywaxq.supabase.co/auth/v1/callback` |
 | Supabase sağlayıcı ekranı | Supabase Dashboard → Authentication → Sign In / Providers |
-| Koddaki sağlayıcı adları | `google`, `apple`, `linkedin_oidc` |
+| Koddaki sağlayıcı adları | `google`, `apple`, `linkedin_oidc`, `facebook` |
 
 ---
 
@@ -124,7 +124,44 @@ Not: Supabase'deki eski "LinkedIn" sağlayıcısı kullanımdan kaldırıldı; m
 
 ---
 
-## 5. Instagram ile giriş — bulgu ve öneri (BACKLOG #3)
+## 5. Facebook
+
+Kaynak: https://supabase.com/docs/guides/auth/social-login/auth-facebook · https://developers.facebook.com/docs/facebook-login/web
+
+Kod tarafı hazır: giriş ekranlarında mavi (#1877F2) **"Facebook ile devam et"** butonu var (sağlayıcı adı `facebook`). Supabase'de açılana kadar butona basan kişi "etkinleştiriliyor, e-posta kullanın" mesajını görür.
+
+**Meta for Developers** (https://developers.facebook.com), şirket adına yönetilen bir Facebook hesabıyla:
+
+1. **My Apps → Create App.**
+   - Uygulama adı: `PrimeSIM`, iletişim e-postası: `support@primesimobile.com` (veya infoprimesim@gmail.com).
+   - **Use case (kullanım senaryosu):** "Authenticate and request data from users with Facebook Login" (Facebook Login ile kimlik doğrulama). Eski arayüzde uygulama türü sorulursa **Consumer** (Tüketici) seçin.
+   - İşletme portföyü (Business portfolio) sorulursa Prime Telekom & Teknoloji A.Ş. portföyünü seçin; yoksa şimdilik atlayabilirsiniz (Live moda geçerken ve işletme doğrulamasında gerekebilir).
+2. **Use cases → Authentication and Account Creation → Customize (Özelleştir):**
+   - **Permissions** listesinde `public_profile` ve **`email`** izinlerinin ekli olduğunu doğrulayın; `email` yoksa **Add** ile ekleyin. Supabase e-posta olmadan kullanıcı oluşturamaz (müşteri kaydı da e-postaya göre bağlanır).
+   - Başka izin eklemeyin — her ek izin Meta'nın uygulama incelemesini (App Review) gerektirir.
+3. **Facebook Login → Settings** (Use case ekranındaki Settings sekmesi):
+   - **Valid OAuth Redirect URIs:** `https://lqcoqzqagdejxwnywaxq.supabase.co/auth/v1/callback`
+   - **Client OAuth login** ve **Web OAuth login:** açık. **Enforce HTTPS:** açık. → **Save changes**
+4. **App settings → Basic:**
+   - **Privacy Policy URL:** `https://theprimesim.com/privacy`
+   - **Terms of Service URL:** `https://theprimesim.com/terms`
+   - **User data deletion:** "Data deletion instructions URL" seçin → `https://theprimesim.com/privacy` (gizlilik sayfasında hesabın ve verinin nasıl silindiği — support@primesimobile.com'a yazarak — açıkça yazmalı; yoksa frontend-ui'dan bu bölümün eklenmesini isteyin).
+   - **App domains:** `theprimesim.com`
+   - **Category:** ör. "Travel" veya "Utilities"; uygulama ikonu (1024×1024) yükleyin.
+   - Bu ekrandaki **App ID**'yi ve **App Secret**'ı (Show → Facebook şifrenizi ister) alın. App Secret'ı yalnızca Supabase'e yapıştıracaksınız.
+5. **Yayına alma (Live mode):** Uygulama "Development" modundayken yalnızca uygulamada rolü olan kişiler (admin/developer/tester) giriş yapabilir. Üstteki **App Mode** anahtarını **Live**'a çevirin (veya **Publish**). Yalnızca `public_profile` + `email` isteyen uygulamalar bu izinler için ayrıntılı App Review gerektirmez; Meta yine de gizlilik politikası URL'si, veri silme URL'si, kategori ve ikonun dolu olmasını ister, bazı hesaplarda **işletme doğrulaması** (Business Verification) da isteyebilir.
+6. **Supabase → Authentication → Providers → Facebook:**
+   - **Facebook enabled:** açık
+   - **Facebook client ID:** App ID
+   - **Facebook secret:** App Secret
+   - **Save**
+7. **Test:** https://theprimesim.com/account → "Facebook ile devam et" → Facebook onay ekranı → hesabınıza dönüş. Facebook hesabının e-postası yoksa veya kullanıcı e-posta iznini reddederse giriş tamamlanamaz; kullanıcı e-posta bağlantısıyla girmelidir.
+
+Not: App Secret sızarsa App settings → Basic → **Reset** ile yenileyip Supabase'deki değeri güncelleyin.
+
+---
+
+## 6. Instagram ile giriş — bulgu ve öneri (BACKLOG #3)
 
 **Bulgu:**
 
@@ -134,15 +171,7 @@ Not: Supabase'deki eski "LinkedIn" sağlayıcısı kullanımdan kaldırıldı; m
    Kaynaklar: https://developers.facebook.com/blog/post/2024/09/04/update-on-instagram-basic-display-api · https://developers.facebook.com/docs/instagram-platform/instagram-api-with-instagram-login/business-login/ · https://techcrunch.com/2024/12/06/instagram-locks-out-developers-of-third-party-consumer-apps
 3. Sonuç: Custom OAuth ile teknik olarak bağlansa bile, müşterilerimizin çoğunun kişisel Instagram hesabı ile giriş yapamayacağı, e-posta da gelmediği için müşteri kaydının (`my_customer()` e-postaya göre bağlar) eşlenemeyeceği bir akış olur. **Instagram girişi kurulmadı.**
 
-**Öneri:** Instagram yerine **Facebook ile giriş** (Supabase'in hazır sağlayıcısı, kodda `facebook`). Meta hesabı aynı ekosistemde; Instagram kullanıcılarının büyük kısmı Facebook/Meta hesabıyla da giriş yapabiliyor. Karar sizde; onay verirseniz butonu eklemek tek satırlık bir değişiklik.
-
-Facebook için sahibinin adımları (onay verilirse) — kaynak: https://supabase.com/docs/guides/auth/social-login/auth-facebook
-
-1. https://developers.facebook.com → My Apps → **Create App** → kullanım senaryosu olarak Facebook Login ile kimlik doğrulama ("Authenticate and request data from users with Facebook Login") → uygulama bilgileri.
-2. Use Cases → **Authentication and Account Creation** → `public_profile` ve **`email`** izinlerinin ekli olduğunu doğrulayın (Supabase için zorunlu).
-3. Facebook Login → Settings → **Valid OAuth Redirect URIs:** `https://lqcoqzqagdejxwnywaxq.supabase.co/auth/v1/callback`
-4. Settings → Basic: gizlilik politikası URL'si `https://theprimesim.com/privacy`, veri silme talimatı URL'si; **App ID** ve **App Secret**'ı alın. Uygulamayı **Live** moda alın (yalnız `public_profile` + `email` isteyen uygulamalar genellikle ayrıntılı inceleme olmadan yayına alınabilir).
-5. Supabase → Authentication → Providers → **Facebook**: Enabled açık, Client ID = App ID, Client Secret = App Secret → Save.
+**Öneri ve karar:** Instagram yerine **Facebook ile giriş** önerildi; sahibi onayladı (5 Ara 2026). Buton kodda hazır, kurulum adımları §5'te.
 
 ---
 
