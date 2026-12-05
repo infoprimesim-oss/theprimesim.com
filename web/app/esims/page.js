@@ -4,6 +4,7 @@ import { supabase } from "../../lib/supabase";
 import { requireSession, callFn } from "../../lib/session";
 import SiteHeader, { SiteFooter } from "../../components/SiteHeader";
 import EsimCard from "../../components/EsimCard";
+import ReviewPrompt from "../../components/ReviewPrompt";
 
 export default function MyEsims() {
   const [list, setList] = useState(null);
@@ -23,6 +24,7 @@ export default function MyEsims() {
       <SiteHeader />
       <main className="page">
         <h1>My eSIMs</h1>
+        {list && list.length > 0 && <ReviewPrompt />}
         {list === null ? <p className="note">Loading…</p> : list.length === 0 ? (
           <div className="card"><p className="note">No eSIMs yet.</p><a className="btn" href="/">Browse plans</a></div>
         ) : list.map((e) => <EsimCard key={e.iccid} esim={e} />)}

@@ -6,6 +6,7 @@ import Flag, { destinationOf } from "../components/Flag";
 import Marquee, { Icon } from "../components/Marquee";
 import { CAMPAIGNS, POPULAR_DESTINATIONS } from "../lib/campaigns";
 import { getHomeCopy } from "../lib/home-copy";
+import HomeReviews from "../components/Reviews";
 
 const FEATURED = ["Turkey · 5 GB · 30 days", "Europe · 10 GB · 30 days", "United Arab Emirates · 5 GB · 30 days", "Balkans · 5 GB · 30 days", "United States · 5 GB · 30 days", "Global One · 5 GB · 30 days", "Turkey · Unlimited · 7 days", "Saudi Arabia · 10 GB · 30 days"];
 const ALIAS = { dubai: "United Arab Emirates", uae: "United Arab Emirates", usa: "United States", america: "United States", uk: "United Kingdom", england: "United Kingdom", "türkiye": "Turkey", turkiye: "Turkey", korea: "South Korea", global: "Global One", world: "Global One",
@@ -153,6 +154,8 @@ export default function Home() {
         <Marquee variant="flags" flags={POPULAR_DESTINATIONS} lang={lang} label={t.flags.label}
           pauseLabel={t.flags.pause} playLabel={t.flags.play} onFlag={pickDestination} />
       </section>
+
+      <HomeReviews lang={lang} />
 
       <div className="wrap home-main home-after">
         <section id="business" className="home-business" aria-labelledby="business-title">
