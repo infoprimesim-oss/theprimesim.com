@@ -25,14 +25,17 @@ export default function Marquee({ items = [], flags, variant = "campaign", lang 
   if (!list.length) return null;
   const pick = (v) => (v && typeof v === "object" ? v[lang] ?? v.en : v);
   const duration = `${speed || (isFlags ? 70 : 40)}s`;
+  let regionNames = null;
+  try { regionNames = new Intl.DisplayNames([lang], { type: "region" }); } catch {}
+  const nameOf = (code) => { try { return regionNames?.of(code) || countryName(code); } catch { return countryName(code); } };
 
   const renderGroup = (copy) => (
     <ul className="marquee-group" aria-hidden={copy ? "true" : undefined}>
       {list.map((it) => {
         const tab = copy ? -1 : undefined;
         if (isFlags) {
-          const name = countryName(it);
-          const inner = (<><Flag name={name} coverage="country" countries={[it]} size="sm" /><span>{name}</span></>);
+          const name = nameOf(it);
+          const inner = (<><span aria-hidden="true" className="marquee-flag-icon"><Flag name={countryName(it)} coverage="country" countries={[it]} size="sm" /></span><span>{name}</span></>);
           return (
             <li key={it} className="marquee-item marquee-flag">
               {onFlag

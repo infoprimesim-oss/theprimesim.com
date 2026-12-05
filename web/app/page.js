@@ -1,17 +1,19 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { supabase, money } from "../lib/supabase";
-import { SiteFooter } from "../components/SiteHeader";
+import { SiteFooter, LangSwitch, useLang } from "../components/SiteHeader";
 import Flag, { destinationOf } from "../components/Flag";
 import Marquee, { Icon } from "../components/Marquee";
 import { CAMPAIGNS, POPULAR_DESTINATIONS } from "../lib/campaigns";
-import { HOME_LANG, getHomeCopy } from "../lib/home-copy";
+import { getHomeCopy } from "../lib/home-copy";
 
 const FEATURED = ["Turkey · 5 GB · 30 days", "Europe · 10 GB · 30 days", "United Arab Emirates · 5 GB · 30 days", "Balkans · 5 GB · 30 days", "United States · 5 GB · 30 days", "Global One · 5 GB · 30 days", "Turkey · Unlimited · 7 days", "Saudi Arabia · 10 GB · 30 days"];
-const ALIAS = { dubai: "United Arab Emirates", uae: "United Arab Emirates", usa: "United States", america: "United States", uk: "United Kingdom", england: "United Kingdom", "türkiye": "Turkey", turkiye: "Turkey", korea: "South Korea", global: "Global One", world: "Global One" };
+const ALIAS = { dubai: "United Arab Emirates", uae: "United Arab Emirates", usa: "United States", america: "United States", uk: "United Kingdom", england: "United Kingdom", "türkiye": "Turkey", turkiye: "Turkey", korea: "South Korea", global: "Global One", world: "Global One",
+  // Turkish search terms
+  avrupa: "Europe", balkanlar: "Balkans", asya: "Asia", "orta doğu": "Middle East", abd: "United States", amerika: "United States", ingiltere: "United Kingdom", "birleşik krallık": "United Kingdom", almanya: "Germany", fransa: "France", italya: "Italy", ispanya: "Spain", yunanistan: "Greece", japonya: "Japan", "mısır": "Egypt", "suudi arabistan": "Saudi Arabia", "birleşik arap emirlikleri": "United Arab Emirates", bae: "United Arab Emirates", "sırbistan": "Serbia", "küresel": "Global One" };
 
 export default function Home() {
-  const lang = HOME_LANG;
+  const lang = useLang();
   const t = getHomeCopy(lang);
   const gb = (mb) => (mb == null ? t.plans.unlimited : mb < 1024 ? `${mb} MB` : `${Math.round(mb / 1024)} GB`);
   const [plans, setPlans] = useState([]);
@@ -50,10 +52,11 @@ export default function Home() {
               <a className="home-nav-extra" href="#business">{t.nav.business}</a>
               <a href="/esims">{t.nav.esims}</a>
               <a href="/support">{t.nav.help}</a>
+              <LangSwitch className="on-dark" />
               <a className="btn secondary" href="/account">{t.nav.signIn}</a>
             </nav>
           </div>
-          <div className="tagline">{t.hero.tagline}</div>
+          <div className="tagline">{t.hero.eyebrow}</div>
           <h1>{t.hero.title}</h1>
           <p>{t.hero.subtitle}</p>
           <form className="search" role="search" onSubmit={(e) => { e.preventDefault(); document.getElementById("plans")?.scrollIntoView({ behavior: "smooth" }); }}>
@@ -61,13 +64,23 @@ export default function Home() {
             <input id="home-search" ref={searchRef} className="input" type="search" autoComplete="off"
               placeholder={t.hero.searchPlaceholder} value={q} onChange={(e) => setQ(e.target.value)} />
           </form>
-          <ul className="home-hero-points">
-            {t.hero.points.map((p) => (
-              <li key={p}><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>{p}</li>
-            ))}
-          </ul>
+          <div className="home-hero-ctas">
+            <a className="btn home-cta" href="#plans">{t.hero.ctaPlans}</a>
+            <a className="btn home-ghost" href="/support">{t.hero.ctaCompat}</a>
+          </div>
         </div>
       </header>
+
+      <section className="home-stats" aria-label={t.stats.label}>
+        <ul>
+          {t.stats.items.map(([value, label]) => (
+            <li key={label}>
+              {value ? <strong>{value}</strong> : <span className="home-stats-icon"><Icon name="shield" /></span>}
+              <span>{label}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <Marquee items={CAMPAIGNS} lang={lang} label={t.ticker.label} pauseLabel={t.ticker.pause} playLabel={t.ticker.play} />
 
@@ -121,7 +134,7 @@ export default function Home() {
           </ol>
         </section>
 
-        <section className="home-section" aria-labelledby="benefits-title">
+        <section id="why" className="home-section" aria-labelledby="benefits-title">
           <div className="home-head"><h2 id="benefits-title">{t.benefits.title}</h2></div>
           <ul className="home-benefits">
             {t.benefits.items.map(([icon, title, body]) => (
@@ -154,6 +167,23 @@ export default function Home() {
               <li key={title}><h3>{title}</h3><p>{body}</p></li>
             ))}
           </ul>
+        </section>
+
+        <section className="home-app" aria-labelledby="app-title">
+          <div>
+            <div className="home-kicker">{t.app.kicker}</div>
+            <h2 id="app-title">{t.app.title}</h2>
+            <p>{t.app.body}</p>
+            <p className="home-app-soon"><span className="pill">{t.app.soon}</span></p>
+            <a href="/esims">{t.app.web} →</a>
+          </div>
+          <div className="home-app-visual" aria-hidden="true">
+            <div className="home-phone">
+              <img src="/logo.png" alt="" />
+              <div className="home-phone-bar"><span style={{ width: "62%" }} /></div>
+              <div className="home-phone-line" /><div className="home-phone-line short" />
+            </div>
+          </div>
         </section>
 
         <section className="home-trust" aria-label={t.trust.label}>

@@ -9,7 +9,7 @@
 //
 // Feature notes (keep in sync with the database):
 //   - Tiered cashback (Silver 5% / Gold 7% / Platinum 10%) and promo codes come from wallet v2
-//     (migration 010). Until 010 is applied in production, only the flat 5% cashback is live.
+//     (migration 010, applied).
 //   - Referral bonus ($3, settings.referral_bonus_usd) goes to the inviting customer on the
 //     friend's first purchase.
 //   - Unlimited plans carry a 50 GB fair-use policy.
@@ -41,7 +41,7 @@ export const CAMPAIGNS = [
   {
     id: "coverage",
     icon: "globe",
-    text: { en: "190+ destinations · instant QR delivery", tr: "190+ destinasyon · anında QR teslimi" },
+    text: { en: "200+ destinations · instant QR delivery", tr: "200+ destinasyon · anında QR teslimi" },
     href: "#plans",
   },
   {
