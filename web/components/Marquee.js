@@ -17,10 +17,13 @@ import { countryName } from "../lib/flags";
  *  label    accessible name of the region
  *  speed    seconds per loop (default 40 campaign / 70 flags)
  *  onFlag   optional (code) => void; makes flag items buttons
+ *  renderItem optional (item, isCopy) => ReactNode — custom item content (e.g. review cards);
+ *           items then need an `id`, and `variant` names the CSS modifier (marquee-<variant>)
  */
-export default function Marquee({ items = [], flags, variant = "campaign", lang = "en", label, speed, onFlag, pauseLabel, playLabel }) {
+export default function Marquee({ items = [], flags, variant = "campaign", lang = "en", label, speed, onFlag, pauseLabel, playLabel, renderItem }) {
   const [paused, setPaused] = useState(false);
   const isFlags = variant === "flags" || Array.isArray(flags);
+  const isCustom = !isFlags && typeof renderItem === "function";
   const list = isFlags ? (flags || []) : items.filter((i) => !i.hidden);
   if (!list.length) return null;
   const pick = (v) => (v && typeof v === "object" ? v[lang] ?? v.en : v);
@@ -44,6 +47,7 @@ export default function Marquee({ items = [], flags, variant = "campaign", lang 
             </li>
           );
         }
+        if (isCustom) return <li key={it.id} className="marquee-item">{renderItem(it, copy)}</li>;
         const inner = (
           <>
             <span className="marquee-icon"><Icon name={it.icon} /></span>
@@ -61,7 +65,7 @@ export default function Marquee({ items = [], flags, variant = "campaign", lang 
   );
 
   return (
-    <section className={`marquee marquee-${isFlags ? "flags" : "campaign"}${paused ? " marquee-paused" : ""}`} aria-label={label}>
+    <section className={`marquee marquee-${isFlags ? "flags" : isCustom ? variant : "campaign"}${paused ? " marquee-paused" : ""}`} aria-label={label}>
       <div className="marquee-viewport">
         <div className="marquee-track" style={{ "--marquee-duration": duration }}>
           {renderGroup(false)}
