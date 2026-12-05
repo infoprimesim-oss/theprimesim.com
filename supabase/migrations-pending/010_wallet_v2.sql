@@ -202,17 +202,14 @@ begin
       values (%L, p_action, p_input, p_rationale, 'executed', auth.uid(), now())
     $b$ $f$, v_agent);
 
-  if exists (select 1 from information_schema.columns where table_schema='public' and table_name='esims' and column_name='order_id') then
-    execute $f$
-      create or replace function private.w2_cancel_esims(p_order uuid) returns void
-      language sql security definer set search_path = '' as $b$
-        update public.esims set status = 'cancelled' where order_id = p_order and status::text <> 'cancelled'
-      $b$ $f$;
-  else
-    raise notice '010: esims.order_id not found — full refunds will not cancel eSIMs';
-    execute $f$ create or replace function private.w2_cancel_esims(p_order uuid) returns void
-      language sql security definer set search_path = '' as $b$ select null::void $b$ $f$;
-  end if;
+  -- live schema: esims.order_item_id -> order_items.order_id
+  execute $f$
+    create or replace function private.w2_cancel_esims(p_order uuid) returns void
+    language sql security definer set search_path = '' as $b$
+      update public.esims set status = 'cancelled'
+       where order_item_id in (select oi.id from public.order_items oi where oi.order_id = p_order)
+         and status::text <> 'cancelled'
+    $b$ $f$;
 end
 $gen$;
 
@@ -542,8 +539,8 @@ begin
   select c.referred_by into v_ref from public.customers c where c.id = o.customer_id;
   v_ref_bonus := private.w2_setting('referral_bonus_usd', 3);
   if v_ref is not null and v_ref <> o.customer_id and v_ref_bonus > 0
-     and not exists (select 1 from public.wallet_ledger l where l.kind = 'referral' and l.note = 'ref:' || o.customer_id) then
-    perform private.w2_post(v_ref, v_ref_bonus, 'referral', p_order, 'ref:' || o.customer_id);
+     and not exists (select 1 from public.wallet_ledger l where l.kind = 'referral' and l.note like 'ref:' || o.customer_id || '%') then
+    perform private.w2_post(v_ref, v_ref_bonus, 'referral', p_order, 'ref:' || o.customer_id || ' Arkadaş daveti bonusu');
   end if;
 end $$;
 
