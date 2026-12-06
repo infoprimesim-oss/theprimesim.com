@@ -81,7 +81,7 @@ export default function Home() {
         <ul>
           {list("stats.items").map(({ value, label }) => (
             <li key={label}>
-              {value ? <strong>{value}</strong> : <span className="home-stats-icon"><Icon name="shield" /></span>}
+              {value ? <strong dir="ltr">{value}</strong> : <span className="home-stats-icon"><Icon name="shield" /></span>}
               <span>{label}</span>
             </li>
           ))}
