@@ -3,7 +3,7 @@ import "./globals.css";
 import "./theme.css";
 import CallProvider from "../components/calls/CallProvider";
 import AuthScript from "../components/AuthScript";
-import { ThemeScript } from "../components/ThemeToggle";
+import ThemeToggle, { ThemeScript } from "../components/ThemeToggle"; // eslint-disable-line no-unused-vars -- <ThemeToggle /> is mounted in components/SiteHeader.js
 import { I18nProvider, localeInfo, localePath } from "../lib/i18n";
 import { getClientDictionaries, getRequestLocale, getT, languageAlternates } from "../lib/i18n-server";
 
