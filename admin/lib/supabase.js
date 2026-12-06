@@ -18,8 +18,4 @@ export const money = (v) =>
 export const num = (v) => (v == null ? "—" : Number(v).toLocaleString("tr-TR"));
 export const dt = (v) => (v ? new Date(v).toLocaleString("tr-TR") : "—");
 export const d = (v) => (v ? new Date(v).toLocaleDateString("tr-TR") : "—");
-export const errText = (e) => {
-  if (!e) return "";
-  const m = { forbidden: "Bu işlem için yetkiniz yok.", mfa_required: "İki adımlı doğrulama gerekli. Lütfen yeniden doğrulayın." };
-  return [m[e.message] || e.message, e.details].filter(Boolean).join(" — ");
-};
+export { errText } from "./errors";

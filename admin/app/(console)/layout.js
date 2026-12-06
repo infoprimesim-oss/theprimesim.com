@@ -6,6 +6,7 @@ import { IDLE_LIMIT_MS, idleExpired, signOut, touch } from "../../lib/session";
 import { NAV, visibleNav, firstAllowed, allowed } from "../../lib/nav";
 import { ConsoleCtx } from "../../components/Console";
 import Icon from "../../components/Icon";
+import { ToastHost, ConfirmProvider } from "../../components/ui";
 
 const ACTIVITY = ["mousedown", "keydown", "scroll", "touchstart", "mousemove"];
 
@@ -90,7 +91,8 @@ export default function ConsoleLayout({ children }) {
               <button className="iconbtn" title="Çıkış yap" aria-label="Çıkış yap" onClick={() => signOut("signed_out")}><Icon name="logout" /></button>
             </div>
           </header>
-          <main className="main">{children}</main>
+          <main className="main"><ConfirmProvider>{children}</ConfirmProvider></main>
+          <ToastHost />
         </div>
       </div>
     </ConsoleCtx.Provider>

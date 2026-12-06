@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { supabase, dt, errText } from "../../../lib/supabase";
 import { IDLE_LIMIT_MS } from "../../../lib/session";
 import { PageHead, Msg, useCan, useConsole } from "../../../components/Console";
+import { useConfirm, useRpc, act, ErrorBox } from "../../../components/ui";
 
 const SETTINGS = [
   ["cashback_pct", "Silver cashback (%)"], ["cashback_gold_pct", "Gold cashback (%)"], ["cashback_platinum_pct", "Platinum cashback (%)"],
@@ -14,7 +15,7 @@ const SETTINGS = [
 const strong = (p) => p.length >= 12 && /[a-zçğıöşü]/.test(p) && /[A-ZÇĞİÖŞÜ]/.test(p) && /\d/.test(p);
 
 export default function SettingsPage() {
-  const { me } = useConsole(); const can = useCan();
+  const { me } = useConsole(); const can = useCan(); const confirm = useConfirm();
   const [factors, setFactors] = useState([]);
   const [pw, setPw] = useState({ a: "", b: "" });
   const [amsg, setAmsg] = useState(null);
@@ -44,7 +45,7 @@ export default function SettingsPage() {
     setSettings(data); setSmsg({ t: "good", m: "Ayar kaydedildi ve denetim kaydına yazıldı." });
   }
   async function runExpiry() {
-    if (!confirm("Süresi dolan cashback kayıtları şimdi işlensin mi?")) return;
+    if (!(await confirm({ title: "Süresi dolan cashback şimdi işlensin mi?", body: "Gece çalışan iş elle başlatılır; süresi dolmuş ve kullanılmamış krediler cüzdanlardan düşülür.", confirmLabel: "Şimdi işle" }))) return;
     const { data, error } = await supabase.rpc("admin_run_cashback_expiry");
     setSmsg(error ? { t: "bad", m: errText(error) } : { t: "good", m: `${data.entries} süresi dolan kayıt işlendi.` });
   }
@@ -96,6 +97,49 @@ export default function SettingsPage() {
           <Msg m={smsg} />
         </div>
       )}
+      {can(["settings.edit", "calling.manage"]) && <Platform />}
     </>
+  );
+}
+
+const TZ = ["Europe/Istanbul", "UTC", "Europe/Berlin", "Europe/London", "Asia/Dubai", "Europe/Belgrade"];
+function Platform() {
+  const { data, error, reload } = useRpc("admin_platform_settings", {});
+  const [v, setV] = useState(null);
+  const [countries, setCountries] = useState(""); const [max, setMax] = useState("");
+  const cur = v || data;
+  useEffect(() => { if (cur) { setCountries((cur.calling.calling_blocked_countries || []).join(", ")); setMax(String(cur.calling.calling_max_starts_per_hour)); } }, [cur]);
+  if (error) return <div className="card" style={{ marginTop: 14 }}><ErrorBox error={error} onRetry={reload} /></div>;
+  if (!cur) return null;
+  const c = cur.calling, edit = cur.can_edit_calling;
+  const save = async (key, value, ok) => { const r = await act("admin_set_calling_setting", { p_key: key, p_value: value }, ok); if (r) setV(r); };
+  const saveTz = async (tz) => { const r = await act("admin_set_platform_setting", { p_key: "report_timezone", p_value: tz }, "Rapor saat dilimi kaydedildi."); if (r) setV(r); };
+  return (
+    <div className="grid2" style={{ marginTop: 14 }}>
+      <div className="card">
+        <h3>Ödeme ve raporlama</h3>
+        <dl className="kv">
+          <dt>Ödeme modu</dt><dd><span className={`pill ${cur.payment_mode === "test" ? "warn" : ""}`}>{cur.payment_mode === "stripe" ? "Stripe" : cur.payment_mode === "test" ? "Test (ödeme alınmaz)" : cur.payment_mode || "—"}</span></dd>
+          <dt>Son Stripe ödemesi</dt><dd>{cur.last_stripe_livemode == null ? "—" : cur.last_stripe_livemode === "true" ? <span className="pill good">Canlı anahtar</span> : <span className="pill warn">Test anahtarı</span>}</dd>
+          <dt>Rapor saat dilimi</dt><dd>{cur.can_edit_platform
+            ? <select className="input" style={{ maxWidth: 220 }} aria-label="Rapor saat dilimi" value={cur.report_timezone} onChange={(e) => saveTz(e.target.value)}>{[...new Set([cur.report_timezone, ...TZ])].map((z) => <option key={z} value={z}>{z}</option>)}</select>
+            : cur.report_timezone}</dd>
+        </dl>
+        <p className="note small" style={{ marginTop: 10 }}>Ödeme modu ve Stripe anahtarı buradan değiştirilemez: anahtarı yalnızca sahibi Supabase → Edge Functions → Secrets'a girer. Gün ve ay sınırları tüm raporlarda bu saat dilimine göre hesaplanır.</p>
+      </div>
+      <div className="card">
+        <h3>Uygulama içi arama</h3>
+        <label className="check"><input type="checkbox" checked={!!c.calling_enabled} disabled={!edit} onChange={(e) => save("calling_enabled", e.target.checked, e.target.checked ? "Arama açıldı." : "Arama kapatıldı.")} />Arama özelliği açık</label>
+        <form onSubmit={(e) => { e.preventDefault(); save("calling_blocked_countries", countries.split(/[\s,;]+/).filter(Boolean).map((x) => x.toUpperCase()), "Engellenen ülkeler kaydedildi."); }}>
+          <label htmlFor="cl-c">Aramanın kapalı olduğu ülkeler (ISO kodları, virgülle)</label>
+          <div className="btnrow"><input id="cl-c" className="input" style={{ flex: 1 }} disabled={!edit} value={countries} onChange={(e) => setCountries(e.target.value)} placeholder="AE, …" pattern="[A-Za-z,; ]*" />{edit && <button className="btn small secondary">Kaydet</button>}</div>
+        </form>
+        <form onSubmit={(e) => { e.preventDefault(); save("calling_max_starts_per_hour", Number(max), "Saatlik arama sınırı kaydedildi."); }}>
+          <label htmlFor="cl-m">Kişi başı saatlik arama başlatma sınırı</label>
+          <div className="btnrow"><input id="cl-m" className="input" style={{ flex: 1 }} type="number" min="1" max="1000" step="1" required disabled={!edit} value={max} onChange={(e) => setMax(e.target.value)} />{edit && <button className="btn small secondary">Kaydet</button>}</div>
+        </form>
+        <p className="note small" style={{ marginTop: 10 }}>Çalma süresi: {Number(c.calling_ring_seconds)} sn. BAE (AE) için arama, e&amp;/du ortaklığı veya TDRA onayı alınana kadar kapalı kalmalıdır.{!edit && " Değiştirmek için “Uygulama içi arama ayarları” yetkisi gerekir."}</p>
+      </div>
+    </div>
   );
 }

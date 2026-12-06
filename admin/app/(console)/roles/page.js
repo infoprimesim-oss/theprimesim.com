@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import { supabase, errText } from "../../../lib/supabase";
 import { AREAS } from "../../../lib/nav";
 import { Gate, PageHead, Msg, useConsole } from "../../../components/Console";
+import ExportButtons from "../../../components/ExportButtons";
 
 const EMPTY = { key: "", name: "", description: "", permissions: [], isNew: true };
 
@@ -44,6 +45,9 @@ function Roles() {
             <button className={view === "matrix" ? "on" : ""} onClick={() => setView("matrix")}>Yetki matrisi</button>
             <button className={view === "list" ? "on" : ""} onClick={() => setView("list")}>Roller</button>
           </div>
+          <ExportButtons filename="yetki-matrisi" title="Roller ve yetki matrisi" report="roles" disabled={!roles.length}
+            columns={[{ key: "area", label: "Alan" }, { key: "label", label: "Yetki" }, { key: "key", label: "Anahtar" }, ...roles.map((r) => ({ key: `r_${r.key}`, label: r.name }))]}
+            rows={catalogue.map((p) => ({ area: AREAS[p.area] || p.area, label: p.label_tr, key: p.key, ...Object.fromEntries(roles.map((r) => [`r_${r.key}`, r.permissions.includes(p.key) ? "✓" : ""])) }))} />
           {editor && <button className="btn" onClick={() => setF({ ...EMPTY })}>Yeni rol</button>}
         </>} />
       <Msg m={msg} />
