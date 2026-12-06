@@ -2,6 +2,8 @@
 import { useState } from "react";
 import Flag from "./Flag";
 import { countryName } from "../lib/flags";
+import { useLang, useT } from "../lib/i18n";
+import { countryLabel } from "../lib/plan-names";
 
 /**
  * Infinite horizontal ticker ("yürüyen bant").
@@ -10,27 +12,25 @@ import { countryName } from "../lib/flags";
  *  - prefers-reduced-motion: no animation, the second group is hidden and the row scrolls manually.
  *
  * Props
- *  items    campaign items: { id, icon, badge?, text, href? } where badge/text may be strings or {en,tr}
+ *  items    campaign items: { id, icon, badge?, text, href? } — badge/text already in the page language
  *  flags    alternatively, an array of ISO alpha-2 codes (flag strip variant)
  *  variant  "campaign" (default) | "flags"
- *  lang     "en" | "tr"
  *  label    accessible name of the region
  *  speed    seconds per loop (default 40 campaign / 70 flags)
  *  onFlag   optional (code) => void; makes flag items buttons
  *  renderItem optional (item, isCopy) => ReactNode — custom item content (e.g. review cards);
  *           items then need an `id`, and `variant` names the CSS modifier (marquee-<variant>)
  */
-export default function Marquee({ items = [], flags, variant = "campaign", lang = "en", label, speed, onFlag, pauseLabel, playLabel, renderItem }) {
+export default function Marquee({ items = [], flags, variant = "campaign", label, speed, onFlag, pauseLabel, playLabel, renderItem }) {
   const [paused, setPaused] = useState(false);
+  const { lang } = useLang();
+  const tc = useT("common");
   const isFlags = variant === "flags" || Array.isArray(flags);
   const isCustom = !isFlags && typeof renderItem === "function";
   const list = isFlags ? (flags || []) : items.filter((i) => !i.hidden);
   if (!list.length) return null;
-  const pick = (v) => (v && typeof v === "object" ? v[lang] ?? v.en : v);
   const duration = `${speed || (isFlags ? 70 : 40)}s`;
-  let regionNames = null;
-  try { regionNames = new Intl.DisplayNames([lang], { type: "region" }); } catch {}
-  const nameOf = (code) => { try { return regionNames?.of(code) || countryName(code); } catch { return countryName(code); } };
+  const nameOf = (code) => countryLabel(code, lang);
 
   const renderGroup = (copy) => (
     <ul className="marquee-group" aria-hidden={copy ? "true" : undefined}>
@@ -38,7 +38,7 @@ export default function Marquee({ items = [], flags, variant = "campaign", lang 
         const tab = copy ? -1 : undefined;
         if (isFlags) {
           const name = nameOf(it);
-          const inner = (<><span aria-hidden="true" className="marquee-flag-icon"><Flag name={countryName(it)} coverage="country" countries={[it]} size="sm" /></span><span>{name}</span></>);
+          const inner = (<><span aria-hidden="true" className="marquee-flag-icon"><Flag name={countryName(it)} coverage="country" countries={[it]} size="sm" label={name} /></span><span suppressHydrationWarning>{name}</span></>);
           return (
             <li key={it} className="marquee-item marquee-flag">
               {onFlag
@@ -51,8 +51,8 @@ export default function Marquee({ items = [], flags, variant = "campaign", lang 
         const inner = (
           <>
             <span className="marquee-icon"><Icon name={it.icon} /></span>
-            {it.badge && <span className="marquee-badge">{pick(it.badge)}</span>}
-            <span className="marquee-text">{pick(it.text)}</span>
+            {it.badge && <span className="marquee-badge">{it.badge}</span>}
+            <span className="marquee-text">{it.text}</span>
           </>
         );
         return (
@@ -73,7 +73,7 @@ export default function Marquee({ items = [], flags, variant = "campaign", lang 
         </div>
       </div>
       <button type="button" className="marquee-toggle" aria-pressed={paused} onClick={() => setPaused((p) => !p)}
-        aria-label={paused ? (playLabel || "Play ticker") : (pauseLabel || "Pause ticker")}>
+        aria-label={paused ? (playLabel || tc("ticker.play")) : (pauseLabel || tc("ticker.pause"))}>
         {paused
           ? <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5 3.5v9l7-4.5z" fill="currentColor" /></svg>
           : <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 3h2.5v10H4.5zM9 3h2.5v10H9z" fill="currentColor" /></svg>}

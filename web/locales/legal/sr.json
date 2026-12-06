@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "terms": "Uslovi korišćenja",
+    "privacy": "Politika privatnosti",
+    "refund": "Politika povraćaja"
+  },
+  "note": {
+    "binding": "Pravno obavezujuća verzija: engleska",
+    "bindingText": "Tekst u nastavku prikazan je na engleskom, koji je pravno obavezujuća verzija. Naslovi su prevedeni radi lakšeg snalaženja.",
+    "translated": "Ovaj prevod je dat radi lakšeg snalaženja. U slučaju razlika, pravno je obavezujuća engleska verzija.",
+    "viewEnglish": "Pročitaj englesku verziju"
+  },
+  "terms": {
+    "title": "Uslovi korišćenja"
+  },
+  "privacy": {
+    "title": "Politika privatnosti",
+    "updated": "Poslednje ažuriranje: {date}"
+  },
+  "privacyH": {
+    "collect": "Podaci koje prikupljamo",
+    "why": "Zašto ih koristimo",
+    "ai": "Podrška uz pomoć veštačke inteligencije",
+    "share": "Sa kim delimo podatke",
+    "keep": "Koliko dugo ih čuvamo",
+    "rights": "Vaša prava",
+    "contact": "Kontakt"
+  },
+  "refund": {
+    "title": "Politika povraćaja",
+    "updated": "Poslednje ažuriranje: {date} (povraćaj za neiskorišćene eSIM-ove)",
+    "partOf": "Deo <a>Uslova korišćenja</a> (član 5.4)"
+  },
+  "refundH": {
+    "when": "Kada imate pravo na nadoknadu",
+    "not": "Šta nije obuhvaćeno",
+    "how": "Kako podneti zahtev"
+  }
+}

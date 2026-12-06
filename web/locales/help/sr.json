@@ -1,0 +1,939 @@
+{
+  "ui": {
+    "title": "Centar za pomoć",
+    "metaDesc": "Šta je eSIM, kako se kupuje, kako se instalira na iPhone i Android i kako rade novčanik i cashback. PrimeSIM članci pomoći.",
+    "intro": "Sve što vam treba da kupite, instalirate i koristite svoj eSIM.",
+    "search": "Pretraži članke pomoći",
+    "searchPlaceholder": "npr. iPhone instalacija, cashback, nema interneta",
+    "noResults": "Nema rezultata. Probajte drugu reč ili pišite našem timu podrške.",
+    "stillNeed": "I dalje vam treba pomoć?",
+    "stillNeedText": "Naš AI asistent podrške dostupan je 24/7, vidi vaše porudžbine i odmah odgovara, a kad god zatreba predaje razgovor osobi iz našeg tima.",
+    "contact": "Razgovarajte sa podrškom",
+    "emailUs": "Pišite nam",
+    "back": "Centar za pomoć",
+    "related": "Povezani članci",
+    "tip": "Savet",
+    "warn": "Pažnja",
+    "stepsLabel": "Koraci",
+    "results_one": "{count} rezultat",
+    "results_other": "{count} rezultata",
+    "articles_one": "{count} članak",
+    "articles_other": "{count} članaka",
+    "results_few": "{count} rezultata",
+    "articles_few": "{count} članka"
+  },
+  "categories": {
+    "basics": {
+      "title": "Osnove eSIM-a",
+      "desc": "Šta je eSIM i koji telefoni ga podržavaju"
+    },
+    "buying": {
+      "title": "Kupovina i povraćaj",
+      "desc": "Izbor paketa, plaćanje, promo kodovi, povraćaj novca"
+    },
+    "setup": {
+      "title": "Instalacija i aktivacija",
+      "desc": "Podešavanje korak po korak na iPhone-u i Androidu"
+    },
+    "usage": {
+      "title": "Korišćenje i rešavanje problema",
+      "desc": "Roming podataka, APN, važenje paketa"
+    },
+    "wallet": {
+      "title": "Novčanik i nagrade",
+      "desc": "Cashback, nivoi, bonus za preporuku"
+    },
+    "account": {
+      "title": "Nalog i podrška",
+      "desc": "Opcije prijave i kako da nas kontaktirate"
+    }
+  },
+  "articles": {
+    "what-is-esim": {
+      "title": "Šta je eSIM?",
+      "summary": "eSIM je digitalna SIM kartica ugrađena u vaš telefon. Skeniranjem QR koda dobijate mobilni internet u inostranstvu za nekoliko minuta — bez ubacivanja plastične kartice.",
+      "body": [
+        {
+          "type": "p",
+          "text": "eSIM (ugrađeni SIM) je mali čip zalemljen na matičnu ploču telefona. Radi isti posao kao klasična SIM kartica, ali nema šta da se ubacuje: paket se preuzima na telefon preko interneta."
+        },
+        {
+          "type": "h",
+          "text": "Zašto je odličan za putovanja"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Odmah: QR kod je spreman čim kupite — nema traženja prodavnice ni čekanja u redu.",
+            "Bez šoka zbog računa za roming: koristite pripejd paket interneta po fiksnoj ceni umesto roming tarifa svog operatera.",
+            "Zadržavate svoj broj: vaša redovna SIM kartica ostaje u telefonu i može ostati uključena za pozive i SMS.",
+            "Više paketa na jednom telefonu: možete čuvati više eSIM-ova za različita putovanja."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Kako radi PrimeSIM eSIM"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Izaberite zemlju ili region u koji putujete i paket interneta koji odgovara vašem putovanju.",
+            "Platite karticom (i iskoristite stanje novčanika ako ga imate).",
+            "eSIM se izdaje odmah: QR kod, link „Instaliraj na iPhone (jedan dodir)“ i podaci za ručnu instalaciju pojavljuju se na stranici porudžbine i u odeljku Moji eSIM-ovi.",
+            "Instalirajte ga pre putovanja, najbolje preko Wi-Fi-ja, a liniju uključite kada sletite."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "PrimeSIM paketi su paketi interneta i ne sadrže klasičan telefonski broj. Za pozive koristite aplikacije preko interneta, kao što su WhatsApp ili FaceTime, ili ostavite svoju redovnu liniju uključenu za pozive i SMS."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/help/device-compatibility",
+              "label": "Da li moj telefon podržava eSIM?"
+            },
+            {
+              "href": "/help/how-to-buy",
+              "label": "Kako da kupim eSIM od PrimeSIM-a?"
+            }
+          ]
+        }
+      ]
+    },
+    "device-compatibility": {
+      "title": "Da li moj telefon podržava eSIM?",
+      "summary": "Većina modela iPhone XS/XR i novijih, Google Pixel 3 i novijih i Samsung Galaxy S20 i novijih podržava eSIM. Najsigurnija provera: ukucajte *#06# — ako se pojavi EID broj, telefon podržava eSIM. Telefon takođe ne sme biti zaključan na operatera.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Za korišćenje eSIM-a potrebne su dve stvari: telefon sa eSIM hardverom i telefon koji nije zaključan na jednog operatera."
+        },
+        {
+          "type": "h",
+          "text": "Modeli koji obično podržavaju eSIM"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Apple: iPhone XS, XS Max, XR i svi kasniji modeli (uključujući iPhone SE 2. i 3. generacije). Većina iPad uređaja sa mobilnom mrežom takođe.",
+            "Google: Pixel 3 i noviji (uključujući Pixel 3a). Kod nekih verzija za pojedine zemlje ili operatere eSIM je isključen.",
+            "Samsung: serija Galaxy S20 i novije, Galaxy Z Fold i Z Flip, kao i neki noviji Galaxy A modeli. Podrška može zavisiti od zemlje u kojoj je telefon prodat.",
+            "Drugi brendovi: mnogi noviji modeli Motorola, Xiaomi, OPPO i drugih podržavaju eSIM; zavisi od modela i regiona."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "iPhone uređaji prodati u kontinentalnoj Kini uglavnom nemaju eSIM, a kod nekih regionalnih verzija Androida on je isključen. Zato vredi uraditi proveru u nastavku."
+        },
+        {
+          "type": "h",
+          "text": "Najsigurnija provera: vaš EID"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Otvorite tastaturu za biranje brojeva i ukucajte *#06#.",
+            "Ako se pored IMEI broja pojavi 32-cifreni broj sa oznakom „EID“, vaš telefon podržava eSIM.",
+            "Druga mogućnost: na iPhone-u potražite red EID u Settings → General → About; na Androidu idite na Podešavanja → O telefonu → Status SIM kartice / EID."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Zaključanost na operatera"
+        },
+        {
+          "type": "p",
+          "text": "Neki telefoni — posebno oni kupljeni uz ugovor kod operatera — zaključani su na njegovu mrežu. eSIM se ponekad može instalirati i na zaključan telefon, ali se neće povezati."
+        },
+        {
+          "type": "list",
+          "items": [
+            "iPhone: u Settings → General → About, u redu „Carrier Lock“ treba da piše „No SIM restrictions“.",
+            "Android: ako SIM kartica drugog operatera radi u telefonu, on je obično otključan; ako niste sigurni, pitajte svog operatera."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Nekompatibilni uređaji i uređaji zaključani na operatera nisu obuhvaćeni našom politikom povraćaja, pa se minut provere pre kupovine isplati."
+        }
+      ]
+    },
+    "multiple-esims-dual-sim": {
+      "title": "Korišćenje više eSIM-ova i dve SIM kartice",
+      "summary": "Većina telefona može da čuva više eSIM-ova i da koristi dve linije istovremeno. Ostavite svoju redovnu liniju uključenu za pozive i SMS, a mobilni internet koristite preko PrimeSIM linije.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Većina eSIM telefona podržava dve SIM kartice: dve linije mogu biti aktivne istovremeno (dva eSIM-a ili jedna fizička SIM kartica i jedan eSIM). Telefoni obično mogu da čuvaju i više eSIM-ova — one koje ne koristite možete držati isključene umesto da ih brišete."
+        },
+        {
+          "type": "h",
+          "text": "Preporučeno podešavanje na putovanju"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Vaša redovna linija: uključena — za pozive i SMS (SMS poruke banke i dalje stižu). Isključite roming podataka na ovoj liniji da vam operater ne bi naplatio roming.",
+            "Vaša PrimeSIM linija: uključena — izabrana za mobilne podatke, sa uključenim romingom podataka."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Na iPhone-u"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Otvorite Settings → Cellular (u nekim regionima Mobile Data).",
+            "U stavci „Cellular Data“ izaberite PrimeSIM liniju.",
+            "Isključite „Allow Cellular Data Switching“ da telefon ne bi neprimetno prešao na internet vaše redovne linije.",
+            "Ostavite svoju redovnu liniju kao „Default Voice Line“."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Na Androidu (Samsung / Pixel)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Samsung: Podešavanja → Veze → Menadžer SIM kartica → za „Mobilni podaci“ izaberite PrimeSIM liniju. Pixel: Podešavanja → Mreža i internet → SIM kartice → PrimeSIM linija → uključite „Mobilni podaci“.",
+            "Ostavite svoju redovnu liniju kao željenu SIM karticu za pozive i SMS.",
+            "Isključite „Roming“ u podešavanjima svoje redovne linije."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Ako imate više PrimeSIM eSIM-ova (na primer za različite zemlje), uključite onaj koji pokriva zemlju u kojoj se nalazite, a drugi isključite. Nazivi linija poput „PrimeSIM Japan“ sprečavaju zabunu."
+        }
+      ]
+    },
+    "how-to-buy": {
+      "title": "Kako da kupim eSIM od PrimeSIM-a?",
+      "summary": "Pronađite destinaciju, izaberite paket i prijavite se. Iskoristite stanje novčanika i promo kod ako ih imate, a ostatak platite karticom na bezbednoj Stripe stranici za plaćanje. eSIM i QR kod su odmah spremni.",
+      "body": [
+        {
+          "type": "steps",
+          "items": [
+            "Na početnoj stranici potražite zemlju ili region u koji putujete. Ako posećujete više zemalja, regionalni paket (na primer Evropa, Balkan ili Global) često je isplativiji.",
+            "Uporedite pakete po količini interneta, broju dana i ceni i izaberite jedan.",
+            "Prijavite se linkom iz e-pošte ili preko Google, Apple, LinkedIn ili Facebook naloga. Ako ste novi, nalog se kreira pri prvoj prijavi.",
+            "Na stranici za plaćanje izaberite da li želite da koristite stanje novčanika, unesite promo kod (ako ga imate) i dodirnite „Primeni“.",
+            "Preostali iznos platite karticom na bezbednoj Stripe stranici za plaćanje. Podaci o vašoj kartici nikada ne stižu do PrimeSIM-a; obrađuje ih Stripe.",
+            "Čim se uplata potvrdi, eSIM se izdaje: QR kod, link „Instaliraj na iPhone“ i podaci za ručnu instalaciju pojavljuju se na stranici porudžbine i u odeljku Moji eSIM-ovi."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Na deo plaćen karticom dobijate cashback prema svom nivou; dodaje se u novčanik kada se plaćanje završi. Ako stanje novčanika pokriva ceo paket, kartica nije potrebna."
+        },
+        {
+          "type": "tip",
+          "text": "Pre kupovine proverite da li telefon podržava eSIM i da nije zaključan na operatera (ukucajte *#06# i potražite EID)."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/",
+              "label": "Pogledaj pakete"
+            },
+            {
+              "href": "/help/device-compatibility",
+              "label": "Da li moj telefon podržava eSIM?"
+            },
+            {
+              "href": "/help/install-iphone",
+              "label": "Instalacija na iPhone"
+            },
+            {
+              "href": "/help/install-android",
+              "label": "Instalacija na Android"
+            }
+          ]
+        }
+      ]
+    },
+    "promo-codes": {
+      "title": "Kako da iskoristim promo kod?",
+      "summary": "Upišite kod u polje „Promo kod“ na stranici za plaćanje i dodirnite „Primeni“. Kod može doneti popust ili dodatni cashback; jedan kod po porudžbini.",
+      "body": [
+        {
+          "type": "steps",
+          "items": [
+            "Izaberite paket i idite na stranicu za plaćanje.",
+            "Upišite kod u polje „Promo kod“. Velika i mala slova nisu bitna.",
+            "Dodirnite „Primeni“. Ako je kod važeći, popust ili dodatni cashback se odmah prikazuje, a ukupan iznos se ažurira.",
+            "Završite plaćanje."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Dobro je znati"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Vrste kodova: procentualni popust, popust u fiksnom iznosu (USD) ili dodatni cashback.",
+            "Popust se oduzima od cene paketa pre nego što se obračunaju stanje novčanika i iznos za karticu.",
+            "Jedan kod po porudžbini. Neki kodovi važe jednom po korisniku, samo u određenom periodu ili uz minimalni iznos porudžbine.",
+            "Neplaćena porudžbina nakratko (30 minuta) rezerviše kod za vas."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ako kod nije prihvaćen"
+        },
+        {
+          "type": "p",
+          "text": "Poruka na ekranu navodi razlog: kod ne postoji, istekao je, još ne važi, potpuno je iskorišćen, već ste ga koristili ili je paket ispod minimalnog iznosa. Ako ste sigurni da je kod ispravno upisan, obratite se našem timu podrške."
+        },
+        {
+          "type": "tip",
+          "text": "Promo kod nije isto što i kod preporuke. Kod preporuke koji dobijete od prijatelja unosi se u polje „Imate kod preporuke?“ na stranici Nalog."
+        }
+      ]
+    },
+    "refund-policy": {
+      "title": "Politika povraćaja",
+      "summary": "Za svaki paket čiji eSIM profil nikada niste instalirali ni koristili možete zatražiti povraćaj; naš tim pregleda i odobrava svaki zahtev. Nadoknadu dobijate i ako uslugu niste mogli da koristite iz razloga na našoj strani ili vam je iznos naplaćen dva puta: kredit u novčaniku ili povraćaj na karticu.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Obavezujuća pravila nalaze se na stranici Politika povraćaja; ovaj članak ih ukratko objašnjava jednostavnim rečima."
+        },
+        {
+          "type": "h",
+          "text": "Kada dobijate nadoknadu"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Neiskorišćen eSIM: profil nikada nije instaliran na uređaj i internet nije korišćen — pun povraćaj u novčanik ili na karticu nakon odobrenja našeg tima.",
+            "eSIM ne može da se instalira na kompatibilan, otključan uređaj ili nema mreže u pokrivenoj destinaciji, a naša podrška ne može da reši problem: kredit u novčaniku za taj paket ili zamenski eSIM.",
+            "Dvostruka ili pogrešna naplata: povraćaj na karticu.",
+            "Ugovor koji ste raskinuli iz opravdanog razloga prema našim Uslovima: povraćaj za deo usluge koji niste mogli da koristite."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Šta nije obuhvaćeno"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Uređaji koji ne podržavaju eSIM ili su zaključani na operatera.",
+            "Brisanje instaliranog eSIM-a.",
+            "Smanjena brzina posle limita fer korišćenja (50 GB) kod neograničenih paketa."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Kako podneti zahtev"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Pre isteka važenja paketa započnite razgovor na stranici Podrška ili pišite na support@primesimobile.com.",
+            "Navedite broj porudžbine, model uređaja i šta nije bilo u redu. Ako još niste instalirali eSIM, napišite i to.",
+            "Zahtevi za povraćaj uvek se prosleđuju osobi iz našeg tima; odgovaramo u roku od 2 radna dana."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Povraćaj u novčanik je trenutan. Povraćaj na karticu ide preko Stripe-a i može potrajati nekoliko radnih dana, zavisno od banke. Cashback zarađen na vraćenoj porudžbini oduzima se od iznosa povraćaja."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/refund",
+              "label": "Politika povraćaja (ceo tekst)"
+            },
+            {
+              "href": "/terms",
+              "label": "Uslovi korišćenja"
+            },
+            {
+              "href": "/support",
+              "label": "Razgovarajte sa podrškom"
+            }
+          ]
+        }
+      ]
+    },
+    "install-iphone": {
+      "title": "Instalacija eSIM-a na iPhone",
+      "summary": "Tri načina: dodir na link „Instaliraj na iPhone“ (iOS 17.4 ili noviji), skeniranje QR koda prikazanog na drugom ekranu ili ručni unos SM-DP+ adrese i aktivacionog koda. Svi vode do Settings → Cellular → Add eSIM. (iPhone nema meni na srpskom, pa su nazivi stavki navedeni na engleskom.)",
+      "body": [
+        {
+          "type": "p",
+          "text": "Tokom instalacije iPhone mora biti povezan na internet (najbolje Wi-Fi). Podaci o eSIM-u nalaze se na stranici porudžbine i u odeljku Moji eSIM-ovi."
+        },
+        {
+          "type": "h",
+          "text": "Opcija 1 — instalacija jednim dodirom (najlakše)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Na iPhone-u se prijavite na theprimesim.com i otvorite Moji eSIM-ovi.",
+            "Dodirnite „Instaliraj na iPhone (jedan dodir)“.",
+            "Na ekranu za podešavanje eSIM-a koji se otvori dodirnite „Continue“ i pratite korake."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ovo radi na iOS-u 17.4 i novijem. Na starijoj verziji koristite QR kod."
+        },
+        {
+          "type": "h",
+          "text": "Opcija 2 — QR kod"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Otvorite QR kod na drugom ekranu (računar, tablet ili drugi telefon) ili ga odštampajte. Telefon ne može da skenira QR kod prikazan na sopstvenom ekranu.",
+            "Na iPhone-u idite na Settings → Cellular (u nekim regionima Mobile Data) → „Add eSIM“.",
+            "Izaberite „Use QR Code“ i usmerite kameru ka kodu.",
+            "Dodirnite „Continue“; aktivacija može potrajati nekoliko minuta."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Opcija 3 — ručni unos"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "U odeljku Moji eSIM-ovi dodirnite „Prikaži podatke za ručnu instalaciju“ da vidite SM-DP+ adresu i aktivacioni kod.",
+            "Idite na Settings → Cellular → Add eSIM → Use QR Code → „Enter Details Manually“.",
+            "Unesite SM-DP+ adresu i aktivacioni kod tačno kako su prikazani (bez razmaka). Ako se traži kod za potvrdu, ostavite ga praznim — PrimeSIM eSIM-ovi ga ne koriste, osim ako na stranici porudžbine piše drugačije."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Posle instalacije"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Dajte liniji jasan naziv (na primer „PrimeSIM Putovanje“).",
+            "Default Voice Line: vaša redovna linija. Cellular Data: PrimeSIM linija.",
+            "Settings → Cellular → PrimeSIM linija → uključite „Data Roaming“ (potrebno u inostranstvu).",
+            "Do putovanja možete držati liniju isključenu: Settings → Cellular → PrimeSIM linija → prekidač „Turn On This Line“."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Ne prekidajte instalaciju i ne brišite eSIM kada ga instalirate — većina eSIM-ova može se preuzeti samo jednom."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/esims",
+              "label": "Moji eSIM-ovi"
+            },
+            {
+              "href": "/help/when-to-install",
+              "label": "Kada da instaliram?"
+            }
+          ]
+        }
+      ]
+    },
+    "install-android": {
+      "title": "Instalacija eSIM-a na Android (Samsung i Pixel)",
+      "summary": "Na Samsungu idite na Podešavanja → Veze → Menadžer SIM kartica → Dodaj eSIM; na Pixelu na Podešavanja → Mreža i internet → SIM kartice → Dodaj SIM, pa skenirajte QR kod ili ručno unesite aktivacioni kod.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Tokom instalacije telefon mora biti povezan na internet (najbolje Wi-Fi). Otvorite QR kod na drugom ekranu ili ga odštampajte. Nazivi stavki u meniju malo se razlikuju u zavisnosti od verzije Androida i proizvođača."
+        },
+        {
+          "type": "h",
+          "text": "Samsung Galaxy"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Otvorite Podešavanja → Veze → Menadžer SIM kartica.",
+            "Dodirnite „Dodaj eSIM“.",
+            "Izaberite „Skeniraj QR kod dobavljača usluga“ i skenirajte kod.",
+            "Potvrdite i sačekajte da se instalacija završi. Zatim dajte liniji naziv, na primer „PrimeSIM“."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Google Pixel"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Otvorite Podešavanja → Mreža i internet → SIM kartice.",
+            "Dodirnite „Dodaj SIM“ (ili ikonu +); na pitanje „Želite li da preuzmete SIM?“ dodirnite „Dalje“.",
+            "Skenirajte QR kod i dodirnite „Preuzmi“ / „Aktiviraj“.",
+            "Kada se završi, izaberite PrimeSIM liniju za mobilne podatke."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ne možete da skenirate? Unesite ručno"
+        },
+        {
+          "type": "p",
+          "text": "Na ekranu za skeniranje QR koda dodirnite „Potrebna vam je pomoć?“ ili „Unesite aktivacioni kod“. Android obično očekuje ceo kod u jednom redu:"
+        },
+        {
+          "type": "p",
+          "text": "LPA:1$<SM-DP+ adresa>$<aktivacioni kod>"
+        },
+        {
+          "type": "p",
+          "text": "Na primer, ako je SM-DP+ adresa rsp.example.com, a aktivacioni kod ABC123, upišite LPA:1$rsp.example.com$ABC123. Oba podatka naći ćete pod „Prikaži podatke za ručnu instalaciju“ u odeljku Moji eSIM-ovi."
+        },
+        {
+          "type": "h",
+          "text": "Posle instalacije"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Izaberite PrimeSIM liniju za mobilne podatke; redovnu liniju zadržite za pozive i SMS.",
+            "Uključite „Roming“ u podešavanjima PrimeSIM linije (potrebno u inostranstvu).",
+            "Do putovanja možete držati liniju isključenu (prekidač u Menadžeru SIM kartica / na ekranu SIM kartice)."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Ne brišite instalirani eSIM i pri resetovanju telefona ne označavajte opciju „Obriši eSIM-ove“ — eSIM se obično ne može ponovo preuzeti."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/esims",
+              "label": "Moji eSIM-ovi"
+            },
+            {
+              "href": "/help/when-to-install",
+              "label": "Kada da instaliram?"
+            }
+          ]
+        }
+      ]
+    },
+    "when-to-install": {
+      "title": "Kada da instaliram eSIM i kako da ga aktiviram?",
+      "summary": "Instalirajte eSIM kod kuće preko Wi-Fi-ja pre putovanja i držite liniju isključenu. Kada sletite, uključite PrimeSIM liniju, izaberite je za mobilne podatke i uključite joj roming podataka. Vaša redovna linija može ostati uključena za pozive i SMS.",
+      "body": [
+        {
+          "type": "h",
+          "text": "Pre putovanja (kod kuće)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Instalirajte eSIM dok ste povezani na Wi-Fi, da ne biste tražili internet na aerodromu.",
+            "Posle instalacije držite PrimeSIM liniju isključenu da se paket ne bi povezao prerano.",
+            "Isključite roming podataka na svojoj redovnoj liniji da vam operater ne bi naplatio roming."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Kada stignete"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Uključite PrimeSIM liniju.",
+            "Izaberite PrimeSIM liniju za mobilne podatke.",
+            "Uključite roming podataka za PrimeSIM liniju (iPhone: „Data Roaming“, Android: „Roming“). PrimeSIM eSIM-ovi se u inostranstvu povezuju na lokalne mreže preko rominga, pa internet neće raditi dok je ova opcija isključena. Za to ne plaćate ništa dodatno — vaš paket je unapred plaćen.",
+            "Telefon se povezuje na mrežu za nekoliko minuta. Ako se ne poveže, uključite režim rada u avionu na 10 sekundi pa ga isključite."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Vaša redovna linija"
+        },
+        {
+          "type": "p",
+          "text": "Redovnu liniju možete ostaviti uključenu za pozive i SMS (na primer za poruke banke sa kodovima za potvrdu). Za pozive i poruke na toj liniji mogu važiti međunarodne tarife vašeg operatera; ako niste sigurni, pitajte ga."
+        },
+        {
+          "type": "tip",
+          "text": "Ako paket pokriva zemlju u kojoj ga instalirate (na primer regionalni paket koji uključuje Tursku), eSIM se može povezati — i paket početi — čim se linija uključi. Držite je isključenu do putovanja."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/help/plan-validity-fup",
+              "label": "Kada počinje moj paket?"
+            },
+            {
+              "href": "/help/no-internet-troubleshooting",
+              "label": "Nema interneta"
+            }
+          ]
+        }
+      ]
+    },
+    "deleted-esim": {
+      "title": "Šta se dešava ako obrišem eSIM?",
+      "summary": "Obrisan eSIM obično ne može ponovo da se instalira istim QR kodom. Isključite eSIM umesto da ga brišete. Ako ste ga obrisali greškom, odmah se obratite podršci i navedite broj porudžbine.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Kada se eSIM profil preuzme na telefon, kod se iz bezbednosnih razloga obično označava kao iskorišćen. Ako obrišete profil, ponovno preuzimanje istim QR kodom ili aktivacionim kodom uglavnom nije moguće."
+        },
+        {
+          "type": "h",
+          "text": "Bolje ga isključite"
+        },
+        {
+          "type": "list",
+          "items": [
+            "iPhone: Settings → Cellular → PrimeSIM linija → isključite „Turn On This Line“.",
+            "Android: isključite PrimeSIM liniju u Menadžeru SIM kartica / na ekranu SIM kartice.",
+            "Pri resetovanju telefona ili mrežnih podešavanja obratite pažnju na opcije koje nude brisanje eSIM-ova."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ako ste ga obrisali greškom"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Ne pokušavajte iznova sa istim QR kodom; u većini slučajeva neće uspeti.",
+            "Pišite nam sa stranice Podrška ili na support@primesimobile.com i navedite broj porudžbine.",
+            "Naš tim proverava sa dobavljačem da li eSIM može ponovo da se izda."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Brisanje instaliranog eSIM-a nije obuhvaćeno našom politikom povraćaja. Ako prelazite na novi telefon, pitajte nas pre nego što obrišete eSIM."
+        }
+      ]
+    },
+    "no-internet-troubleshooting": {
+      "title": "Roming podataka i APN podešavanja: ako internet ne radi",
+      "summary": "Proverite da li je PrimeSIM linija uključena i izabrana za mobilne podatke i da li joj je uključen roming podataka; restartujte telefon, po potrebi ručno izaberite mrežu i unesite APN ako je naveden u podacima o porudžbini.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Većina problema rešava se uz nekoliko podešavanja. Probajte redom:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Proverite pokrivenost: da li je zemlja u kojoj se nalazite obuhvaćena paketom i da li paket još ima dana i interneta? (stranica Moji eSIM-ovi)",
+            "PrimeSIM linija mora biti uključena i izabrana za mobilne podatke.",
+            "Roming podataka mora biti uključen za PrimeSIM liniju (iPhone: Settings → Cellular → PrimeSIM linija → Data Roaming; Android: podešavanja SIM kartice → Roming).",
+            "Uključite režim rada u avionu na 10 sekundi pa ga isključite; ako ne pomogne, restartujte telefon.",
+            "Ručno izaberite mrežu: na iPhone-u, Settings → Cellular → PrimeSIM linija → Network Selection → isključite „Automatic“; na Androidu, podešavanja SIM kartice → Mrežni operateri → isključite „Izaberi automatski“. Sačekajte da se lista učita i probajte drugu lokalnu mrežu.",
+            "APN: kod PrimeSIM eSIM-ova APN se obično podešava automatski. Ako je na stranici porudžbine ili u e-poruci naveden APN, unesite ga (pogledajte ispod).",
+            "Ako koristite VPN ili privatni DNS, privremeno ga isključite i pokušajte ponovo."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Kako uneti APN"
+        },
+        {
+          "type": "list",
+          "items": [
+            "iPhone: Settings → Cellular → PrimeSIM linija → Cellular Data Network → polje „APN“.",
+            "Samsung: Podešavanja → Veze → Mobilne mreže → Nazivi pristupnih tačaka → Dodaj.",
+            "Pixel: Podešavanja → Mreža i internet → SIM kartice → PrimeSIM linija → Nazivi pristupnih tačaka → +."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Unesite samo APN vrednost koju ste dobili, ostala polja ostavite prazna, sačuvajte i proverite da li je novi APN izabran."
+        },
+        {
+          "type": "h",
+          "text": "I dalje ne radi?"
+        },
+        {
+          "type": "p",
+          "text": "Pišite našem timu podrške i navedite: broj porudžbine, model telefona i verziju softvera, grad i zemlju u kojoj se nalazite, naziv mreže i jačinu signala prikazane na vrhu ekrana i, ako je moguće, snimak ekrana sa podešavanjima mobilne mreže."
+        },
+        {
+          "type": "tip",
+          "text": "Dok rešavate problem, ne brišite i ne instalirajte eSIM ponovo — eSIM-ovi se obično mogu preuzeti samo jednom."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/support",
+              "label": "Razgovarajte sa podrškom"
+            },
+            {
+              "href": "/esims",
+              "label": "Moji eSIM-ovi"
+            }
+          ]
+        }
+      ]
+    },
+    "plan-validity-fup": {
+      "title": "Kada počinje moj paket? Kako rade neograničeni paketi?",
+      "summary": "Važenje paketa počinje kada počnete aktivno da koristite eSIM (prvo korišćenje interneta u pokrivenoj zemlji); kupovina i instalacija ne pokreću odbrojavanje. Neograničeni paketi daju punu brzinu za prvih 50 GB (fer korišćenje), a zatim nastavljaju smanjenom brzinom do kraja paketa.",
+      "body": [
+        {
+          "type": "h",
+          "text": "Kada počinje važenje?"
+        },
+        {
+          "type": "p",
+          "text": "Kupovina i instalacija ne pokreću odbrojavanje. Važenje počinje kada počnete aktivno da koristite eSIM — pri prvom korišćenju mobilnog interneta u zemlji koju paket pokriva. Paket od 7 dana, na primer, važi 7 dana od tog trenutka."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Dani se računaju u satima: paket od 7 dana ističe 7 × 24 sata posle prvog korišćenja interneta.",
+            "Kada se internet potroši ili važenje istekne, veza prestaje; možete kupiti novi paket.",
+            "Za pakete koje nikada niste koristili možete zatražiti povraćaj (pogledajte Politiku povraćaja)."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Neograničeni paketi i fer korišćenje (FUP)"
+        },
+        {
+          "type": "p",
+          "text": "Neograničeni paketi daju punu brzinu za prvih 50 GB. Posle 50 GB veza se ne prekida: nastavlja smanjenom brzinom do kraja paketa. To je obično dovoljno za poruke, mape i e-poštu, ali može biti sporo za video visoke rezolucije."
+        },
+        {
+          "type": "p",
+          "text": "Limit fer korišćenja održava mrežu brzom za sve. Smanjena brzina posle limita nije razlog za povraćaj."
+        },
+        {
+          "type": "tip",
+          "text": "Preostali internet i dane možete videti na stranici Moji eSIM-ovi. Ekran Settings → Cellular (odnosno podešavanja mobilne mreže) na telefonu takođe prikazuje potrošnju po liniji (taj brojač je približan)."
+        }
+      ]
+    },
+    "wallet-cashback-tiers": {
+      "title": "Novčanik, cashback i nivoi",
+      "summary": "Cashback dobijate na deo koji platite karticom: Silver 5%, Gold 7% (100 USD potrošeno u poslednjih 12 meseci), Platinum 10% (300 USD). Cashback ističe posle 365 dana; novac koji dopunite nikada ne ističe.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Vaš PrimeSIM novčanik je stanje u USD na vašem nalogu. Pri plaćanju ga možete iskoristiti za deo ili ceo iznos paketa."
+        },
+        {
+          "type": "h",
+          "text": "Kako novac stiže u novčanik"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Cashback: procenat od svakog plaćanja karticom.",
+            "Bonus za preporuku: kada prijatelj kog ste pozvali završi prvu porudžbinu.",
+            "Dopune: stanje možete dopuniti na stranici Novčanik.",
+            "Povraćaji uplaćeni u novčanik."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Nivoi"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Silver — 5% cashback-a (svi počinju odavde).",
+            "Gold — 7% cashback-a: 100 USD potrošeno u poslednjih 12 meseci.",
+            "Platinum — 10% cashback-a: 300 USD potrošeno u poslednjih 12 meseci."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Potrošnja je ono što ste platili za završene porudžbine u poslednjih 12 meseci, umanjeno za povraćaje. Stranice Nalog i Novčanik pokazuju koliko vam nedostaje do sledećeg nivoa. Cashback se računa prema nivou koji ste imali pre porudžbine."
+        },
+        {
+          "type": "h",
+          "text": "Kako se računa cashback"
+        },
+        {
+          "type": "p",
+          "text": "Cashback se dobija samo na deo plaćen karticom, ne i na deo plaćen iz novčanika. Primer: za paket od 20 USD plaćen sa 5 USD iz novčanika i 15 USD karticom, na nivou Silver dobijate 15 × 5% = 0,75 USD. Promo kod sa dodatnim cashback-om povećava procenat."
+        },
+        {
+          "type": "h",
+          "text": "Isticanje"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Cashback i bonusi za preporuku ističu 365 dana nakon što su zarađeni.",
+            "Novac koji dopunite i povraćaji nikada ne ističu.",
+            "Pri plaćanju se prvo troši kredit koji najranije ističe. Iznosi koji uskoro ističu prikazani su na stranici Novčanik."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ako se porudžbina vrati, cashback zarađen na njoj srazmerno se poništava."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/wallet",
+              "label": "Moj novčanik"
+            },
+            {
+              "href": "/account",
+              "label": "Moj nalog"
+            }
+          ]
+        }
+      ]
+    },
+    "refer-a-friend": {
+      "title": "Pozovite prijatelja",
+      "summary": "Podelite link za poziv sa stranice Nalog. Kada se vaš prijatelj registruje preko njega i završi prvu porudžbinu, u vaš novčanik stiže 3 USD.",
+      "body": [
+        {
+          "type": "steps",
+          "items": [
+            "Otvorite stranicu Nalog; vaš lični link za poziv nalazi se na kartici „Pozovite prijatelje“.",
+            "Dodirnite „Kopiraj link“ i podelite ga sa prijateljem.",
+            "Prijatelj se registruje na PrimeSIM preko linka. Ako nije koristio link, može pre prve kupovine da unese vaš kod preporuke u polje „Imate kod preporuke?“ na svojoj stranici Nalog.",
+            "Kada se prva porudžbina vašeg prijatelja završi, u vaš novčanik stiže bonus za preporuku od 3 USD."
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Kao i cashback, bonus za preporuku ističe 365 dana nakon što je zarađen.",
+            "Kod preporuke može se primeniti samo pre prve kupovine, a sopstveni kod ne možete koristiti.",
+            "Potrošite bonus kao stanje novčanika za sledeći eSIM."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/account",
+              "label": "Moj link za poziv"
+            },
+            {
+              "href": "/help/wallet-cashback-tiers",
+              "label": "Novčanik i cashback"
+            }
+          ]
+        }
+      ]
+    },
+    "account-sign-in": {
+      "title": "Vaš nalog i opcije prijave",
+      "summary": "Lozinka nije potrebna: prijavite se linkom koji stiže na e-poštu ili preko Google, Apple, LinkedIn ili Facebook naloga. Koji god način da koristite sa istom e-adresom, videćete isti nalog, novčanik i eSIM-ove.",
+      "body": [
+        {
+          "type": "h",
+          "text": "Link u e-pošti"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Na stranici Nalog unesite svoju e-adresu i zatražite link.",
+            "Otvorite PrimeSIM poruku u prijemnom sandučetu i dodirnite link. Ako je ne vidite, proverite fasciklu sa neželjenom poštom.",
+            "Link važi jednom i kratko; ako je istekao, zatražite novi."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Prijava preko društvenih mreža"
+        },
+        {
+          "type": "p",
+          "text": "Dodirnite „Nastavi sa Google“, Apple, LinkedIn ili Facebook i potvrdite na ekranu tog servisa. Vaš PrimeSIM nalog se automatski kreira prvi put. Ako neka opcija još nije aktivirana, videćete poruku o tome — tada koristite link u e-pošti."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Nalog je vezan za vašu e-adresu. Ako se prijavite preko Google-a i linkom u e-pošti sa istom adresom, videćete isti novčanik i iste eSIM-ove.",
+            "Ako kod Apple-a izaberete „Hide My Email“, Apple vam daje privatnu adresu za prosleđivanje; pošto je to druga e-adresa, kreira se poseban nalog.",
+            "PrimeSIM nikada ne vidi lozinke vaših naloga na društvenim mrežama."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Ako se prijavite tokom kupovine, posle prijave se vraćate na paket koji ste izabrali."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/account",
+              "label": "Prijava / Moj nalog"
+            },
+            {
+              "href": "/privacy",
+              "label": "Politika privatnosti"
+            }
+          ]
+        }
+      ]
+    },
+    "contact-support": {
+      "title": "Kontakt sa podrškom",
+      "summary": "Naš AI asistent na stranici Podrška odgovara 24/7 na mnogo jezika i po potrebi predaje razgovor osobi iz našeg tima. E-pošta: support@primesimobile.com.",
+      "body": [
+        {
+          "type": "h",
+          "text": "Asistent podrške 24/7"
+        },
+        {
+          "type": "p",
+          "text": "Započnite razgovor na stranici Podrška. Ako ste prijavljeni, asistent vidi vaše porudžbine i eSIM-ove i odgovara u skladu sa vašom situacijom. Možete pisati na srpskom, engleskom, turskom i mnogim drugim jezicima."
+        },
+        {
+          "type": "h",
+          "text": "Kako do osobe iz našeg tima"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Asistent predaje razgovor našem timu kada nešto ne može da reši ili kada to zatražite.",
+            "Zahteve za povraćaj uvek pregleda osoba.",
+            "Istorija razgovora ostaje na stranici Podrška; kada stigne odgovor, nastavljate u istom razgovoru."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "E-pošta"
+        },
+        {
+          "type": "p",
+          "text": "Pišite na support@primesimobile.com. Za bržu pomoć navedite broj porudžbine, model telefona i zemlju u kojoj se nalazite."
+        },
+        {
+          "type": "warn",
+          "text": "Nikada ne pišite broj kartice, lozinke ni kodove za potvrdu u ćaskanju ili e-poruci. PrimeSIM ih nikada neće tražiti."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/support",
+              "label": "Stranica Podrška"
+            },
+            {
+              "href": "mailto:support@primesimobile.com",
+              "label": "support@primesimobile.com"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

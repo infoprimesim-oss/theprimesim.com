@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Monedero"
+  },
+  "page": {
+    "title": "Monedero",
+    "balance": "Saldo",
+    "balanceSub": "Se usa automáticamente al pagar. Ganas un {pct} de cashback en los pagos con tarjeta.",
+    "topupTitle": "Recargar",
+    "amountLabel": "Importe (USD, 5–500)",
+    "redirecting": "Redirigiendo…",
+    "topupBtn": "Recargar {amount}",
+    "topupOk": "Recarga recibida. ¡Gracias!",
+    "toppedUp": "Monedero recargado.",
+    "history": "Historial",
+    "noTx": "Aún no hay movimientos."
+  },
+  "cols": {
+    "date": "Fecha",
+    "type": "Tipo",
+    "amount": "Importe"
+  },
+  "kind": {
+    "topup": "Recarga",
+    "purchase": "Compra de eSIM",
+    "cashback": "Cashback",
+    "cashbackReversed": "Cashback revertido",
+    "refund": "Reembolso",
+    "referral": "Bono por invitación",
+    "adjustment": "Ajuste",
+    "expiry": "Crédito caducado"
+  },
+  "tier": {
+    "label": "Nivel de cashback",
+    "progress": "Progreso hacia el siguiente nivel",
+    "next": "Gasta {amount} más para llegar a {tier} ({pct} de cashback).",
+    "top": "Estás en nuestro nivel más alto.",
+    "spent_one": "{amount} gastados en el último mes.",
+    "spent_other": "{amount} gastados en los últimos {count} meses."
+  },
+  "expiring": {
+    "line": "{amount} de cashback caducan el {date}",
+    "note_one": "El crédito de cashback y de invitaciones se usa primero y caduca {count} día después de obtenerlo. Las recargas no caducan nunca.",
+    "note_other": "El crédito de cashback y de invitaciones se usa primero y caduca {count} días después de obtenerlo. Las recargas no caducan nunca."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "您的订单"
+  },
+  "state": {
+    "confirming": "正在通过 Stripe 确认您的付款…",
+    "notConfirmed": "付款尚未确认。如果已扣款，您的 eSIM 很快会出现在“我的 eSIM”中。",
+    "missing": "未找到订单。",
+    "orderNo": "订单 {no}"
+  },
+  "error": {
+    "title": "有事项需要您留意",
+    "contact": "联系客服"
+  },
+  "cancelled": {
+    "title": "付款已取消",
+    "text": "未扣除任何款项，您可以重试。",
+    "retry": "重新支付"
+  },
+  "pending": {
+    "title": "等待付款",
+    "complete": "完成付款"
+  },
+  "done": {
+    "title": "您的 eSIM 已就绪 🎉",
+    "total": "合计 {amount}",
+    "paid": "已支付：{list}",
+    "wallet": "钱包 {amount}",
+    "card": "银行卡 {amount}",
+    "cashback": "<b>{amount} 返现</b>已存入您的钱包",
+    "find": "您可以随时在<a>我的 eSIM</a>中找到这张 eSIM。需要帮助？我们的<s>全天候助手</s>随时为您服务。"
+  }
+}

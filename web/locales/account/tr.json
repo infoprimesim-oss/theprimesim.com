@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Hesap"
+  },
+  "signin": {
+    "title": "PrimeSIM'e giriş yapın",
+    "newHere": "İlk kez mi geliyorsunuz? Giriş yaptığınızda hesabınız oluşturulur.",
+    "noPassword": "Şifre gerekmez — e-postanıza güvenli bir giriş bağlantısı göndeririz.",
+    "email": "E-posta",
+    "send": "Giriş bağlantısı gönder",
+    "sent": "{email} adresine bir giriş bağlantısı gönderdik. Bağlantıyı bu cihazda açın.",
+    "agree": "Devam ederek <a>Koşullar</a>'ı ve <p>Gizlilik Politikası</p>'nı kabul etmiş olursunuz."
+  },
+  "social": {
+    "cta": "{name} ile devam et",
+    "notEnabled": "Bu giriş seçeneği etkinleştiriliyor — şimdilik lütfen e-posta ile giriş yapın.",
+    "cancelled": "Giriş iptal edildi. Tekrar deneyebilir ya da e-posta kullanabilirsiniz.",
+    "failed": "Bu seçenekle giriş yapılamadı. Lütfen tekrar deneyin ya da e-posta kullanın.",
+    "or": "veya"
+  },
+  "page": {
+    "title": "Hesabınız",
+    "walletBalance": "Cüzdan bakiyesi",
+    "walletLink": "Bakiye yükle veya geçmişi gör",
+    "cashback": "Cashback",
+    "cashbackSub": "her kartlı ödemeden cüzdanınıza geri döner",
+    "esims": "eSIM'lerim",
+    "esimsLink": "Kur ve yönet",
+    "signOut": "Çıkış yap"
+  },
+  "invite": {
+    "title": "Arkadaşlarını davet et, {amount} kazan",
+    "text": "Bir arkadaşınız bağlantınızla ilk alışverişini yaptığında cüzdanınıza {amount} eklenir.",
+    "copy": "Bağlantıyı kopyala",
+    "copied": "Kopyalandı"
+  },
+  "referral": {
+    "title": "Davet kodunuz var mı?",
+    "text": "İlk alışverişinizden önce uygulayın.",
+    "placeholder": "ör. C348AF05",
+    "apply": "Uygula",
+    "applied": "Davet kodu uygulandı."
+  }
+}

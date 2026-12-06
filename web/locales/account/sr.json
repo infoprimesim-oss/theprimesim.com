@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Nalog"
+  },
+  "signin": {
+    "title": "Prijavite se na PrimeSIM",
+    "newHere": "Prvi put ste ovde? Prijavom se kreira vaš nalog.",
+    "noPassword": "Lozinka nije potrebna — šaljemo vam bezbedan link za prijavu na e-poštu.",
+    "email": "E-pošta",
+    "send": "Pošalji link za prijavu",
+    "sent": "Poslali smo link za prijavu na {email}. Otvorite ga na ovom uređaju.",
+    "agree": "Nastavkom prihvatate <a>Uslove</a> i <p>Politiku privatnosti</p>."
+  },
+  "social": {
+    "cta": "Nastavi sa {name}",
+    "notEnabled": "Ova opcija prijave se upravo aktivira — za sada koristite e-poštu.",
+    "cancelled": "Prijava je otkazana. Možete pokušati ponovo ili koristiti e-poštu.",
+    "failed": "Nismo uspeli da vas prijavimo ovom opcijom. Pokušajte ponovo ili koristite e-poštu.",
+    "or": "ili"
+  },
+  "page": {
+    "title": "Vaš nalog",
+    "walletBalance": "Stanje novčanika",
+    "walletLink": "Dopuni ili pogledaj istoriju",
+    "cashback": "Cashback",
+    "cashbackSub": "od svakog plaćanja karticom, nazad u vaš novčanik",
+    "esims": "Moji eSIM-ovi",
+    "esimsLink": "Instaliraj i upravljaj",
+    "signOut": "Odjava"
+  },
+  "invite": {
+    "title": "Pozovite prijatelje i zaradite {amount}",
+    "text": "Kada prijatelj obavi prvu kupovinu preko vašeg linka, {amount} stiže u vaš novčanik.",
+    "copy": "Kopiraj link",
+    "copied": "Kopirano"
+  },
+  "referral": {
+    "title": "Imate kod preporuke?",
+    "text": "Primenite ga pre prve kupovine.",
+    "placeholder": "npr. C348AF05",
+    "apply": "Primeni",
+    "applied": "Kod preporuke je primenjen."
+  }
+}

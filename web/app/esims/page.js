@@ -5,8 +5,12 @@ import { requireSession, callFn } from "../../lib/session";
 import SiteHeader, { SiteFooter } from "../../components/SiteHeader";
 import EsimCard from "../../components/EsimCard";
 import ReviewPrompt from "../../components/ReviewPrompt";
+import { useLang, useT } from "../../lib/i18n";
 
 export default function MyEsims() {
+  const { href } = useLang();
+  const t = useT("esims");
+  const tc = useT("common");
   const [list, setList] = useState(null);
   useEffect(() => {
     (async () => {
@@ -23,10 +27,10 @@ export default function MyEsims() {
     <>
       <SiteHeader />
       <main className="page">
-        <h1>My eSIMs</h1>
+        <h1>{t("page.title")}</h1>
         {list && list.length > 0 && <ReviewPrompt />}
-        {list === null ? <p className="note">Loading…</p> : list.length === 0 ? (
-          <div className="card"><p className="note">No eSIMs yet.</p><a className="btn" href="/">Browse plans</a></div>
+        {list === null ? <p className="note">{tc("ui.loading")}</p> : list.length === 0 ? (
+          <div className="card"><p className="note">{t("page.empty")}</p><a className="btn" href={href("/plans")}>{t("page.browse")}</a></div>
         ) : list.map((e) => <EsimCard key={e.iccid} esim={e} />)}
       </main>
       <SiteFooter />

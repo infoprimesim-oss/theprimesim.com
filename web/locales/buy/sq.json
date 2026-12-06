@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Pagesa"
+  },
+  "page": {
+    "notFound": "Paketa nuk u gjet",
+    "backToPlans": "Kthehu te paketat",
+    "allPlans": "Të gjitha paketat"
+  },
+  "coverage": {
+    "country": "Paketë lokale",
+    "global": "Paketë globale",
+    "region": "Paketë rajonale"
+  },
+  "facts": {
+    "data": "Interneti",
+    "validity": "Vlefshmëria",
+    "network": "Rrjeti"
+  },
+  "info": {
+    "fairUse": "Përdorim i drejtë: shpejtësi e plotë deri në {gb}, më pas shpejtësi e ulët.",
+    "covers_one": "Mbulon {count} destinacion: {list}",
+    "covers_other": "Mbulon {count} destinacione: {list}"
+  },
+  "before": {
+    "title": "Para se të blini",
+    "i1": "Telefoni juaj duhet të mbështesë eSIM dhe të mos jetë i bllokuar nga operatori.",
+    "i2": "Vlefshmëria fillon kur paketa lidhet për herë të parë në një destinacion të mbuluar.",
+    "i3": "Vetëm internet — mbajeni SIM-in tuaj për thirrje dhe SMS."
+  },
+  "summary": {
+    "title": "Përmbledhja e porosisë",
+    "promo": "Kodi promocional {code}",
+    "useWallet": "Përdor portofolin ({amount})",
+    "payByCard": "Për t'u paguar me kartë"
+  },
+  "promo": {
+    "label": "Kodi promocional",
+    "apply": "Zbato",
+    "checking": "Po kontrollohet…",
+    "appliedCashback": "Kodi u zbatua: +{pct} cashback shtesë.",
+    "appliedDiscount": "Kodi u zbatua: −{amount}."
+  },
+  "promoErr": {
+    "promo_invalid": "Ky kod promocional nuk ekziston.",
+    "promo_inactive": "Ky kod promocional nuk është më aktiv.",
+    "promo_not_started": "Ky kod promocional nuk është ende i vlefshëm.",
+    "promo_expired": "Ky kod promocional ka skaduar.",
+    "promo_min_order": "Kjo paketë nuk e arrin shumën minimale të porosisë për kodin.",
+    "promo_exhausted": "Ky kod promocional është përdorur plotësisht.",
+    "promo_already_used": "E keni përdorur tashmë këtë kod promocional.",
+    "promo_unavailable": "Kësaj porosie nuk mund t'i shtohet kod promocional."
+  },
+  "pay": {
+    "earn": "Fitoni {amount} cashback ({pct}) në portofolin tuaj.",
+    "earnTier": "Fitoni {amount} cashback ({pct}, niveli {tier}) në portofolin tuaj.",
+    "agree": "Pranoj <a>Kushtet</a> dhe <r>Politikën e rimbursimit</r>.",
+    "processing": "Po përpunohet…",
+    "pay": "Paguaj {amount}",
+    "getEsim": "Merr eSIM-in tim",
+    "secure": "Pagesë e sigurt me Stripe. Modaliteti i testit: karta 4242 4242 4242 4242, çdo datë e ardhshme, çdo CVC."
+  }
+}

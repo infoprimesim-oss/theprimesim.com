@@ -6,8 +6,8 @@ import { fill, formatPrice, isSlug } from "../../../lib/plans";
 import en from "../../../locales/plans/en.json";
 
 // Pages are rendered on first visit and cached; catalogue data is refreshed every five minutes.
-export const revalidate = 300;
-export function generateStaticParams() { return []; }
+// Per-request: the language comes from the x-ps-lang header (proxy.js); catalogue fetches stay cached for 5 min in plans-server.
+export const dynamic = "force-dynamic";
 
 const SITE = "https://theprimesim.com";
 const titleCase = (slug) => slug.split("-").map((w) => (w ? w[0].toUpperCase() + w.slice(1) : w)).join(" ");

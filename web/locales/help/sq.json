@@ -1,0 +1,937 @@
+{
+  "ui": {
+    "title": "Qendra e ndihmës",
+    "metaDesc": "Çfarë është eSIM-i, si blihet, si instalohet në iPhone dhe Android dhe si funksionojnë portofoli e cashback-u. Artikujt e ndihmës së PrimeSIM.",
+    "intro": "Gjithçka që ju duhet për të blerë, instaluar dhe përdorur eSIM-in tuaj.",
+    "search": "Kërko në artikujt e ndihmës",
+    "searchPlaceholder": "p.sh. instalim në iPhone, cashback, nuk ka internet",
+    "noResults": "Nuk ka rezultate. Provoni një fjalë tjetër ose shkruajini ekipit tonë të mbështetjes.",
+    "stillNeed": "Ju duhet ende ndihmë?",
+    "stillNeedText": "Asistenti ynë i mbështetjes me IA, i disponueshëm 24/7, i sheh porositë tuaja dhe përgjigjet menjëherë, e kur nevojitet ia kalon bisedën një personi nga ekipi ynë.",
+    "contact": "Fol me mbështetjen",
+    "emailUs": "Na shkruani",
+    "back": "Qendra e ndihmës",
+    "related": "Artikuj të ngjashëm",
+    "tip": "Këshillë",
+    "warn": "Kujdes",
+    "stepsLabel": "Hapat",
+    "results_one": "{count} rezultat",
+    "results_other": "{count} rezultate",
+    "articles_one": "{count} artikull",
+    "articles_other": "{count} artikuj"
+  },
+  "categories": {
+    "basics": {
+      "title": "Bazat e eSIM-it",
+      "desc": "Çfarë është eSIM-i dhe cilët telefona e mbështesin"
+    },
+    "buying": {
+      "title": "Blerja dhe rimbursimet",
+      "desc": "Zgjedhja e paketës, pagesa, kodet promocionale, rimbursimet"
+    },
+    "setup": {
+      "title": "Instalimi dhe aktivizimi",
+      "desc": "Konfigurim hap pas hapi në iPhone dhe Android"
+    },
+    "usage": {
+      "title": "Përdorimi dhe zgjidhja e problemeve",
+      "desc": "Roaming-u i të dhënave, APN, vlefshmëria e paketës"
+    },
+    "wallet": {
+      "title": "Portofoli dhe shpërblimet",
+      "desc": "Cashback, nivele, bonus ftese"
+    },
+    "account": {
+      "title": "Llogaria dhe mbështetja",
+      "desc": "Opsionet e hyrjes dhe si të na kontaktoni"
+    }
+  },
+  "articles": {
+    "what-is-esim": {
+      "title": "Çfarë është eSIM-i?",
+      "summary": "eSIM-i është një SIM dixhital i integruar në telefonin tuaj. Duke skanuar një kod QR, keni internet celular jashtë vendit brenda pak minutash — pa futur asnjë kartë plastike.",
+      "body": [
+        {
+          "type": "p",
+          "text": "eSIM-i (SIM i integruar) është një çip i vogël i salduar në pllakën e telefonit. Bën të njëjtën punë si karta SIM klasike, por nuk ka asgjë për të futur: paketa shkarkohet në telefon përmes internetit."
+        },
+        {
+          "type": "h",
+          "text": "Pse është i shkëlqyer për udhëtime"
+        },
+        {
+          "type": "list",
+          "items": [
+            "I menjëhershëm: kodi QR është gati sapo blini — pa kërkuar dyqan dhe pa pritur në radhë.",
+            "Pa fatura të papritura roaming-u: përdorni një paketë interneti me parapagesë dhe çmim fiks në vend të tarifave të roaming-ut të operatorit tuaj.",
+            "E mbani numrin tuaj: SIM-i juaj i zakonshëm mbetet në telefon dhe mund ta lini aktiv për thirrje dhe SMS.",
+            "Disa paketa në një telefon: mund të ruani më shumë se një eSIM për udhëtime të ndryshme."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Si funksionon një eSIM i PrimeSIM"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Zgjidhni shtetin ose rajonin ku po udhëtoni dhe një paketë interneti që i përshtatet udhëtimit.",
+            "Paguani me kartë (dhe përdorni gjendjen e portofolit, nëse keni).",
+            "eSIM-i lëshohet menjëherë: kodi QR, lidhja „Instalo në iPhone (me një prekje)“ dhe të dhënat për instalim manual shfaqen në faqen e porosisë dhe te eSIM-et e mia.",
+            "Instalojeni para udhëtimit, mundësisht me Wi-Fi, dhe aktivizojeni linjën kur të zbrisni."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Paketat PrimeSIM janë paketa interneti dhe nuk përfshijnë numër telefoni të zakonshëm. Për thirrje përdorni aplikacione përmes internetit si WhatsApp ose FaceTime, ose lëreni linjën tuaj të zakonshme aktive për thirrje dhe SMS."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/help/device-compatibility",
+              "label": "A e mbështet telefoni im eSIM-in?"
+            },
+            {
+              "href": "/help/how-to-buy",
+              "label": "Si të blej një eSIM nga PrimeSIM?"
+            }
+          ]
+        }
+      ]
+    },
+    "device-compatibility": {
+      "title": "A e mbështet telefoni im eSIM-in?",
+      "summary": "Shumica e modeleve iPhone XS/XR e më të reja, Google Pixel 3 e më të reja dhe Samsung Galaxy S20 e më të reja e mbështesin eSIM-in. Kontrolli më i sigurt: formoni *#06# — nëse shfaqet një numër EID, telefoni juaj e mbështet eSIM-in. Telefoni gjithashtu nuk duhet të jetë i bllokuar nga operatori.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Për të përdorur eSIM duhen dy gjëra: një telefon me harduer eSIM dhe që të mos jetë i bllokuar në një operator të vetëm."
+        },
+        {
+          "type": "h",
+          "text": "Modelet që zakonisht e mbështesin eSIM-in"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Apple: iPhone XS, XS Max, XR dhe të gjitha modelet e mëvonshme (përfshirë iPhone SE të gjeneratës së 2-të dhe të 3-të). Edhe shumica e iPad-ëve me rrjet celular.",
+            "Google: Pixel 3 e më të reja (përfshirë Pixel 3a). Disa versione për shtete ose operatorë të caktuar e kanë eSIM-in të çaktivizuar.",
+            "Samsung: seria Galaxy S20 e më të reja, Galaxy Z Fold dhe Z Flip, si dhe disa modele të reja Galaxy A. Mbështetja mund të ndryshojë sipas shtetit ku është shitur telefoni.",
+            "Marka të tjera: shumë modele të reja të Motorola, Xiaomi, OPPO e të tjera e mbështesin eSIM-in; varet nga modeli dhe rajoni."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "iPhone-ët e shitur në Kinën kontinentale zakonisht nuk kanë eSIM, dhe disa versione rajonale të Android-it e kanë të çaktivizuar. Prandaj ia vlen të bëni kontrollin më poshtë."
+        },
+        {
+          "type": "h",
+          "text": "Kontrolli më i sigurt: EID-ja juaj"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Hapni tastierën e thirrjeve të telefonit dhe shkruani *#06#.",
+            "Nëse pranë IMEI-t shfaqet një numër 32-shifror me emërtimin „EID“, telefoni juaj e mbështet eSIM-in.",
+            "Ose: në iPhone kërkoni rreshtin EID te Settings → General → About; në Android shkoni te Cilësimet → Rreth telefonit → Gjendja e SIM-it / EID."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Bllokimi nga operatori"
+        },
+        {
+          "type": "p",
+          "text": "Disa telefona — sidomos ata të blerë me kontratë nga një operator — janë të bllokuar në rrjetin e tij. Ndonjëherë eSIM-i mund të instalohet në një telefon të bllokuar, por nuk do të lidhet."
+        },
+        {
+          "type": "list",
+          "items": [
+            "iPhone: te Settings → General → About, në rreshtin „Carrier Lock“ duhet të shkruhet „No SIM restrictions“.",
+            "Android: nëse në telefon punon SIM-i i një operatori tjetër, zakonisht është i zhbllokuar; nëse nuk jeni të sigurt, pyesni operatorin tuaj."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Pajisjet e papërputhshme ose të bllokuara nga operatori nuk mbulohen nga politika jonë e rimbursimit, ndaj minuta e kontrollit para blerjes ia vlen."
+        }
+      ]
+    },
+    "multiple-esims-dual-sim": {
+      "title": "Përdorimi i disa eSIM-eve dhe i dy SIM-eve",
+      "summary": "Shumica e telefonave mund të ruajnë disa eSIM dhe të përdorin dy linja njëkohësisht. Lëreni linjën tuaj të zakonshme aktive për thirrje dhe SMS, ndërsa internetin celular merreni nga linja PrimeSIM.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Shumica e telefonave me eSIM janë me dy SIM: dy linja mund të jenë aktive në të njëjtën kohë (dy eSIM, ose një SIM fizik dhe një eSIM). Telefonat zakonisht mund të ruajnë edhe më shumë eSIM — ato që nuk i përdorni mbajini të fikura në vend që t'i fshini."
+        },
+        {
+          "type": "h",
+          "text": "Konfigurimi i rekomanduar gjatë udhëtimit"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Linja juaj e zakonshme: e ndezur — për thirrje dhe SMS (SMS-të e bankës vazhdojnë të vijnë). Fikni roaming-un e të dhënave në këtë linjë që operatori juaj të mos ju tarifojë për roaming.",
+            "Linja juaj PrimeSIM: e ndezur — e zgjedhur për të dhënat celulare, me roaming-un e të dhënave të aktivizuar."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Në iPhone"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Hapni Settings → Cellular (në disa rajone Mobile Data).",
+            "Te „Cellular Data“ zgjidhni linjën PrimeSIM.",
+            "Fikni „Allow Cellular Data Switching“ që telefoni të mos kalojë pa u vënë re te interneti i linjës suaj të zakonshme.",
+            "Mbajeni linjën tuaj të zakonshme si „Default Voice Line“."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Në Android (Samsung / Pixel)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Samsung: Cilësimet → Lidhjet → Menaxheri i SIM-it → te „Të dhënat celulare“ zgjidhni linjën PrimeSIM. Pixel: Cilësimet → Rrjeti dhe interneti → Kartat SIM → linja PrimeSIM → ndizni „Të dhënat celulare“.",
+            "Mbajeni linjën tuaj të zakonshme si SIM-in e preferuar për thirrje dhe SMS.",
+            "Fikni „Roaming“ te cilësimet e linjës suaj të zakonshme."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Nëse keni disa eSIM PrimeSIM (për shembull për shtete të ndryshme), ndizni atë që mbulon shtetin ku ndodheni dhe fikni tjetrin. Emërtimi i linjave, p.sh. „PrimeSIM Japoni“, shmang ngatërresat."
+        }
+      ]
+    },
+    "how-to-buy": {
+      "title": "Si të blej një eSIM nga PrimeSIM?",
+      "summary": "Kërkoni destinacionin, zgjidhni një paketë dhe hyni. Përdorni gjendjen e portofolit dhe një kod promocional nëse i keni, pastaj paguani pjesën tjetër me kartë në faqen e sigurt të Stripe. eSIM-i dhe kodi QR janë gati menjëherë.",
+      "body": [
+        {
+          "type": "steps",
+          "items": [
+            "Në faqen kryesore kërkoni shtetin ose rajonin ku po udhëtoni. Nëse vizitoni disa shtete, një paketë rajonale (për shembull Evropa, Ballkani ose Global) shpesh del më e leverdishme.",
+            "Krahasoni paketat sipas sasisë së internetit, numrit të ditëve dhe çmimit dhe zgjidhni një.",
+            "Hyni me një lidhje në email ose me llogarinë tuaj Google, Apple, LinkedIn ose Facebook. Nëse jeni i ri, llogaria krijohet në hyrjen e parë.",
+            "Në faqen e pagesës zgjidhni nëse do të përdorni gjendjen e portofolit, shkruani kodin promocional (nëse keni) dhe prekni „Zbato“.",
+            "Paguani shumën e mbetur me kartë në faqen e sigurt të pagesës së Stripe. Të dhënat e kartës nuk mbërrijnë kurrë te PrimeSIM; ato përpunohen nga Stripe.",
+            "Sapo pagesa konfirmohet, eSIM-i lëshohet: kodi QR, lidhja „Instalo në iPhone“ dhe të dhënat për instalim manual shfaqen në faqen e porosisë dhe te eSIM-et e mia."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Për pjesën e paguar me kartë fitoni cashback sipas nivelit tuaj; ai shtohet në portofol kur përfundon pagesa. Nëse gjendja e portofolit e mbulon gjithë paketën, karta nuk nevojitet."
+        },
+        {
+          "type": "tip",
+          "text": "Para blerjes, kontrolloni që telefoni e mbështet eSIM-in dhe nuk është i bllokuar nga operatori (formoni *#06# dhe kërkoni EID-në)."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/",
+              "label": "Shiko paketat"
+            },
+            {
+              "href": "/help/device-compatibility",
+              "label": "A e mbështet telefoni im eSIM-in?"
+            },
+            {
+              "href": "/help/install-iphone",
+              "label": "Instalimi në iPhone"
+            },
+            {
+              "href": "/help/install-android",
+              "label": "Instalimi në Android"
+            }
+          ]
+        }
+      ]
+    },
+    "promo-codes": {
+      "title": "Si ta përdor një kod promocional?",
+      "summary": "Shkruani kodin në fushën „Kodi promocional“ në faqen e pagesës dhe prekni „Zbato“. Kodi mund të japë zbritje ose cashback shtesë; një kod për porosi.",
+      "body": [
+        {
+          "type": "steps",
+          "items": [
+            "Zgjidhni një paketë dhe kaloni te faqja e pagesës.",
+            "Shkruani kodin në fushën „Kodi promocional“. Shkronjat e mëdha ose të vogla nuk kanë rëndësi.",
+            "Prekni „Zbato“. Nëse kodi është i vlefshëm, zbritja ose cashback-u shtesë shfaqet menjëherë dhe totali përditësohet.",
+            "Përfundoni pagesën."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Mirë është të dini"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Llojet e kodeve: zbritje në përqindje, zbritje me shumë fikse (USD) ose cashback shtesë.",
+            "Zbritja hiqet nga çmimi i paketës para se të llogariten gjendja e portofolit dhe shuma me kartë.",
+            "Një kod për porosi. Disa kode vlejnë një herë për klient, vetëm brenda datave të caktuara ose kërkojnë një shumë minimale porosie.",
+            "Një porosi e papaguar e mban kodin të rezervuar për ju për një kohë të shkurtër (30 minuta)."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Nëse kodi nuk pranohet"
+        },
+        {
+          "type": "p",
+          "text": "Mesazhi në ekran tregon arsyen: kodi nuk ekziston, ka skaduar, nuk ka filluar ende, është përdorur plotësisht, e keni përdorur tashmë ose paketa është nën shumën minimale. Nëse jeni të sigurt se kodi është shkruar saktë, kontaktoni ekipin tonë të mbështetjes."
+        },
+        {
+          "type": "tip",
+          "text": "Kodi promocional nuk është i njëjtë me kodin e ftesës. Kodi i ftesës nga një mik shkruhet te „Keni një kod ftese?“ në faqen Llogaria."
+        }
+      ]
+    },
+    "refund-policy": {
+      "title": "Politika e rimbursimit",
+      "summary": "Çdo paketë, profili eSIM i së cilës nuk është instaluar e as përdorur kurrë, mund të rimbursohet me kërkesë; ekipi ynë shqyrton dhe miraton çdo kërkesë. Keni të drejtë për zgjidhje edhe nëse nuk e përdorët dot shërbimin për një arsye nga ana jonë ose jeni tarifuar dy herë: kredit në portofol ose rimbursim në kartë.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Rregullat detyruese gjenden në faqen Politika e rimbursimit; ky artikull i përmbledh me fjalë të thjeshta."
+        },
+        {
+          "type": "h",
+          "text": "Kur merrni zgjidhje"
+        },
+        {
+          "type": "list",
+          "items": [
+            "eSIM i papërdorur: profili nuk është instaluar kurrë në asnjë pajisje dhe nuk është përdorur internet — rimbursim i plotë në portofol ose në kartë pas miratimit nga ekipi ynë.",
+            "eSIM-i nuk instalohet dot në një pajisje të përputhshme e të zhbllokuar, ose nuk ka shërbim rrjeti në një destinacion të mbuluar, dhe mbështetja jonë nuk e zgjidh dot: kredit në portofol për paketën e prekur ose një eSIM zëvendësues.",
+            "Tarifim i dyfishtë ose i gabuar: rimbursim në kartë.",
+            "Kontratë e zgjidhur nga ju për shkak të arsyeshëm sipas Kushteve tona: rimbursim për pjesën e shërbimit që nuk e përdorët dot."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Çfarë nuk mbulohet"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Pajisjet që nuk e mbështesin eSIM-in ose janë të bllokuara nga operatori.",
+            "Fshirja e një eSIM-i të instaluar.",
+            "Ulja e shpejtësisë pas kufirit të përdorimit të drejtë (50 GB) në paketat pa limit."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Si të bëni kërkesë"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Para se të mbarojë vlefshmëria e paketës, nisni një bisedë në faqen Mbështetja ose shkruani në support@primesimobile.com.",
+            "Tregoni numrin e porosisë, modelin e pajisjes dhe çfarë shkoi keq. Nëse nuk e keni instaluar ende eSIM-in, thojeni.",
+            "Kërkesat për rimbursim i kalohen gjithmonë një personi nga ekipi ynë; përgjigjemi brenda 2 ditëve të punës."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Rimbursimet në portofol janë të menjëhershme. Rimbursimet në kartë kalojnë përmes Stripe dhe mund të duhen disa ditë pune që të shfaqen, në varësi të bankës. Cashback-u i fituar nga një porosi e rimbursuar zbritet nga shuma e rimbursuar."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/refund",
+              "label": "Politika e rimbursimit (teksti i plotë)"
+            },
+            {
+              "href": "/terms",
+              "label": "Kushtet e përdorimit"
+            },
+            {
+              "href": "/support",
+              "label": "Fol me mbështetjen"
+            }
+          ]
+        }
+      ]
+    },
+    "install-iphone": {
+      "title": "Instalimi i eSIM-it në iPhone",
+      "summary": "Tri mënyra: prekni lidhjen „Instalo në iPhone“ (iOS 17.4 ose më i ri), skanoni kodin QR të shfaqur në një ekran tjetër, ose shkruani manualisht adresën SM-DP+ dhe kodin e aktivizimit. Të gjitha çojnë te Settings → Cellular → Add eSIM. (iPhone nuk ka menu në shqip, prandaj emrat e menuve jepen në anglisht.)",
+      "body": [
+        {
+          "type": "p",
+          "text": "Gjatë instalimit iPhone duhet të jetë i lidhur me internetin (më mirë me Wi-Fi). Të dhënat e eSIM-it gjenden në faqen e porosisë dhe te eSIM-et e mia."
+        },
+        {
+          "type": "h",
+          "text": "Opsioni 1 — instalim me një prekje (më i lehti)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Në iPhone hyni në theprimesim.com dhe hapni eSIM-et e mia.",
+            "Prekni „Instalo në iPhone (me një prekje)“.",
+            "Në ekranin e konfigurimit të eSIM-it që hapet, prekni „Continue“ dhe ndiqni hapat."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Kjo funksionon në iOS 17.4 e më të ri. Në një version më të vjetër përdorni kodin QR."
+        },
+        {
+          "type": "h",
+          "text": "Opsioni 2 — kodi QR"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Hapeni kodin QR në një ekran tjetër (kompjuter, tablet ose telefon tjetër) ose printojeni. Telefoni nuk mund të skanojë një kod QR të shfaqur në ekranin e vet.",
+            "Në iPhone shkoni te Settings → Cellular (në disa rajone Mobile Data) → „Add eSIM“.",
+            "Zgjidhni „Use QR Code“ dhe drejtojeni kamerën nga kodi.",
+            "Prekni „Continue“; aktivizimi mund të zgjasë disa minuta."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Opsioni 3 — futje manuale"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Te eSIM-et e mia prekni „Shfaq të dhënat për instalim manual“ për të parë adresën SM-DP+ dhe kodin e aktivizimit.",
+            "Shkoni te Settings → Cellular → Add eSIM → Use QR Code → „Enter Details Manually“.",
+            "Shkruani adresën SM-DP+ dhe kodin e aktivizimit saktësisht siç shfaqen (pa hapësira). Nëse kërkohet kod konfirmimi, lëreni bosh — eSIM-et PrimeSIM nuk e përdorin, përveç nëse faqja e porosisë thotë ndryshe."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Pas instalimit"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Jepini linjës një emër të qartë (për shembull „PrimeSIM Udhëtim“).",
+            "Default Voice Line: linja juaj e zakonshme. Cellular Data: linja PrimeSIM.",
+            "Settings → Cellular → linja PrimeSIM → ndizni „Data Roaming“ (i nevojshëm jashtë vendit).",
+            "Deri në udhëtim mund ta mbani linjën të fikur: Settings → Cellular → linja PrimeSIM → çelësi „Turn On This Line“."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Mos e ndërprisni instalimin dhe mos e fshini eSIM-in pasi të instalohet — shumica e eSIM-eve mund të shkarkohen vetëm një herë."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/esims",
+              "label": "eSIM-et e mia"
+            },
+            {
+              "href": "/help/when-to-install",
+              "label": "Kur duhet ta instaloj?"
+            }
+          ]
+        }
+      ]
+    },
+    "install-android": {
+      "title": "Instalimi i eSIM-it në Android (Samsung dhe Pixel)",
+      "summary": "Në Samsung shkoni te Cilësimet → Lidhjet → Menaxheri i SIM-it → Shto eSIM; në Pixel te Cilësimet → Rrjeti dhe interneti → Kartat SIM → Shto SIM, pastaj skanoni kodin QR ose shkruani manualisht kodin e aktivizimit.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Gjatë instalimit telefoni duhet të jetë i lidhur me internetin (më mirë me Wi-Fi). Hapeni kodin QR në një ekran tjetër ose printojeni. Emrat e menuve ndryshojnë pak sipas versionit të Android-it dhe prodhuesit."
+        },
+        {
+          "type": "h",
+          "text": "Samsung Galaxy"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Hapni Cilësimet → Lidhjet → Menaxheri i SIM-it.",
+            "Prekni „Shto eSIM“.",
+            "Zgjidhni „Skano kodin QR nga ofruesi i shërbimit“ dhe skanoni kodin.",
+            "Konfirmoni dhe prisni të përfundojë instalimi. Pastaj jepini linjës një emër, p.sh. „PrimeSIM“."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Google Pixel"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Hapni Cilësimet → Rrjeti dhe interneti → Kartat SIM.",
+            "Prekni „Shto SIM“ (ose ikonën +); kur të pyeteni „Dëshironi të shkarkoni një SIM?“, prekni „Tjetër“.",
+            "Skanoni kodin QR dhe prekni „Shkarko“ / „Aktivizo“.",
+            "Kur të përfundojë, zgjidhni linjën PrimeSIM për të dhënat celulare."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Nuk skanoni dot? Shkruajeni manualisht"
+        },
+        {
+          "type": "p",
+          "text": "Në ekranin e skanimit prekni „Ju duhet ndihmë?“ ose „Shkruaj kodin e aktivizimit“. Android zakonisht e kërkon gjithë kodin në një rresht:"
+        },
+        {
+          "type": "p",
+          "text": "LPA:1$<adresa SM-DP+>$<kodi i aktivizimit>"
+        },
+        {
+          "type": "p",
+          "text": "Për shembull, nëse adresa SM-DP+ është rsp.example.com dhe kodi i aktivizimit është ABC123, shkruani LPA:1$rsp.example.com$ABC123. Të dyja i gjeni te „Shfaq të dhënat për instalim manual“ në eSIM-et e mia."
+        },
+        {
+          "type": "h",
+          "text": "Pas instalimit"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Zgjidhni linjën PrimeSIM për të dhënat celulare; mbajeni linjën e zakonshme për thirrje dhe SMS.",
+            "Ndizni „Roaming“ te cilësimet e linjës PrimeSIM (i nevojshëm jashtë vendit).",
+            "Deri në udhëtim mund ta mbani linjën të fikur (çelësi te Menaxheri i SIM-it / ekrani Kartat SIM)."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Mos e fshini eSIM-in e instaluar dhe, kur e rivendosni telefonin, mos e zgjidhni opsionin „Fshi eSIM-et“ — zakonisht eSIM-i nuk mund të shkarkohet përsëri."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/esims",
+              "label": "eSIM-et e mia"
+            },
+            {
+              "href": "/help/when-to-install",
+              "label": "Kur duhet ta instaloj?"
+            }
+          ]
+        }
+      ]
+    },
+    "when-to-install": {
+      "title": "Kur duhet ta instaloj eSIM-in dhe si ta aktivizoj?",
+      "summary": "Instalojeni eSIM-in në shtëpi me Wi-Fi para udhëtimit dhe mbajeni linjën të fikur. Kur të zbrisni, ndizni linjën PrimeSIM, zgjidheni për të dhënat celulare dhe aktivizoni roaming-un e të dhënave për të. Linja juaj e zakonshme mund të mbetet e ndezur për thirrje dhe SMS.",
+      "body": [
+        {
+          "type": "h",
+          "text": "Para udhëtimit (në shtëpi)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Instalojeni eSIM-in ndërsa jeni të lidhur me Wi-Fi, që të mos kërkoni internet në aeroport.",
+            "Pas instalimit mbajeni linjën PrimeSIM të fikur, që paketa të mos lidhet para kohe.",
+            "Fikni roaming-un e të dhënave në linjën tuaj të zakonshme, që operatori juaj të mos ju tarifojë për roaming."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Kur të mbërrini"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Ndizni linjën PrimeSIM.",
+            "Zgjidhni linjën PrimeSIM për të dhënat celulare.",
+            "Aktivizoni roaming-un e të dhënave për linjën PrimeSIM (iPhone: „Data Roaming“, Android: „Roaming“). eSIM-et PrimeSIM lidhen me rrjetet vendore jashtë vendit përmes roaming-ut, ndaj interneti nuk punon kur ky opsion është i fikur. Për këtë nuk paguani asgjë shtesë — paketa juaj është e parapaguar.",
+            "Telefoni lidhet me një rrjet brenda pak minutash. Nëse jo, ndizni modalitetin e aeroplanit për 10 sekonda dhe fikeni."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Linja juaj e zakonshme"
+        },
+        {
+          "type": "p",
+          "text": "Linjën e zakonshme mund ta lini të ndezur për thirrje dhe SMS (për shembull për SMS-të e verifikimit të bankës). Për thirrjet dhe mesazhet në atë linjë mund të zbatohen tarifat ndërkombëtare të operatorit tuaj; nëse nuk jeni të sigurt, pyeteni atë."
+        },
+        {
+          "type": "tip",
+          "text": "Nëse paketa mbulon shtetin ku e instaloni (për shembull një paketë rajonale që përfshin Turqinë), eSIM-i mund të lidhet — dhe paketa të fillojë — sapo të ndizet linja. Mbajeni të fikur deri në udhëtim."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/help/plan-validity-fup",
+              "label": "Kur fillon paketa ime?"
+            },
+            {
+              "href": "/help/no-internet-troubleshooting",
+              "label": "Nuk ka internet"
+            }
+          ]
+        }
+      ]
+    },
+    "deleted-esim": {
+      "title": "Çfarë ndodh nëse e fshij eSIM-in?",
+      "summary": "Një eSIM i fshirë zakonisht nuk mund të instalohet përsëri me të njëjtin kod QR. Fikeni eSIM-in në vend që ta fshini. Nëse e keni fshirë gabimisht, kontaktoni menjëherë mbështetjen me numrin e porosisë.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Pasi një profil eSIM shkarkohet në telefon, kodi zakonisht shënohet si i përdorur për arsye sigurie. Nëse e fshini profilin, shkarkimi i tij përsëri me të njëjtin kod QR ose kod aktivizimi zakonisht nuk është i mundur."
+        },
+        {
+          "type": "h",
+          "text": "Më mirë fikeni"
+        },
+        {
+          "type": "list",
+          "items": [
+            "iPhone: Settings → Cellular → linja PrimeSIM → fikni „Turn On This Line“.",
+            "Android: fikni linjën PrimeSIM te Menaxheri i SIM-it / ekrani Kartat SIM.",
+            "Kur rivendosni telefonin ose cilësimet e rrjetit, kini kujdes me opsionet që ofrojnë fshirjen e eSIM-eve."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Nëse e keni fshirë gabimisht"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Mos provoni vazhdimisht me të njëjtin kod QR; në shumicën e rasteve do të dështojë.",
+            "Na shkruani nga faqja Mbështetja ose në support@primesimobile.com me numrin e porosisë.",
+            "Ekipi ynë kontrollon me furnitorin nëse eSIM-i mund të lëshohet përsëri."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Fshirja e një eSIM-i të instaluar nuk mbulohet nga politika jonë e rimbursimit. Nëse po kaloni në një telefon të ri, na pyesni para se ta fshini eSIM-in."
+        }
+      ]
+    },
+    "no-internet-troubleshooting": {
+      "title": "Roaming-u i të dhënave dhe cilësimet APN: nëse interneti nuk punon",
+      "summary": "Kontrolloni që linja PrimeSIM është e ndezur dhe e zgjedhur për të dhënat celulare dhe që roaming-u i të dhënave është aktiv për të; rinisni telefonin, zgjidhni manualisht një rrjet nëse duhet dhe shkruani APN-në nëse jepet në të dhënat e porosisë.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Shumica e problemeve zgjidhen me disa cilësime. Provojini me radhë:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Kontrolloni mbulimin: a mbulohet nga paketa shteti ku ndodheni dhe a ka paketa ende ditë e internet? (faqja eSIM-et e mia)",
+            "Linja PrimeSIM duhet të jetë e ndezur dhe e zgjedhur për të dhënat celulare.",
+            "Roaming-u i të dhënave duhet të jetë aktiv për linjën PrimeSIM (iPhone: Settings → Cellular → linja PrimeSIM → Data Roaming; Android: cilësimet e SIM-it → Roaming).",
+            "Ndizni modalitetin e aeroplanit për 10 sekonda dhe fikeni; nëse nuk ndihmon, rinisni telefonin.",
+            "Zgjidhni manualisht një rrjet: në iPhone, Settings → Cellular → linja PrimeSIM → Network Selection → fikni „Automatic“; në Android, cilësimet e SIM-it → Operatorët e rrjetit → fikni „Zgjidh automatikisht“. Prisni të ngarkohet lista dhe provoni një rrjet tjetër vendor.",
+            "APN: te eSIM-et PrimeSIM, APN-ja zakonisht vendoset automatikisht. Nëse faqja e porosisë ose email-i juaj jep një APN, shkruajeni (shihni më poshtë).",
+            "Nëse përdorni VPN ose DNS privat, fikeni përkohësisht dhe provoni përsëri."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Si të shkruani një APN"
+        },
+        {
+          "type": "list",
+          "items": [
+            "iPhone: Settings → Cellular → linja PrimeSIM → Cellular Data Network → fusha „APN“.",
+            "Samsung: Cilësimet → Lidhjet → Rrjetet celulare → Emrat e pikave të qasjes → Shto.",
+            "Pixel: Cilësimet → Rrjeti dhe interneti → Kartat SIM → linja PrimeSIM → Emrat e pikave të qasjes → +."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Shkruani vetëm vlerën e APN-së që ju është dhënë, lërini bosh fushat e tjera, ruajeni dhe sigurohuni që APN-ja e re është e zgjedhur."
+        },
+        {
+          "type": "h",
+          "text": "Ende nuk punon?"
+        },
+        {
+          "type": "p",
+          "text": "Shkruajini ekipit tonë të mbështetjes dhe përfshini: numrin e porosisë, modelin e telefonit dhe versionin e softuerit, qytetin dhe shtetin ku ndodheni, emrin e rrjetit dhe sinjalin që shfaqen në krye të ekranit dhe, nëse është e mundur, një pamje të ekranit të cilësimeve celulare."
+        },
+        {
+          "type": "tip",
+          "text": "Gjatë zgjidhjes së problemit mos e fshini dhe mos e instaloni përsëri eSIM-in — eSIM-et zakonisht mund të shkarkohen vetëm një herë."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/support",
+              "label": "Fol me mbështetjen"
+            },
+            {
+              "href": "/esims",
+              "label": "eSIM-et e mia"
+            }
+          ]
+        }
+      ]
+    },
+    "plan-validity-fup": {
+      "title": "Kur fillon paketa ime? Si funksionojnë paketat pa limit?",
+      "summary": "Vlefshmëria e paketës fillon kur nisni ta përdorni aktivisht eSIM-in (përdorimi i parë i internetit në një shtet të mbuluar); blerja ose instalimi nuk e nisin numërimin. Paketat pa limit japin shpejtësi të plotë për 50 GB e para (përdorim i drejtë), pastaj vazhdojnë me shpejtësi të ulët deri në fund të paketës.",
+      "body": [
+        {
+          "type": "h",
+          "text": "Kur fillon vlefshmëria?"
+        },
+        {
+          "type": "p",
+          "text": "Blerja dhe instalimi nuk e nisin numërimin. Vlefshmëria fillon kur nisni ta përdorni aktivisht eSIM-in — me përdorimin e parë të internetit celular në një shtet që mbulohet nga paketa. Një paketë 7-ditore, për shembull, vlen 7 ditë nga ai moment."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Ditët numërohen me orë: një paketë 7-ditore mbaron 7 × 24 orë pas përdorimit të parë të internetit.",
+            "Kur interneti mbaron ose vlefshmëria përfundon, lidhja ndalet; mund të blini një paketë të re.",
+            "Paketat që nuk i keni përdorur kurrë mund të rimbursohen me kërkesë (shihni Politikën e rimbursimit)."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Paketat pa limit dhe përdorimi i drejtë (FUP)"
+        },
+        {
+          "type": "p",
+          "text": "Paketat pa limit ju japin shpejtësi të plotë për 50 GB e para. Pas 50 GB lidhja nuk ndërpritet: vazhdon me shpejtësi të ulët deri në fund të paketës. Kjo zakonisht mjafton për mesazhe, harta dhe email, por mund të jetë e ngadaltë për video me rezolucion të lartë."
+        },
+        {
+          "type": "p",
+          "text": "Kufiri i përdorimit të drejtë e mban rrjetin të shpejtë për të gjithë. Ulja e shpejtësisë pas kufirit nuk është arsye për rimbursim."
+        },
+        {
+          "type": "tip",
+          "text": "Internetin dhe ditët e mbetura mund t'i shihni në faqen eSIM-et e mia. Edhe ekrani Settings → Cellular (ose cilësimet e rrjetit celular) i telefonit tregon përdorimin për çdo linjë (ky numërues është i përafërt)."
+        }
+      ]
+    },
+    "wallet-cashback-tiers": {
+      "title": "Portofoli, cashback-u dhe nivelet",
+      "summary": "Fitoni cashback për pjesën që paguani me kartë: Silver 5%, Gold 7% (100 USD të shpenzuara në 12 muajt e fundit), Platinum 10% (300 USD). Cashback-u skadon pas 365 ditësh; paratë që rimbushni nuk skadojnë kurrë.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Portofoli juaj PrimeSIM është një gjendje në USD në llogarinë tuaj. Gjatë pagesës mund ta përdorni për të paguar një pjesë ose gjithë paketën."
+        },
+        {
+          "type": "h",
+          "text": "Si hyjnë paratë në portofol"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Cashback: një përqindje e çdo pagese me kartë.",
+            "Bonus ftese: kur një mik që keni ftuar përfundon porosinë e parë.",
+            "Rimbushje: mund të shtoni gjendje në faqen Portofoli.",
+            "Rimbursime të bëra në portofol."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Nivelet"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Silver — 5% cashback (të gjithë fillojnë këtu).",
+            "Gold — 7% cashback: 100 USD të shpenzuara në 12 muajt e fundit.",
+            "Platinum — 10% cashback: 300 USD të shpenzuara në 12 muajt e fundit."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Shpenzimi është ajo që keni paguar për porositë e përfunduara në 12 muajt e fundit, pa rimbursimet. Faqet Llogaria dhe Portofoli tregojnë sa mbetet deri në nivelin tjetër. Cashback-u llogaritet sipas nivelit që kishit para porosisë."
+        },
+        {
+          "type": "h",
+          "text": "Si llogaritet cashback-u"
+        },
+        {
+          "type": "p",
+          "text": "Cashback-u fitohet vetëm për pjesën e paguar me kartë, jo për pjesën e paguar nga portofoli. Shembull: për një paketë 20 USD, të paguar 5 USD nga portofoli dhe 15 USD me kartë, në nivelin Silver fitoni 15 × 5% = 0,75 USD. Një kod promocional me cashback shtesë e rrit përqindjen."
+        },
+        {
+          "type": "h",
+          "text": "Skadimi"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Cashback-u dhe bonuset e ftesës skadojnë 365 ditë pasi fitohen.",
+            "Paratë që rimbushni dhe rimbursimet nuk skadojnë kurrë.",
+            "Kur shpenzoni, përdoret së pari krediti që skadon më shpejt. Shumat që janë afër skadimit shfaqen në faqen Portofoli."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Nëse një porosi rimbursohet, cashback-u i fituar prej saj kthehet mbrapsht në mënyrë proporcionale."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/wallet",
+              "label": "Portofoli im"
+            },
+            {
+              "href": "/account",
+              "label": "Llogaria ime"
+            }
+          ]
+        }
+      ]
+    },
+    "refer-a-friend": {
+      "title": "Ftoni një mik",
+      "summary": "Ndani lidhjen e ftesës nga faqja Llogaria. Kur miku juaj regjistrohet me të dhe përfundon porosinë e parë, në portofolin tuaj shtohen 3 USD.",
+      "body": [
+        {
+          "type": "steps",
+          "items": [
+            "Hapni faqen Llogaria; lidhja juaj personale e ftesës gjendet te karta „Ftoni miqtë“.",
+            "Prekni „Kopjo lidhjen“ dhe ndajeni me mikun tuaj.",
+            "Miku juaj regjistrohet në PrimeSIM përmes lidhjes. Nëse nuk e ka përdorur lidhjen, para blerjes së parë mund ta shkruajë kodin tuaj të ftesës te „Keni një kod ftese?“ në faqen e tij Llogaria.",
+            "Kur porosia e parë e mikut tuaj përfundon, në portofolin tuaj shtohet një bonus ftese prej 3 USD."
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Ashtu si cashback-u, bonusi i ftesës skadon 365 ditë pasi fitohet.",
+            "Kodi i ftesës mund të zbatohet vetëm para blerjes së parë dhe nuk mund ta përdorni kodin tuaj.",
+            "Shpenzojeni bonusin si gjendje portofoli për eSIM-in tuaj të ardhshëm."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/account",
+              "label": "Lidhja ime e ftesës"
+            },
+            {
+              "href": "/help/wallet-cashback-tiers",
+              "label": "Portofoli dhe cashback-u"
+            }
+          ]
+        }
+      ]
+    },
+    "account-sign-in": {
+      "title": "Llogaria juaj dhe opsionet e hyrjes",
+      "summary": "Nuk nevojitet fjalëkalim: hyni me një lidhje të dërguar në email-in tuaj ose me llogarinë tuaj Google, Apple, LinkedIn ose Facebook. Cilëndo mënyrë që të përdorni me të njëjtin email, shihni të njëjtën llogari, portofol dhe eSIM.",
+      "body": [
+        {
+          "type": "h",
+          "text": "Lidhja me email"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Në faqen Llogaria shkruani adresën tuaj të email-it dhe kërkoni një lidhje.",
+            "Hapni email-in e PrimeSIM në kutinë tuaj hyrëse dhe prekni lidhjen. Nëse nuk e shihni, kontrolloni dosjen e mesazheve të padëshiruara.",
+            "Lidhja punon një herë dhe për një kohë të shkurtër; nëse ka skaduar, kërkoni një të re."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Hyrja me rrjete sociale"
+        },
+        {
+          "type": "p",
+          "text": "Prekni „Vazhdo me Google“, Apple, LinkedIn ose Facebook dhe miratoni në ekranin e atij shërbimi. Llogaria juaj PrimeSIM krijohet automatikisht herën e parë. Nëse një opsion nuk është aktivizuar ende, do të shihni një mesazh për këtë — në atë rast përdorni lidhjen me email."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Llogaria juaj është e lidhur me adresën e email-it. Nëse hyni me Google dhe me lidhje në email duke përdorur të njëjtën adresë, shihni të njëjtin portofol dhe të njëjtat eSIM.",
+            "Nëse zgjidhni „Hide My Email“ me Apple, Apple ju jep një adresë private përcjellëse; meqë është email tjetër, krijohet një llogari më vete.",
+            "PrimeSIM nuk i sheh kurrë fjalëkalimet e llogarive tuaja sociale."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Nëse hyni gjatë blerjes, pas hyrjes ktheheni te paketa që keni zgjedhur."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/account",
+              "label": "Hyr / Llogaria ime"
+            },
+            {
+              "href": "/privacy",
+              "label": "Politika e privatësisë"
+            }
+          ]
+        }
+      ]
+    },
+    "contact-support": {
+      "title": "Kontaktimi i mbështetjes",
+      "summary": "Asistenti ynë me IA në faqen Mbështetja përgjigjet 24/7 në shumë gjuhë dhe ia kalon bisedën një personi nga ekipi ynë kur nevojitet. Email: support@primesimobile.com.",
+      "body": [
+        {
+          "type": "h",
+          "text": "Asistenti i mbështetjes 24/7"
+        },
+        {
+          "type": "p",
+          "text": "Nisni një bisedë në faqen Mbështetja. Nëse keni hyrë, asistenti i sheh porositë dhe eSIM-et tuaja dhe përgjigjet sipas situatës suaj. Mund të shkruani në shqip, anglisht, turqisht dhe shumë gjuhë të tjera."
+        },
+        {
+          "type": "h",
+          "text": "Si të arrini te një person nga ekipi ynë"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Asistenti ia kalon bisedën ekipit tonë kur nuk e zgjidh dot diçka ose kur ju e kërkoni.",
+            "Kërkesat për rimbursim shqyrtohen gjithmonë nga një person.",
+            "Historiku i bisedave mbetet në faqen Mbështetja; kur vjen përgjigjja, vazhdoni në të njëjtën bisedë."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Email"
+        },
+        {
+          "type": "p",
+          "text": "Shkruani në support@primesimobile.com. Për ndihmë më të shpejtë, përfshini numrin e porosisë, modelin e telefonit dhe shtetin ku ndodheni."
+        },
+        {
+          "type": "warn",
+          "text": "Mos shkruani kurrë numrin e kartës, fjalëkalimet ose kodet e verifikimit në bisedë ose në email. PrimeSIM nuk do t'i kërkojë kurrë."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/support",
+              "label": "Faqja Mbështetja"
+            },
+            {
+              "href": "mailto:support@primesimobile.com",
+              "label": "support@primesimobile.com"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

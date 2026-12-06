@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "マイeSIM"
+  },
+  "page": {
+    "title": "マイeSIM",
+    "empty": "eSIMはまだありません。",
+    "browse": "プランを見る"
+  },
+  "card": {
+    "iccid": "eSIM · ICCID {iccid}",
+    "test": "テスト用eSIM — テストモードで発行されたため、ネットワークには接続しません。",
+    "qrAlt": "eSIMのQRコード",
+    "installIos": "iPhoneにインストール（ワンタップ）",
+    "step1": "Wi-Fiに接続します。",
+    "step2": "<b>iPhone：</b>上のボタンをタップするか、設定 › モバイル通信 › eSIMを追加 › QRコードを使用 の順に進みます。",
+    "step3": "<b>Android：</b>設定 › ネットワークとインターネット › SIM › eSIMを追加 の順に進み、QRコードを読み取ります。",
+    "step4": "到着後：この回線をモバイルデータ通信用にオンにし、<b>データローミング</b>を有効にします。",
+    "showManual": "手動インストール情報を表示",
+    "hideManual": "手動インストール情報を隠す",
+    "smdp": "SM-DP+アドレス",
+    "activation": "アクティベーションコード"
+  },
+  "status": {
+    "pending": "保留中",
+    "issued": "インストール可能",
+    "released": "インストール可能",
+    "installed": "インストール済み",
+    "active": "有効",
+    "inactive": "無効",
+    "suspended": "停止中",
+    "depleted": "データ使い切り",
+    "expired": "期限切れ",
+    "cancelled": "キャンセル済み"
+  }
+}

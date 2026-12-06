@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "ウォレット"
+  },
+  "page": {
+    "title": "ウォレット",
+    "balance": "残高",
+    "balanceSub": "お支払い時に自動で使われます。カード払いで{pct}のキャッシュバックが貯まります。",
+    "topupTitle": "チャージ",
+    "amountLabel": "金額（USD、5〜500）",
+    "redirecting": "移動中…",
+    "topupBtn": "{amount}をチャージ",
+    "topupOk": "チャージを受け付けました。ありがとうございます！",
+    "toppedUp": "ウォレットにチャージしました。",
+    "history": "履歴",
+    "noTx": "取引はまだありません。"
+  },
+  "cols": {
+    "date": "日付",
+    "type": "種類",
+    "amount": "金額"
+  },
+  "kind": {
+    "topup": "チャージ",
+    "purchase": "eSIM購入",
+    "cashback": "キャッシュバック",
+    "cashbackReversed": "キャッシュバック取り消し",
+    "refund": "返金",
+    "referral": "紹介ボーナス",
+    "adjustment": "調整",
+    "expiry": "失効したクレジット"
+  },
+  "tier": {
+    "label": "キャッシュバックランク",
+    "progress": "次のランクまでの進捗",
+    "next": "あと{amount}のご利用で{tier}に到達します（キャッシュバック{pct}）。",
+    "top": "最上位ランクです。",
+    "spent_one": "過去1か月のご利用額：{amount}",
+    "spent_other": "過去{count}か月のご利用額：{amount}"
+  },
+  "expiring": {
+    "line": "{amount}のキャッシュバックは{date}に失効します",
+    "note_one": "キャッシュバックと紹介クレジットは優先的に使われ、獲得から{count}日後に失効します。チャージ分は失効しません。",
+    "note_other": "キャッシュバックと紹介クレジットは優先的に使われ、獲得から{count}日後に失効します。チャージ分は失効しません。"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "eSIM-et e mia"
+  },
+  "page": {
+    "title": "eSIM-et e mia",
+    "empty": "Nuk keni ende asnjë eSIM.",
+    "browse": "Shiko paketat"
+  },
+  "card": {
+    "iccid": "eSIM · ICCID {iccid}",
+    "test": "eSIM testi — lëshuar në modalitetin e testit, nuk do të lidhet me asnjë rrjet.",
+    "qrAlt": "Kodi QR i eSIM-it",
+    "installIos": "Instalo në iPhone (me një prekje)",
+    "step1": "Lidhuni me Wi-Fi.",
+    "step2": "<b>iPhone:</b> prekni butonin më sipër ose shkoni te Settings › Cellular › Add eSIM › Use QR Code.",
+    "step3": "<b>Android:</b> Cilësimet › Rrjeti dhe interneti › Kartat SIM › Shto eSIM, pastaj skanoni kodin QR.",
+    "step4": "Në mbërritje: aktivizojeni këtë linjë për të dhënat celulare dhe aktivizoni për të <b>roaming-un e të dhënave</b>.",
+    "showManual": "Shfaq të dhënat për instalim manual",
+    "hideManual": "Fshih të dhënat për instalim manual",
+    "smdp": "Adresa SM-DP+",
+    "activation": "Kodi i aktivizimit"
+  },
+  "status": {
+    "pending": "Në pritje",
+    "issued": "Gati për instalim",
+    "released": "Gati për instalim",
+    "installed": "I instaluar",
+    "active": "Aktiv",
+    "inactive": "Joaktiv",
+    "suspended": "I pezulluar",
+    "depleted": "Interneti u shpenzua",
+    "expired": "I skaduar",
+    "cancelled": "I anuluar"
+  }
+}

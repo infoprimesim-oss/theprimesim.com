@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Kasse"
+  },
+  "page": {
+    "notFound": "Tarif nicht gefunden",
+    "backToPlans": "Zurück zu den Tarifen",
+    "allPlans": "Alle Tarife"
+  },
+  "coverage": {
+    "country": "Lokaler Tarif",
+    "global": "Globaler Tarif",
+    "region": "Regionaler Tarif"
+  },
+  "facts": {
+    "data": "Daten",
+    "validity": "Gültigkeit",
+    "network": "Netz"
+  },
+  "info": {
+    "fairUse": "Fair Use: volle Geschwindigkeit bis {gb}, danach reduzierte Geschwindigkeit.",
+    "covers_one": "Gilt für {count} Reiseziel: {list}",
+    "covers_other": "Gilt für {count} Reiseziele: {list}"
+  },
+  "before": {
+    "title": "Vor dem Kauf",
+    "i1": "Ihr Telefon muss eSIM unterstützen und darf keine Netzsperre haben.",
+    "i2": "Die Gültigkeit beginnt, sobald sich der Tarif erstmals in einem abgedeckten Reiseziel verbindet.",
+    "i3": "Nur Daten — behalten Sie Ihre eigene SIM für Anrufe und SMS."
+  },
+  "summary": {
+    "title": "Bestellübersicht",
+    "promo": "Gutscheincode {code}",
+    "useWallet": "Wallet verwenden ({amount})",
+    "payByCard": "Mit Karte zahlen"
+  },
+  "promo": {
+    "label": "Gutscheincode",
+    "apply": "Anwenden",
+    "checking": "Wird geprüft…",
+    "appliedCashback": "Code angewendet: +{pct} zusätzliches Cashback.",
+    "appliedDiscount": "Code angewendet: −{amount}."
+  },
+  "promoErr": {
+    "promo_invalid": "Diesen Gutscheincode gibt es nicht.",
+    "promo_inactive": "Dieser Gutscheincode ist nicht mehr aktiv.",
+    "promo_not_started": "Dieser Gutscheincode ist noch nicht gültig.",
+    "promo_expired": "Dieser Gutscheincode ist abgelaufen.",
+    "promo_min_order": "Dieser Tarif erreicht den Mindestbestellwert des Codes nicht.",
+    "promo_exhausted": "Dieser Gutscheincode wurde bereits vollständig eingelöst.",
+    "promo_already_used": "Sie haben diesen Gutscheincode bereits verwendet.",
+    "promo_unavailable": "Für diese Bestellung kann kein Gutscheincode verwendet werden."
+  },
+  "pay": {
+    "earn": "Sie erhalten {amount} Cashback ({pct}) in Ihr Wallet.",
+    "earnTier": "Sie erhalten {amount} Cashback ({pct}, Stufe {tier}) in Ihr Wallet.",
+    "agree": "Ich akzeptiere die <a>AGB</a> und die <r>Erstattungsrichtlinie</r>.",
+    "processing": "Wird verarbeitet…",
+    "pay": "{amount} bezahlen",
+    "getEsim": "Meine eSIM holen",
+    "secure": "Sichere Zahlung über Stripe. Testmodus: Karte 4242 4242 4242 4242, beliebiges künftiges Datum, beliebige Prüfziffer."
+  }
+}

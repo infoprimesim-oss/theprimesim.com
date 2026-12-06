@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "账户"
+  },
+  "signin": {
+    "title": "登录 PrimeSIM",
+    "newHere": "第一次来？登录即自动创建账户。",
+    "noPassword": "无需密码——我们会通过电子邮件向您发送安全登录链接。",
+    "email": "电子邮箱",
+    "send": "发送登录链接",
+    "sent": "我们已向 {email} 发送登录链接，请在本设备上打开。",
+    "agree": "继续即表示您同意<a>服务条款</a>和<p>隐私政策</p>。"
+  },
+  "social": {
+    "cta": "使用 {name} 继续",
+    "notEnabled": "该登录方式正在开通中——请暂时使用电子邮箱登录。",
+    "cancelled": "登录已取消。您可以重试或使用电子邮箱。",
+    "failed": "无法通过该方式登录。请重试或使用电子邮箱。",
+    "or": "或"
+  },
+  "page": {
+    "title": "您的账户",
+    "walletBalance": "钱包余额",
+    "walletLink": "充值或查看记录",
+    "cashback": "返现",
+    "cashbackSub": "每笔银行卡支付均返现至钱包",
+    "esims": "我的 eSIM",
+    "esimsLink": "安装与管理",
+    "signOut": "退出登录"
+  },
+  "invite": {
+    "title": "邀请好友，赚取 {amount}",
+    "text": "好友通过您的链接完成首次购买后，{amount} 将存入您的钱包。",
+    "copy": "复制链接",
+    "copied": "已复制"
+  },
+  "referral": {
+    "title": "有邀请码吗？",
+    "text": "请在首次购买前使用。",
+    "placeholder": "例如 C348AF05",
+    "apply": "使用",
+    "applied": "邀请码已生效。"
+  }
+}

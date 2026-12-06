@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Porosia juaj"
+  },
+  "state": {
+    "confirming": "Po konfirmojmë pagesën tuaj me Stripe…",
+    "notConfirmed": "Pagesa nuk është konfirmuar ende. Nëse ju është mbajtur shuma, eSIM-i do të shfaqet së shpejti te eSIM-et e mia.",
+    "missing": "Porosia nuk u gjet.",
+    "orderNo": "Porosia {no}"
+  },
+  "error": {
+    "title": "Diçka kërkon vëmendjen tuaj",
+    "contact": "Kontaktoni mbështetjen"
+  },
+  "cancelled": {
+    "title": "Pagesa u anulua",
+    "text": "Nuk është mbajtur asnjë shumë. Mund të provoni përsëri.",
+    "retry": "Provo pagesën përsëri"
+  },
+  "pending": {
+    "title": "Në pritje të pagesës",
+    "complete": "Përfundo pagesën"
+  },
+  "done": {
+    "title": "eSIM-i juaj është gati 🎉",
+    "total": "Totali {amount}",
+    "paid": "Paguar: {list}",
+    "wallet": "portofol {amount}",
+    "card": "kartë {amount}",
+    "cashback": "<b>{amount} cashback</b> u shtua në portofolin tuaj",
+    "find": "Këtë eSIM mund ta gjeni gjithmonë te <a>eSIM-et e mia</a>. Ju duhet ndihmë? <s>Asistenti ynë 24/7</s> është këtu."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Siparişiniz"
+  },
+  "state": {
+    "confirming": "Ödemeniz Stripe ile doğrulanıyor…",
+    "notConfirmed": "Ödeme henüz doğrulanmadı. Kartınızdan tutar çekildiyse eSIM'iniz kısa süre içinde eSIM'lerim sayfasında görünecek.",
+    "missing": "Sipariş bulunamadı.",
+    "orderNo": "Sipariş {no}"
+  },
+  "error": {
+    "title": "Dikkat edilmesi gereken bir durum var",
+    "contact": "Destek ile iletişime geçin"
+  },
+  "cancelled": {
+    "title": "Ödeme iptal edildi",
+    "text": "Hesabınızdan para çekilmedi. Tekrar deneyebilirsiniz.",
+    "retry": "Ödemeyi tekrar dene"
+  },
+  "pending": {
+    "title": "Ödeme bekleniyor",
+    "complete": "Ödemeyi tamamla"
+  },
+  "done": {
+    "title": "eSIM'iniz hazır 🎉",
+    "total": "Toplam {amount}",
+    "paid": "Ödeme: {list}",
+    "wallet": "cüzdan {amount}",
+    "card": "kart {amount}",
+    "cashback": "Cüzdanınıza <b>{amount} cashback</b> eklendi",
+    "find": "Bu eSIM'i her zaman <a>eSIM'lerim</a> sayfasında bulabilirsiniz. Yardım mı gerekiyor? <s>7/24 asistanımız</s> yanınızda."
+  }
+}

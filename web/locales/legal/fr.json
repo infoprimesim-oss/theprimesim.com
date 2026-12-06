@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "terms": "Conditions générales",
+    "privacy": "Politique de confidentialité",
+    "refund": "Politique de remboursement"
+  },
+  "note": {
+    "binding": "Version juridiquement contraignante : anglais",
+    "bindingText": "Le texte ci-dessous est affiché en anglais, la version juridiquement contraignante. Les titres sont traduits pour votre confort.",
+    "translated": "Cette traduction est fournie pour votre confort. En cas de divergence, la version anglaise fait foi.",
+    "viewEnglish": "Lire la version anglaise"
+  },
+  "terms": {
+    "title": "Conditions générales"
+  },
+  "privacy": {
+    "title": "Politique de confidentialité",
+    "updated": "Dernière mise à jour : {date}"
+  },
+  "privacyH": {
+    "collect": "Données que nous collectons",
+    "why": "Pourquoi nous les utilisons",
+    "ai": "Assistance assistée par IA",
+    "share": "Avec qui nous partageons les données",
+    "keep": "Combien de temps nous les conservons",
+    "rights": "Vos droits",
+    "contact": "Contact"
+  },
+  "refund": {
+    "title": "Politique de remboursement",
+    "updated": "Dernière mise à jour : {date} (remboursement des eSIM non utilisées)",
+    "partOf": "Fait partie des <a>Conditions générales</a> (article 5.4)"
+  },
+  "refundH": {
+    "when": "Quand vous avez droit à une réparation",
+    "not": "Non couvert",
+    "how": "Comment faire une demande"
+  }
+}

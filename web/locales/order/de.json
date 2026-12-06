@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Ihre Bestellung"
+  },
+  "state": {
+    "confirming": "Ihre Zahlung wird bei Stripe bestätigt…",
+    "notConfirmed": "Die Zahlung ist noch nicht bestätigt. Falls Ihre Karte belastet wurde, erscheint Ihre eSIM in Kürze unter „Meine eSIMs“.",
+    "missing": "Bestellung nicht gefunden.",
+    "orderNo": "Bestellung {no}"
+  },
+  "error": {
+    "title": "Hier ist etwas zu klären",
+    "contact": "Support kontaktieren"
+  },
+  "cancelled": {
+    "title": "Zahlung abgebrochen",
+    "text": "Es wurde kein Geld abgebucht. Sie können es erneut versuchen.",
+    "retry": "Zahlung erneut versuchen"
+  },
+  "pending": {
+    "title": "Warten auf Zahlung",
+    "complete": "Zahlung abschließen"
+  },
+  "done": {
+    "title": "Ihre eSIM ist bereit 🎉",
+    "total": "Gesamt {amount}",
+    "paid": "Bezahlt: {list}",
+    "wallet": "Wallet {amount}",
+    "card": "Karte {amount}",
+    "cashback": "<b>{amount} Cashback</b> wurden Ihrem Wallet gutgeschrieben",
+    "find": "Diese eSIM finden Sie jederzeit unter <a>Meine eSIMs</a>. Brauchen Sie Hilfe? Unser <s>Assistent ist rund um die Uhr</s> für Sie da."
+  }
+}

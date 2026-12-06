@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "ご購入手続き"
+  },
+  "page": {
+    "notFound": "プランが見つかりません",
+    "backToPlans": "プラン一覧に戻る",
+    "allPlans": "すべてのプラン"
+  },
+  "coverage": {
+    "country": "ローカルプラン",
+    "global": "グローバルプラン",
+    "region": "周遊プラン"
+  },
+  "facts": {
+    "data": "データ",
+    "validity": "有効期間",
+    "network": "ネットワーク"
+  },
+  "info": {
+    "fairUse": "フェアユース：{gb}までは最大速度、その後は低速になります。",
+    "covers_one": "対象の渡航先は{count}か所：{list}",
+    "covers_other": "対象の渡航先は{count}か所：{list}"
+  },
+  "before": {
+    "title": "ご購入前に",
+    "i1": "お使いのスマートフォンがeSIMに対応し、SIMロックが解除されている必要があります。",
+    "i2": "有効期間は、対象の渡航先でプランが初めて接続された時点から始まります。",
+    "i3": "データ通信専用です。通話とSMSにはお手持ちのSIMをご利用ください。"
+  },
+  "summary": {
+    "title": "ご注文内容",
+    "promo": "プロモコード {code}",
+    "useWallet": "ウォレットを使う（{amount}）",
+    "payByCard": "カードでのお支払い"
+  },
+  "promo": {
+    "label": "プロモコード",
+    "apply": "適用",
+    "checking": "確認中…",
+    "appliedCashback": "コードを適用しました：キャッシュバック +{pct}。",
+    "appliedDiscount": "コードを適用しました：−{amount}。"
+  },
+  "promoErr": {
+    "promo_invalid": "このプロモコードは存在しません。",
+    "promo_inactive": "このプロモコードは現在ご利用いただけません。",
+    "promo_not_started": "このプロモコードはまだ有効期間前です。",
+    "promo_expired": "このプロモコードは有効期限が切れています。",
+    "promo_min_order": "このプランはコードの最低注文金額に達していません。",
+    "promo_exhausted": "このプロモコードは利用上限に達しました。",
+    "promo_already_used": "このプロモコードはすでにご利用済みです。",
+    "promo_unavailable": "このご注文にはプロモコードを追加できません。"
+  },
+  "pay": {
+    "earn": "ウォレットに{amount}のキャッシュバック（{pct}）が付与されます。",
+    "earnTier": "ウォレットに{amount}のキャッシュバック（{pct}、{tier}ランク）が付与されます。",
+    "agree": "<a>利用規約</a>と<r>返金ポリシー</r>に同意します。",
+    "processing": "処理中…",
+    "pay": "{amount}を支払う",
+    "getEsim": "eSIMを受け取る",
+    "secure": "Stripeによる安全な決済。テストモード：カード番号 4242 4242 4242 4242、有効期限は将来の任意の日付、CVCは任意。"
+  }
+}

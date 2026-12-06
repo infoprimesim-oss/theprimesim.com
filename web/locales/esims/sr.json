@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Moji eSIM-ovi"
+  },
+  "page": {
+    "title": "Moji eSIM-ovi",
+    "empty": "Još nemate eSIM.",
+    "browse": "Pogledaj pakete"
+  },
+  "card": {
+    "iccid": "eSIM · ICCID {iccid}",
+    "test": "Test eSIM — izdat u test režimu, neće se povezati na mrežu.",
+    "qrAlt": "QR kod za eSIM",
+    "installIos": "Instaliraj na iPhone (jedan dodir)",
+    "step1": "Povežite se na Wi-Fi.",
+    "step2": "<b>iPhone:</b> dodirnite dugme iznad ili idite na Settings › Cellular › Add eSIM › Use QR Code.",
+    "step3": "<b>Android:</b> Podešavanja › Mreža i internet › SIM kartice › Dodaj eSIM, pa skenirajte QR kod.",
+    "step4": "Po dolasku: uključite ovu liniju za mobilne podatke i omogućite joj <b>prenos podataka u romingu</b>.",
+    "showManual": "Prikaži podatke za ručnu instalaciju",
+    "hideManual": "Sakrij podatke za ručnu instalaciju",
+    "smdp": "SM-DP+ adresa",
+    "activation": "Aktivacioni kod"
+  },
+  "status": {
+    "pending": "Na čekanju",
+    "issued": "Spreman za instalaciju",
+    "released": "Spreman za instalaciju",
+    "installed": "Instaliran",
+    "active": "Aktivan",
+    "inactive": "Neaktivan",
+    "suspended": "Suspendovan",
+    "depleted": "Internet potrošen",
+    "expired": "Istekao",
+    "cancelled": "Otkazan"
+  }
+}

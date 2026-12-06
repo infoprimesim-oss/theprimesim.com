@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Llogaria"
+  },
+  "signin": {
+    "title": "Hyni në PrimeSIM",
+    "newHere": "Jeni i ri këtu? Duke hyrë krijohet llogaria juaj.",
+    "noPassword": "Nuk nevojitet fjalëkalim — ju dërgojmë me email një lidhje të sigurt hyrjeje.",
+    "email": "Email",
+    "send": "Dërgo lidhjen e hyrjes",
+    "sent": "Dërguam një lidhje hyrjeje te {email}. Hapeni në këtë pajisje.",
+    "agree": "Duke vazhduar, pranoni <a>Kushtet</a> dhe <p>Politikën e privatësisë</p>."
+  },
+  "social": {
+    "cta": "Vazhdo me {name}",
+    "notEnabled": "Ky opsion hyrjeje po aktivizohet — për momentin përdorni email-in.",
+    "cancelled": "Hyrja u anulua. Mund të provoni përsëri ose të përdorni email-in.",
+    "failed": "Nuk arritëm t'ju identifikojmë me këtë opsion. Provoni përsëri ose përdorni email-in.",
+    "or": "ose"
+  },
+  "page": {
+    "title": "Llogaria juaj",
+    "walletBalance": "Gjendja e portofolit",
+    "walletLink": "Rimbush ose shiko historikun",
+    "cashback": "Cashback",
+    "cashbackSub": "nga çdo pagesë me kartë, kthehet në portofolin tuaj",
+    "esims": "eSIM-et e mia",
+    "esimsLink": "Instalo dhe menaxho",
+    "signOut": "Dil"
+  },
+  "invite": {
+    "title": "Ftoni miqtë dhe fitoni {amount}",
+    "text": "Kur një mik bën blerjen e parë me lidhjen tuaj, {amount} shkojnë në portofolin tuaj.",
+    "copy": "Kopjo lidhjen",
+    "copied": "U kopjua"
+  },
+  "referral": {
+    "title": "Keni një kod ftese?",
+    "text": "Zbatojeni para blerjes së parë.",
+    "placeholder": "p.sh. C348AF05",
+    "apply": "Zbato",
+    "applied": "Kodi i ftesës u zbatua."
+  }
+}

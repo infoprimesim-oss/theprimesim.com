@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Mes eSIM"
+  },
+  "page": {
+    "title": "Mes eSIM",
+    "empty": "Aucune eSIM pour le moment.",
+    "browse": "Voir les forfaits"
+  },
+  "card": {
+    "iccid": "eSIM · ICCID {iccid}",
+    "test": "eSIM de test — émise en mode test, elle ne se connectera à aucun réseau.",
+    "qrAlt": "QR code de l'eSIM",
+    "installIos": "Installer sur iPhone (un seul geste)",
+    "step1": "Connectez-vous au Wi-Fi.",
+    "step2": "<b>iPhone :</b> touchez le bouton ci-dessus, ou Réglages › Données cellulaires › Ajouter une eSIM › Utiliser un code QR.",
+    "step3": "<b>Android :</b> Paramètres › Réseau et Internet › Cartes SIM › Ajouter une eSIM, puis scannez le QR code.",
+    "step4": "À l'arrivée : activez cette ligne pour les données mobiles et activez les <b>Données à l'étranger</b> pour celle-ci.",
+    "showManual": "Afficher les détails d'installation manuelle",
+    "hideManual": "Masquer les détails d'installation manuelle",
+    "smdp": "Adresse SM-DP+",
+    "activation": "Code d'activation"
+  },
+  "status": {
+    "pending": "En attente",
+    "issued": "Prête à installer",
+    "released": "Prête à installer",
+    "installed": "Installée",
+    "active": "Active",
+    "inactive": "Inactive",
+    "suspended": "Suspendue",
+    "depleted": "Données épuisées",
+    "expired": "Expirée",
+    "cancelled": "Annulée"
+  }
+}

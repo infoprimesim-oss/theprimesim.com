@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "PrimeSIM — Una eSIM. Oltre 200 destinazioni. Costi di roaming, risolti.",
+    "description": "Piani dati eSIM immediati per oltre 200 destinazioni. Costi di roaming, risolti. Pagamento sicuro con Stripe, consegna immediata via QR, portafoglio con cashback e assistenza IA 24/7. Piattaforma di connettività per compagnie aeree, banche e brand di viaggio.",
+    "ogTitle": "PrimeSIM — Il futuro della connessione",
+    "ogDescription": "Una eSIM. Oltre 200 destinazioni. Costi di roaming, risolti.",
+    "keywords": "eSIM da viaggio, piano dati, roaming, internet mobile all'estero"
+  },
+  "nav": {
+    "main": "Menu principale",
+    "plans": "Piani",
+    "business": "Per le aziende",
+    "help": "Aiuto",
+    "signIn": "Accedi",
+    "profile": "Il tuo profilo",
+    "esims": "Le mie eSIM",
+    "wallet": "Portafoglio",
+    "calls": "Chiamate",
+    "account": "Account",
+    "signOut": "Esci"
+  },
+  "lang": {
+    "label": "Lingua"
+  },
+  "footer": {
+    "tagline": "Il futuro della connessione",
+    "terms": "Termini",
+    "privacy": "Privacy",
+    "refund": "Politica di rimborso",
+    "help": "Centro assistenza",
+    "support": "Supporto"
+  },
+  "ui": {
+    "loading": "Caricamento…",
+    "breadcrumb": "Percorso di navigazione"
+  },
+  "regions": {
+    "europe": "Europa",
+    "asia": "Asia",
+    "balkans": "Balcani",
+    "middleEast": "Medio Oriente",
+    "caribbean": "Caraibi",
+    "northAmerica": "Nord America",
+    "southAmerica": "Sud America",
+    "oceania": "Oceania",
+    "africa": "Africa",
+    "global": "Globale"
+  },
+  "notFound": {
+    "title": "Pagina non trovata",
+    "text": "La pagina che cerchi non esiste o è stata spostata.",
+    "home": "Torna alla home"
+  },
+  "error": {
+    "title": "Qualcosa è andato storto",
+    "text": "Riprova. Se il problema persiste, contatta il nostro team di supporto.",
+    "retry": "Riprova",
+    "generic": "Qualcosa è andato storto. Riprova.",
+    "rateLimit": "Troppi tentativi. Attendi un minuto e riprova.",
+    "network": "Problema di connessione. Controlla la tua connessione a internet e riprova.",
+    "session": "La sessione è scaduta. Accedi di nuovo."
+  },
+  "ticker": {
+    "pause": "Metti in pausa il nastro",
+    "play": "Riavvia il nastro"
+  }
+}

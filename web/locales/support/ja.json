@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "title": "サポート"
+  },
+  "page": {
+    "title": "ヘルプとサポート",
+    "intro": "アシスタントが24時間365日、お客様の言語でお答えし、必要に応じて担当者に引き継ぎます。<a>support@primesimobile.com</a> へのメールも受け付けています。",
+    "signin": "eSIMとご注文を確認できるよう、<a>ログイン</a>してください。",
+    "new": "新しい会話",
+    "empty": "何でもご質問ください：eSIMのインストール、つながらない、チャージ、プラン選びなど",
+    "typing": "入力中…",
+    "handoff": "サポート担当者に通知しました。こちらで返信します。",
+    "placeholder": "メッセージを入力…",
+    "send": "送信",
+    "helpCenter": "すぐに答えを知りたいですか？<a>ヘルプセンター</a>をご覧ください。"
+  },
+  "who": {
+    "customer": "あなた",
+    "ai": "PrimeSIMアシスタント",
+    "agent": "PrimeSIMサポート",
+    "system": "システム"
+  },
+  "status": {
+    "open": "対応中",
+    "pending": "保留中",
+    "in_progress": "処理中",
+    "waiting_customer": "お客様の返信待ち",
+    "escalated": "担当チーム対応中",
+    "resolved": "解決済み",
+    "closed": "終了"
+  }
+}

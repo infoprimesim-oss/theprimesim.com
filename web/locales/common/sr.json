@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "PrimeSIM — Jedan eSIM. Više od 200 destinacija. Troškovi rominga, rešeni.",
+    "description": "eSIM paketi interneta odmah dostupni za više od 200 destinacija. Troškovi rominga, rešeni. Bezbedno plaćanje preko Stripe-a, trenutna isporuka QR kodom, novčanik sa cashback-om i AI podrška 24/7. Platforma za povezivanje za avio-kompanije, banke i turističke brendove.",
+    "ogTitle": "PrimeSIM — Budućnost povezivanja",
+    "ogDescription": "Jedan eSIM. Više od 200 destinacija. Troškovi rominga, rešeni.",
+    "keywords": "eSIM za putovanja, paket interneta, roming, mobilni internet u inostranstvu"
+  },
+  "nav": {
+    "main": "Glavni meni",
+    "plans": "Paketi",
+    "business": "Za kompanije",
+    "help": "Pomoć",
+    "signIn": "Prijava",
+    "profile": "Vaš profil",
+    "esims": "Moji eSIM-ovi",
+    "wallet": "Novčanik",
+    "calls": "Pozivi",
+    "account": "Nalog",
+    "signOut": "Odjava"
+  },
+  "lang": {
+    "label": "Jezik"
+  },
+  "footer": {
+    "tagline": "Budućnost povezivanja",
+    "terms": "Uslovi",
+    "privacy": "Privatnost",
+    "refund": "Politika povraćaja",
+    "help": "Centar za pomoć",
+    "support": "Podrška"
+  },
+  "ui": {
+    "loading": "Učitavanje…",
+    "breadcrumb": "Putanja stranice"
+  },
+  "regions": {
+    "europe": "Evropa",
+    "asia": "Azija",
+    "balkans": "Balkan",
+    "middleEast": "Bliski istok",
+    "caribbean": "Karibi",
+    "northAmerica": "Severna Amerika",
+    "southAmerica": "Južna Amerika",
+    "oceania": "Okeanija",
+    "africa": "Afrika",
+    "global": "Globalno"
+  },
+  "notFound": {
+    "title": "Stranica nije pronađena",
+    "text": "Stranica koju tražite ne postoji ili je premeštena.",
+    "home": "Nazad na početnu"
+  },
+  "error": {
+    "title": "Nešto nije u redu",
+    "text": "Pokušajte ponovo. Ako se problem nastavi, obratite se našem timu podrške.",
+    "retry": "Pokušaj ponovo",
+    "generic": "Nešto nije u redu. Pokušajte ponovo.",
+    "rateLimit": "Previše pokušaja. Sačekajte minut i pokušajte ponovo.",
+    "network": "Problem sa vezom. Proverite internet i pokušajte ponovo.",
+    "session": "Sesija je istekla. Prijavite se ponovo."
+  },
+  "ticker": {
+    "pause": "Pauziraj traku",
+    "play": "Pokreni traku"
+  }
+}

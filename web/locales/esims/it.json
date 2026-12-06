@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Le mie eSIM"
+  },
+  "page": {
+    "title": "Le mie eSIM",
+    "empty": "Nessuna eSIM per ora.",
+    "browse": "Scopri i piani"
+  },
+  "card": {
+    "iccid": "eSIM · ICCID {iccid}",
+    "test": "eSIM di test: emessa in modalità di test, non si connetterà a nessuna rete.",
+    "qrAlt": "Codice QR dell'eSIM",
+    "installIos": "Installa su iPhone (un tocco)",
+    "step1": "Connettiti al Wi-Fi.",
+    "step2": "<b>iPhone:</b> tocca il pulsante qui sopra oppure vai su Impostazioni › Cellulare › Aggiungi eSIM › Usa codice QR.",
+    "step3": "<b>Android:</b> Impostazioni › Rete e Internet › SIM › Aggiungi eSIM, poi scansiona il codice QR.",
+    "step4": "All'arrivo: attiva questa linea per i dati mobili e abilita il <b>Roaming dati</b> su di essa.",
+    "showManual": "Mostra i dati per l'installazione manuale",
+    "hideManual": "Nascondi i dati per l'installazione manuale",
+    "smdp": "Indirizzo SM-DP+",
+    "activation": "Codice di attivazione"
+  },
+  "status": {
+    "pending": "In attesa",
+    "issued": "Pronta da installare",
+    "released": "Pronta da installare",
+    "installed": "Installata",
+    "active": "Attiva",
+    "inactive": "Non attiva",
+    "suspended": "Sospesa",
+    "depleted": "Dati esauriti",
+    "expired": "Scaduta",
+    "cancelled": "Annullata"
+  }
+}

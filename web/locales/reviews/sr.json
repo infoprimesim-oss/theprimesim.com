@@ -1,0 +1,44 @@
+{
+  "home": {
+    "title": "Šta kažu putnici",
+    "intro": "Prave recenzije verifikovanih PrimeSIM korisnika — i dobre i loše. Svaka recenzija potiče iz završene porudžbine.",
+    "outOf": "od 5",
+    "count_one": "{count} verifikovana recenzija",
+    "count_other": "{count} verifikovanih recenzija",
+    "label": "Recenzije korisnika",
+    "pause": "Pauziraj traku sa recenzijama",
+    "play": "Pokreni traku sa recenzijama",
+    "count_few": "{count} verifikovane recenzije"
+  },
+  "card": {
+    "verified": "Verifikovana kupovina",
+    "anonymous": "Anonimni putnik",
+    "stars": "{n} od 5 zvezdica"
+  },
+  "prompt": {
+    "title": "Kakva je bila veza na putovanju?",
+    "intro": "Ocenite svoj eSIM. Recenzija se objavljuje nakon kratke provere našeg tima — bila pozitivna ili negativna.",
+    "rating": "Vaša ocena",
+    "titleLabel": "Naslov (opciono)",
+    "titlePh": "npr. Proradio je čim sam sleteo",
+    "bodyLabel": "Vaša recenzija (opciono)",
+    "bodyPh": "Pokrivenost, brzina, podešavanje, podrška… Molimo vas da ne navodite brojeve telefona, e-adrese ni linkove.",
+    "anonymous": "Objavi kao „Anonimni putnik“",
+    "submit": "Pošalji recenziju",
+    "sending": "Slanje…",
+    "later": "Ne sada",
+    "pickRating": "Izaberite od 1 do 5 zvezdica.",
+    "thanks": "Hvala! Vaša recenzija će se pojaviti nakon moderacije.",
+    "pending": "Vaša recenzija čeka moderaciju.",
+    "published": "Vaša recenzija je objavljena. Hvala!",
+    "rejected": "Vaša recenzija nije objavljena.",
+    "reason": "Razlog",
+    "edit": "Izmeni",
+    "error": "Slanje recenzije nije uspelo. Pokušajte ponovo.",
+    "order": "Porudžbina {no}",
+    "star_one": "{count} zvezdica",
+    "star_other": "{count} zvezdica",
+    "shownAs": "Prikazano kao „{name}“",
+    "star_few": "{count} zvezdice"
+  }
+}

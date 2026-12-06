@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "PrimeSIM — Eine eSIM. Über 200 Reiseziele. Roaminggebühren gelöst.",
+    "description": "Sofort verfügbare eSIM-Datentarife für über 200 Reiseziele. Schluss mit Roaminggebühren. Sichere Zahlung über Stripe, sofortige QR-Zustellung, Cashback-Wallet und KI-Support rund um die Uhr. Konnektivitätsplattform für Airlines, Banken und Reisemarken.",
+    "ogTitle": "PrimeSIM — Die Zukunft der Verbindung",
+    "ogDescription": "Eine eSIM. Über 200 Reiseziele. Roaminggebühren gelöst.",
+    "keywords": "Reise-eSIM, Datentarif, Roaming, mobiles Internet im Ausland"
+  },
+  "nav": {
+    "main": "Hauptmenü",
+    "plans": "Tarife",
+    "business": "Für Unternehmen",
+    "help": "Hilfe",
+    "signIn": "Anmelden",
+    "profile": "Ihr Profil",
+    "esims": "Meine eSIMs",
+    "wallet": "Wallet",
+    "calls": "Anrufe",
+    "account": "Konto",
+    "signOut": "Abmelden"
+  },
+  "lang": {
+    "label": "Sprache"
+  },
+  "footer": {
+    "tagline": "Die Zukunft der Verbindung",
+    "terms": "AGB",
+    "privacy": "Datenschutz",
+    "refund": "Erstattungsrichtlinie",
+    "help": "Hilfecenter",
+    "support": "Support"
+  },
+  "ui": {
+    "loading": "Wird geladen…",
+    "breadcrumb": "Navigationspfad"
+  },
+  "regions": {
+    "europe": "Europa",
+    "asia": "Asien",
+    "balkans": "Balkan",
+    "middleEast": "Naher Osten",
+    "caribbean": "Karibik",
+    "northAmerica": "Nordamerika",
+    "southAmerica": "Südamerika",
+    "oceania": "Ozeanien",
+    "africa": "Afrika",
+    "global": "Weltweit"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "text": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "home": "Zur Startseite"
+  },
+  "error": {
+    "title": "Etwas ist schiefgelaufen",
+    "text": "Bitte versuchen Sie es erneut. Wenn das Problem weiter besteht, wenden Sie sich an unser Support-Team.",
+    "retry": "Erneut versuchen",
+    "generic": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+    "rateLimit": "Zu viele Versuche. Bitte warten Sie eine Minute und versuchen Sie es erneut.",
+    "network": "Verbindungsproblem. Prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.",
+    "session": "Ihre Sitzung ist abgelaufen. Bitte melden Sie sich erneut an."
+  },
+  "ticker": {
+    "pause": "Laufband anhalten",
+    "play": "Laufband starten"
+  }
+}

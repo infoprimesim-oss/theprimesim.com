@@ -1,0 +1,177 @@
+{
+  "hero": {
+    "eyebrow": "Configurazione con un tocco • Supporto 24/7",
+    "title": "Una eSIM. Oltre 200 destinazioni. Costi di roaming, risolti.",
+    "subtitle": "Con PrimeSIM porti con te la connessione, non la linea. Vai online in meno di un minuto con l'attivazione immediata dell'eSIM, risparmia fino al 70% sui costi di roaming e conta su un supporto multilingue 24/7: tutto su un'unica piattaforma.",
+    "searchLabel": "Cerca destinazioni",
+    "searchPlaceholder": "Dove vai? es. Turchia, Europa, Dubai… o un codice paese come TR",
+    "ctaPlans": "Scopri i piani",
+    "ctaCompat": "Verifica la compatibilità del dispositivo"
+  },
+  "stats": {
+    "label": "PrimeSIM in numeri",
+    "items": [
+      {
+        "value": "100k+",
+        "label": "Attivazioni eSIM riuscite"
+      },
+      {
+        "value": "200+",
+        "label": "Destinazioni nel mondo"
+      },
+      {
+        "value": "99,9%",
+        "label": "Disponibilità della rete"
+      },
+      {
+        "value": "",
+        "label": "Infrastruttura conforme alle normative"
+      }
+    ]
+  },
+  "ticker": {
+    "label": "Promozioni e funzionalità",
+    "pause": "Metti in pausa il nastro delle promozioni",
+    "play": "Riavvia il nastro delle promozioni"
+  },
+  "campaigns": {
+    "cashback": {
+      "badge": "Cashback",
+      "text": "5–10% di cashback su ogni acquisto con carta: livelli Silver, Gold e Platinum"
+    },
+    "referral": {
+      "text": "Invita un amico: 3 $ di bonus nel portafoglio al suo primo acquisto"
+    },
+    "promo": {
+      "text": "Codici promozionali accettati al pagamento"
+    },
+    "coverage": {
+      "text": "Oltre 200 destinazioni · consegna immediata via QR"
+    },
+    "unlimited": {
+      "text": "Piani illimitati con 50 GB di uso corretto"
+    },
+    "support": {
+      "text": "Supporto IA 24/7 nella tua lingua"
+    },
+    "crypto": {
+      "badge": "Presto",
+      "text": "Pagamenti in criptovalute: in arrivo"
+    }
+  },
+  "preview": {
+    "pill": "Anteprima",
+    "text": "Modalità di test: i pagamenti usano carte di test Stripe (4242 4242 4242 4242) e le eSIM sono profili di test che non si connettono. Le vendite reali apriranno quando il nostro partner di rete sarà collegato."
+  },
+  "plans": {
+    "popular": "eSIM internazionali",
+    "popularIntro": "Piani eSIM intelligenti per le destinazioni più richieste. Che sia una gita di un giorno o un viaggio di lavoro di un mese, PrimeSIM sceglie per te la migliore combinazione di dati, prezzo e operatore locale. Tu decidi solo dove andare.",
+    "results": "Piani per “{q}”",
+    "loading": "Caricamento dei piani…",
+    "none": "Nessun piano trovato per “{q}”.",
+    "buy": "Acquista",
+    "buyLabel": "Acquista {name}"
+  },
+  "how": {
+    "title": "Vai online in 3 semplici passaggi",
+    "intro": "PrimeSIM rende la configurazione dell'eSIM semplice e veloce per tutti. Bastano tre passaggi.",
+    "steps": [
+      {
+        "title": "Scegli un piano",
+        "body": "Seleziona il Paese o la regione in cui vai, poi la quantità di dati e la durata adatte al tuo viaggio. Tutti i piani disponibili in un'unica schermata."
+      },
+      {
+        "title": "Scansiona il codice QR",
+        "body": "Dopo l'acquisto, il codice QR è pronto nel tuo account PrimeSIM. L'eSIM si aggiunge alle impostazioni del dispositivo in pochi tocchi; su iPhone ne basta uno."
+      },
+      {
+        "title": "Connettiti al 4G o al 5G",
+        "body": "La tua linea è pronta appena l'aereo atterra."
+      }
+    ]
+  },
+  "benefits": {
+    "title": "Perché PrimeSIM?",
+    "items": [
+      {
+        "title": "Instradamento intelligente Phoenix",
+        "body": "PrimeSIM si collega a più operatori in ogni Paese e bilancia in modo dinamico qualità e prezzo. Quando acquisti un'eSIM con un tocco, centinaia di opzioni vengono valutate per te dietro le quinte."
+      },
+      {
+        "title": "Nessun costo nascosto, nessuna sorpresa in bolletta",
+        "body": "Vedi con chiarezza tutte le tasse e i costi prima di pagare. L'importo che scegli è l'importo che paghi."
+      },
+      {
+        "title": "Attivazione immediata",
+        "body": "Niente spedizioni, niente SIM fisica, niente attese. Scansiona un codice QR, conferma pochi passaggi e la tua eSIM è pronta. La linea ti aspetta all'atterraggio."
+      },
+      {
+        "title": "Supporto globale 24/7",
+        "body": "Ovunque tu sia e a qualsiasi ora, il nostro team di supporto è a un messaggio di distanza, in più lingue, tra cui turco e inglese."
+      },
+      {
+        "title": "Portafoglio con cashback",
+        "body": "Recupera il 5–10% della parte pagata con carta di ogni ordine (livelli Silver, Gold e Platinum) e spendilo per il prossimo piano."
+      },
+      {
+        "title": "Piani illimitati",
+        "body": "Piani dati illimitati con una politica di uso corretto di 50 GB per chi consuma molto."
+      }
+    ]
+  },
+  "flags": {
+    "title": "Destinazioni più richieste",
+    "label": "Destinazioni più richieste",
+    "pause": "Metti in pausa il nastro delle destinazioni",
+    "play": "Riavvia il nastro delle destinazioni"
+  },
+  "business": {
+    "kicker": "PrimeSIM per le aziende",
+    "title": "Pensato per compagnie aeree, OTA e team globali",
+    "intro": "PrimeSIM è un livello di connettività interamente digitale che riduce in modo significativo i costi di roaming di aziende e partner. I tuoi team, clienti e ospiti hanno accesso a internet sicuro e conveniente in tutto il mondo da un'unica piattaforma.",
+    "cards": [
+      {
+        "title": "eSIM integrata",
+        "body": "Integrazione eSIM per compagnie aeree, tour operator e OTA."
+      },
+      {
+        "title": "Portale di gestione",
+        "body": "Un portale di gestione centralizzato con report di utilizzo dettagliati per le linee aziendali."
+      },
+      {
+        "title": "API / SDK",
+        "body": "Integrazione API / SDK nelle tue app e nei tuoi programmi fedeltà."
+      },
+      {
+        "title": "Condivisione dei ricavi",
+        "body": "Modelli flessibili di commissione e condivisione dei ricavi per partnership scalabili."
+      }
+    ],
+    "cta": "Parla con il nostro team partnership",
+    "mailSubject": "Partnership PrimeSIM"
+  },
+  "app": {
+    "kicker": "App PrimeSIM",
+    "title": "Tutte le tue eSIM in tasca",
+    "body": "Gestisci tutte le tue eSIM in un unico posto, controlla i dati residui, ricarica in pochi secondi e contatta il supporto con un tocco. Ovunque tu vada, la tua connessione è sotto il tuo controllo.",
+    "soon": "App per iOS e Android: in arrivo",
+    "web": "Nel frattempo, gestisci le tue eSIM dal web"
+  },
+  "trust": {
+    "label": "I nostri impegni",
+    "items": [
+      {
+        "title": "Pagamento sicuro con Stripe",
+        "body": "I dati della carta sono elaborati da Stripe e mai conservati da PrimeSIM."
+      },
+      {
+        "title": "Supporto IA 24/7",
+        "body": "Aiuto nella tua lingua a qualsiasi ora, con passaggio al nostro team."
+      },
+      {
+        "title": "Consegna immediata via QR",
+        "body": "La tua eSIM è pronta nel tuo account subito dopo il pagamento."
+      }
+    ]
+  }
+}

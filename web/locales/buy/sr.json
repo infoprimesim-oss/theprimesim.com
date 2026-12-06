@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "Plaćanje"
+  },
+  "page": {
+    "notFound": "Paket nije pronađen",
+    "backToPlans": "Nazad na pakete",
+    "allPlans": "Svi paketi"
+  },
+  "coverage": {
+    "country": "Lokalni paket",
+    "global": "Globalni paket",
+    "region": "Regionalni paket"
+  },
+  "facts": {
+    "data": "Internet",
+    "validity": "Važenje",
+    "network": "Mreža"
+  },
+  "info": {
+    "fairUse": "Fer korišćenje: puna brzina do {gb}, zatim smanjena brzina.",
+    "covers_one": "Pokriva {count} destinaciju: {list}",
+    "covers_other": "Pokriva {count} destinacija: {list}",
+    "covers_few": "Pokriva {count} destinacije: {list}"
+  },
+  "before": {
+    "title": "Pre kupovine",
+    "i1": "Telefon mora da podržava eSIM i da ne bude zaključan na operatera.",
+    "i2": "Važenje počinje kada se paket prvi put poveže na mrežu u pokrivenoj destinaciji.",
+    "i3": "Samo internet — za pozive i SMS zadržite svoju SIM karticu."
+  },
+  "summary": {
+    "title": "Pregled porudžbine",
+    "promo": "Promo kod {code}",
+    "useWallet": "Koristi novčanik ({amount})",
+    "payByCard": "Za plaćanje karticom"
+  },
+  "promo": {
+    "label": "Promo kod",
+    "apply": "Primeni",
+    "checking": "Provera…",
+    "appliedCashback": "Kod je primenjen: +{pct} dodatnog cashback-a.",
+    "appliedDiscount": "Kod je primenjen: −{amount}."
+  },
+  "promoErr": {
+    "promo_invalid": "Ovaj promo kod ne postoji.",
+    "promo_inactive": "Ovaj promo kod više nije aktivan.",
+    "promo_not_started": "Ovaj promo kod još ne važi.",
+    "promo_expired": "Ovaj promo kod je istekao.",
+    "promo_min_order": "Ovaj paket ne dostiže minimalni iznos porudžbine za kod.",
+    "promo_exhausted": "Ovaj promo kod je u potpunosti iskorišćen.",
+    "promo_already_used": "Već ste iskoristili ovaj promo kod.",
+    "promo_unavailable": "Promo kod se ne može dodati ovoj porudžbini."
+  },
+  "pay": {
+    "earn": "Dobijate {amount} cashback-a ({pct}) u novčanik.",
+    "earnTier": "Dobijate {amount} cashback-a ({pct}, nivo {tier}) u novčanik.",
+    "agree": "Prihvatam <a>Uslove</a> i <r>Politiku povraćaja</r>.",
+    "processing": "Obrada…",
+    "pay": "Plati {amount}",
+    "getEsim": "Preuzmi moj eSIM",
+    "secure": "Bezbedno plaćanje preko Stripe-a. Test režim: kartica 4242 4242 4242 4242, bilo koji budući datum, bilo koji CVC."
+  }
+}

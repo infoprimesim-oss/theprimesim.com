@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Konto"
+  },
+  "signin": {
+    "title": "Bei PrimeSIM anmelden",
+    "newHere": "Neu hier? Mit der Anmeldung wird Ihr Konto erstellt.",
+    "noPassword": "Kein Passwort nötig — wir senden Ihnen einen sicheren Anmeldelink per E-Mail.",
+    "email": "E-Mail",
+    "send": "Anmeldelink senden",
+    "sent": "Wir haben einen Anmeldelink an {email} gesendet. Öffnen Sie ihn auf diesem Gerät.",
+    "agree": "Mit dem Fortfahren akzeptieren Sie die <a>AGB</a> und die <p>Datenschutzerklärung</p>."
+  },
+  "social": {
+    "cta": "Weiter mit {name}",
+    "notEnabled": "Diese Anmeldeoption wird gerade aktiviert — bitte nutzen Sie vorerst die E-Mail.",
+    "cancelled": "Die Anmeldung wurde abgebrochen. Versuchen Sie es erneut oder nutzen Sie die E-Mail.",
+    "failed": "Die Anmeldung mit dieser Option ist fehlgeschlagen. Versuchen Sie es erneut oder nutzen Sie die E-Mail.",
+    "or": "oder"
+  },
+  "page": {
+    "title": "Ihr Konto",
+    "walletBalance": "Wallet-Guthaben",
+    "walletLink": "Aufladen oder Verlauf ansehen",
+    "cashback": "Cashback",
+    "cashbackSub": "von jeder Kartenzahlung, zurück in Ihr Wallet",
+    "esims": "Meine eSIMs",
+    "esimsLink": "Installieren & verwalten",
+    "signOut": "Abmelden"
+  },
+  "invite": {
+    "title": "Freunde einladen, {amount} erhalten",
+    "text": "Wenn ein Freund über Ihren Link zum ersten Mal kauft, landen {amount} in Ihrem Wallet.",
+    "copy": "Link kopieren",
+    "copied": "Kopiert"
+  },
+  "referral": {
+    "title": "Haben Sie einen Empfehlungscode?",
+    "text": "Lösen Sie ihn vor Ihrem ersten Kauf ein.",
+    "placeholder": "z. B. C348AF05",
+    "apply": "Anwenden",
+    "applied": "Empfehlungscode angewendet."
+  }
+}

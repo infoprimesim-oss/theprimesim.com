@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Pago"
+  },
+  "page": {
+    "notFound": "Plan no encontrado",
+    "backToPlans": "Volver a los planes",
+    "allPlans": "Todos los planes"
+  },
+  "coverage": {
+    "country": "Plan local",
+    "global": "Plan global",
+    "region": "Plan regional"
+  },
+  "facts": {
+    "data": "Datos",
+    "validity": "Validez",
+    "network": "Red"
+  },
+  "info": {
+    "fairUse": "Uso razonable: velocidad máxima hasta {gb}; después, velocidad reducida.",
+    "covers_one": "Cubre {count} destino: {list}",
+    "covers_other": "Cubre {count} destinos: {list}"
+  },
+  "before": {
+    "title": "Antes de comprar",
+    "i1": "Tu teléfono debe ser compatible con eSIM y estar libre de operador.",
+    "i2": "La validez empieza cuando el plan se conecta por primera vez en un destino cubierto.",
+    "i3": "Solo datos: conserva tu propia SIM para llamadas y SMS."
+  },
+  "summary": {
+    "title": "Resumen del pedido",
+    "promo": "Código promocional {code}",
+    "useWallet": "Usar el monedero ({amount})",
+    "payByCard": "A pagar con tarjeta"
+  },
+  "promo": {
+    "label": "Código promocional",
+    "apply": "Aplicar",
+    "checking": "Comprobando…",
+    "appliedCashback": "Código aplicado: +{pct} de cashback extra.",
+    "appliedDiscount": "Código aplicado: −{amount}."
+  },
+  "promoErr": {
+    "promo_invalid": "Este código promocional no existe.",
+    "promo_inactive": "Este código promocional ya no está activo.",
+    "promo_not_started": "Este código promocional aún no es válido.",
+    "promo_expired": "Este código promocional ha caducado.",
+    "promo_min_order": "Este plan no alcanza el pedido mínimo del código.",
+    "promo_exhausted": "Este código promocional ya se ha agotado.",
+    "promo_already_used": "Ya has usado este código promocional.",
+    "promo_unavailable": "No se puede añadir un código promocional a este pedido."
+  },
+  "pay": {
+    "earn": "Ganas {amount} de cashback ({pct}) en tu monedero.",
+    "earnTier": "Ganas {amount} de cashback ({pct}, nivel {tier}) en tu monedero.",
+    "agree": "Acepto las <a>Condiciones</a> y la <r>Política de reembolso</r>.",
+    "processing": "Procesando…",
+    "pay": "Pagar {amount}",
+    "getEsim": "Obtener mi eSIM",
+    "secure": "Pago seguro con Stripe. Modo de prueba: tarjeta 4242 4242 4242 4242, cualquier fecha futura y cualquier CVC."
+  }
+}

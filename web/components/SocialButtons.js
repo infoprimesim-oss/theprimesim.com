@@ -1,26 +1,12 @@
 "use client";
 import { useState } from "react";
 import { supabase, SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY } from "../lib/supabase";
+import { useT } from "../lib/i18n";
 
 // Social sign-in (Supabase Auth OAuth). Provider client IDs / secrets live ONLY in
 // Supabase → Authentication → Providers; see docs/auth-providers.md.
 
-const TEXT = {
-  en: {
-    cta: (name) => `Continue with ${name}`,
-    notEnabled: "This sign-in option is being activated — please use e-mail for now.",
-    cancelled: "Sign-in was cancelled. You can try again or use e-mail.",
-    failed: "We couldn't sign you in with that option. Please try again or use e-mail.",
-    or: "or",
-  },
-  tr: {
-    cta: (name) => `${name} ile devam et`,
-    notEnabled: "Bu giriş seçeneği etkinleştiriliyor — şimdilik lütfen e-posta ile giriş yapın.",
-    cancelled: "Giriş iptal edildi. Tekrar deneyebilir ya da e-posta kullanabilirsiniz.",
-    failed: "Bu seçenekle giriş yapılamadı. Lütfen tekrar deneyin ya da e-posta kullanın.",
-    or: "veya",
-  },
-};
+// Texts: web/locales/account/<lang>.json → social.* (all 12 languages).
 
 const GoogleLogo = () => (
   <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
@@ -73,19 +59,18 @@ function enabledProviders() {
 
 const NOT_ENABLED_RE = /provider is not enabled|unsupported provider|provider.*disabled/i;
 
-// Maps a raw Supabase / provider error to a friendly message.
-export function friendlyAuthError(raw, lang = "en") {
-  const t = TEXT[lang] || TEXT.en;
+// Maps a raw Supabase / provider error to a friendly message. `t` = useT("account").
+export function friendlyAuthError(raw, t) {
   const s = String(raw || "");
-  if (NOT_ENABLED_RE.test(s)) return t.notEnabled;
-  if (/access_denied|cancel|denied/i.test(s)) return t.cancelled;
-  return t.failed;
+  if (NOT_ENABLED_RE.test(s)) return t("social.notEnabled");
+  if (/access_denied|cancel|denied/i.test(s)) return t("social.cancelled");
+  return t("social.failed");
 }
 
 // Reads `error` / `error_code` / `error_description` that Supabase (or the provider) appends to
 // the redirect URL in the query or the hash. Removes them from the address bar while keeping other
-// parameters such as ?next= and ?ref=. Returns a friendly message or null.
-export function consumeAuthErrorFromUrl(lang = "en") {
+// parameters such as ?next= and ?ref=. Returns a friendly message or null. `t` = useT("account").
+export function consumeAuthErrorFromUrl(t) {
   if (typeof window === "undefined") return null;
   const url = new URL(window.location.href);
   const hash = new URLSearchParams(url.hash.replace(/^#/, ""));
@@ -96,17 +81,16 @@ export function consumeAuthErrorFromUrl(lang = "en") {
   keys.forEach((k) => { url.searchParams.delete(k); hash.delete(k); });
   const h = hash.toString();
   window.history.replaceState(window.history.state, "", url.pathname + url.search + (h ? `#${h}` : ""));
-  return friendlyAuthError(raw, lang);
+  return friendlyAuthError(raw, t);
 }
 
 /**
  * Props:
  *  - redirectTo: absolute URL Supabase returns to (must be in Auth → URL Configuration allow list)
- *  - lang: "en" | "tr"
  *  - onError(message): show a friendly message in the host page
  */
-export default function SocialButtons({ redirectTo, lang = "en", onError }) {
-  const t = TEXT[lang] || TEXT.en;
+export default function SocialButtons({ redirectTo, onError }) {
+  const t = useT("account");
   const [busy, setBusy] = useState(null);
 
   async function go(provider) {
@@ -115,7 +99,7 @@ export default function SocialButtons({ redirectTo, lang = "en", onError }) {
     const enabled = await enabledProviders();
     if (enabled && enabled[provider] === false) {
       setBusy(null);
-      return onError?.(t.notEnabled);
+      return onError?.(t("social.notEnabled"));
     }
     const { error } = await supabase.auth.signInWithOAuth({
       provider,
@@ -123,7 +107,7 @@ export default function SocialButtons({ redirectTo, lang = "en", onError }) {
     });
     if (error) {
       setBusy(null);
-      onError?.(friendlyAuthError(error.message, lang));
+      onError?.(friendlyAuthError(error.message, t));
     }
     // On success the browser navigates away to the provider.
   }
@@ -133,13 +117,13 @@ export default function SocialButtons({ redirectTo, lang = "en", onError }) {
       <div className="social">
         {PROVIDERS.map(({ id, name, cls, Logo }) => (
           <button key={id} type="button" className={`social-btn ${cls}`} onClick={() => go(id)}
-            disabled={!!busy} aria-busy={busy === id} aria-label={t.cta(name)}>
+            disabled={!!busy} aria-busy={busy === id}>
             <Logo />
-            <span>{t.cta(name)}</span>
+            <span>{t("social.cta", { name })}</span>
           </button>
         ))}
       </div>
-      <div className="divider" role="separator">{t.or}</div>
+      <div className="divider" role="separator">{t("social.or")}</div>
     </>
   );
 }

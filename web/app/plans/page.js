@@ -4,7 +4,8 @@ import { getListing } from "../../lib/plans-server";
 import en from "../../locales/plans/en.json";
 
 // Catalogue is read on the server with the publishable key and refreshed every five minutes.
-export const revalidate = 300;
+// Per-request: the language comes from the x-ps-lang header (proxy.js); catalogue fetches stay cached for 5 min in plans-server.
+export const dynamic = "force-dynamic";
 
 export const metadata = {
   title: en.metaPlansTitle,

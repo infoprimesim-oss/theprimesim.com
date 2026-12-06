@@ -1,10 +1,10 @@
 // Campaign ticker ("yürüyen bant") items shown on the storefront home page.
 // Edit freely: order = display order. Fields:
-//   id       unique key
+//   id       unique key — the texts live in web/locales/home/<lang>.json under campaigns.<id>.text
+//            (and campaigns.<id>.badge when `badge: true`), in all 12 languages
 //   icon     one of: percent, gift, tag, globe, infinity, chat, bolt, shield, coin (inline SVG in components/Marquee.js)
-//   badge    optional short label (e.g. "New")
-//   text     { en, tr } — keep claims backed by live features
-//   href     optional link
+//   badge    true = show the short label campaigns.<id>.badge
+//   href     optional internal link (the language prefix is added automatically)
 //   hidden   true = never rendered (use for not-yet-live features)
 //
 // Feature notes (keep in sync with the database):
@@ -14,54 +14,13 @@
 //     friend's first purchase.
 //   - Unlimited plans carry a 50 GB fair-use policy.
 export const CAMPAIGNS = [
-  {
-    id: "cashback",
-    icon: "percent",
-    badge: { en: "Cashback", tr: "Cashback" },
-    text: {
-      en: "5–10% cashback on every card purchase — Silver, Gold and Platinum tiers",
-      tr: "Her kartlı alışverişte %5–10 cashback — Silver, Gold ve Platinum kademeleri",
-    },
-    href: "/wallet",
-  },
-  {
-    id: "referral",
-    icon: "gift",
-    text: {
-      en: "Invite a friend — get a $3 wallet bonus on their first purchase",
-      tr: "Arkadaşını davet et — ilk alışverişinde cüzdanına $3 bonus",
-    },
-    href: "/account",
-  },
-  {
-    id: "promo",
-    icon: "tag",
-    text: { en: "Promo codes accepted at checkout", tr: "Ödeme adımında promosyon kodu geçerli" },
-  },
-  {
-    id: "coverage",
-    icon: "globe",
-    text: { en: "200+ destinations · instant QR delivery", tr: "200+ destinasyon · anında QR teslimi" },
-    href: "#plans",
-  },
-  {
-    id: "unlimited",
-    icon: "infinity",
-    text: { en: "Unlimited plans with 50 GB fair use", tr: "50 GB adil kullanımlı sınırsız paketler" },
-  },
-  {
-    id: "support",
-    icon: "chat",
-    text: { en: "24/7 AI support in your language", tr: "Kendi dilinde 7/24 yapay zekâ destek" },
-    href: "/support",
-  },
-  {
-    id: "crypto",
-    icon: "coin",
-    badge: { en: "Soon", tr: "Yakında" },
-    text: { en: "Crypto payments — coming soon", tr: "Kripto ile ödeme — yakında" },
-    hidden: true, // not live: do NOT show
-  },
+  { id: "cashback", icon: "percent", badge: true, href: "/wallet" },
+  { id: "referral", icon: "gift", href: "/account" },
+  { id: "promo", icon: "tag" },
+  { id: "coverage", icon: "globe", href: "#plans" },
+  { id: "unlimited", icon: "infinity" },
+  { id: "support", icon: "chat", href: "/support" },
+  { id: "crypto", icon: "coin", badge: true, hidden: true }, // not live: do NOT show
 ];
 
 // Popular destinations for the slower flag strip (ISO 3166-1 alpha-2).

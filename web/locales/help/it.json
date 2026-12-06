@@ -1,0 +1,937 @@
+{
+  "ui": {
+    "title": "Centro assistenza",
+    "metaDesc": "Che cos'è un'eSIM, come acquistarla, come installarla su iPhone e Android e come funzionano portafoglio e cashback. Gli articoli di assistenza PrimeSIM.",
+    "intro": "Tutto ciò che ti serve per acquistare, installare e usare la tua eSIM.",
+    "search": "Cerca negli articoli di assistenza",
+    "searchPlaceholder": "es. installazione iPhone, cashback, niente internet",
+    "noResults": "Nessun risultato. Prova con un'altra parola o scrivi al nostro team di supporto.",
+    "stillNeed": "Hai ancora bisogno di aiuto?",
+    "stillNeedText": "Il nostro assistente IA, attivo 24/7, vede i tuoi ordini e risponde subito; quando serve passa la conversazione a una persona del nostro team.",
+    "contact": "Parla con il supporto",
+    "emailUs": "Scrivici",
+    "back": "Centro assistenza",
+    "related": "Articoli correlati",
+    "tip": "Suggerimento",
+    "warn": "Attenzione",
+    "stepsLabel": "Passaggi",
+    "results_one": "{count} risultato",
+    "results_other": "{count} risultati",
+    "articles_one": "{count} articolo",
+    "articles_other": "{count} articoli"
+  },
+  "categories": {
+    "basics": {
+      "title": "Nozioni di base sull'eSIM",
+      "desc": "Che cos'è un'eSIM e quali telefoni la supportano"
+    },
+    "buying": {
+      "title": "Acquisto e rimborsi",
+      "desc": "Scelta del piano, pagamento, codici promozionali, rimborsi"
+    },
+    "setup": {
+      "title": "Installazione e attivazione",
+      "desc": "Configurazione passo passo su iPhone e Android"
+    },
+    "usage": {
+      "title": "Utilizzo e risoluzione dei problemi",
+      "desc": "Roaming dati, APN, validità del piano"
+    },
+    "wallet": {
+      "title": "Portafoglio e premi",
+      "desc": "Cashback, livelli, bonus invito"
+    },
+    "account": {
+      "title": "Account e supporto",
+      "desc": "Opzioni di accesso e come contattarci"
+    }
+  },
+  "articles": {
+    "what-is-esim": {
+      "title": "Che cos'è un'eSIM?",
+      "summary": "Un'eSIM è una SIM digitale integrata nel telefono. Ottieni dati mobili all'estero in pochi minuti scansionando un codice QR, senza inserire alcuna scheda di plastica.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Un'eSIM (SIM integrata) è un piccolo chip saldato sulla scheda madre del telefono. Svolge lo stesso compito di una SIM tradizionale, ma non c'è nulla da inserire: il piano mobile viene scaricato sul telefono tramite internet."
+        },
+        {
+          "type": "h",
+          "text": "Perché è ideale in viaggio"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Immediata: il codice QR è pronto subito dopo l'acquisto, senza cercare negozi né fare la fila.",
+            "Niente sorprese in bolletta: usi un piano dati prepagato a prezzo fisso al posto delle tariffe di roaming del tuo operatore.",
+            "Mantieni il tuo numero: la tua SIM abituale resta nel telefono e puoi tenerla attiva per chiamate e SMS.",
+            "Più piani su un solo telefono: puoi conservare più di un'eSIM per viaggi diversi."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Come funziona un'eSIM PrimeSIM"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Scegli il Paese o la regione di destinazione e un piano dati adatto al tuo viaggio.",
+            "Paga con carta (e usa il saldo del portafoglio, se ne hai).",
+            "L'eSIM viene emessa all'istante: il codice QR, il link «Installa su iPhone (un tocco)» e i dati per l'installazione manuale compaiono nella pagina dell'ordine e in Le mie eSIM.",
+            "Installala prima di partire, meglio se in Wi-Fi, e attiva la linea all'atterraggio."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "I piani PrimeSIM sono piani dati e non includono un numero di telefono tradizionale. Per le chiamate usa app via internet come WhatsApp o FaceTime, oppure tieni attiva la tua linea abituale per chiamate e SMS."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/help/device-compatibility",
+              "label": "Il mio telefono supporta l'eSIM?"
+            },
+            {
+              "href": "/help/how-to-buy",
+              "label": "Come acquisto un'eSIM da PrimeSIM?"
+            }
+          ]
+        }
+      ]
+    },
+    "device-compatibility": {
+      "title": "Il mio telefono supporta l'eSIM?",
+      "summary": "La maggior parte degli iPhone XS/XR e successivi, dei Google Pixel 3 e successivi e dei Samsung Galaxy S20 e successivi supporta l'eSIM. La verifica più sicura: digita *#06#; se compare un numero EID, il telefono è compatibile. Deve anche essere sbloccato dall'operatore.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Per usare un'eSIM servono due cose: un telefono con hardware eSIM e non vincolato a un solo operatore."
+        },
+        {
+          "type": "h",
+          "text": "Modelli che di solito supportano l'eSIM"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Apple: iPhone XS, XS Max, XR e tutti i modelli successivi (inclusi iPhone SE di 2ª e 3ª generazione). Anche la maggior parte degli iPad con rete cellulare.",
+            "Google: Pixel 3 e successivi (incluso Pixel 3a). Alcune versioni per Paese o operatore hanno l'eSIM disattivata.",
+            "Samsung: serie Galaxy S20 e successive, Galaxy Z Fold e Z Flip e alcuni Galaxy A recenti. Il supporto può variare in base al Paese di vendita.",
+            "Altri marchi: molti modelli recenti di Motorola, Xiaomi, OPPO e altri supportano l'eSIM; dipende dal modello e dalla regione."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Gli iPhone venduti nella Cina continentale in genere non hanno l'eSIM, e in alcune versioni regionali di Android è disattivata. Per questo vale la pena fare la verifica qui sotto."
+        },
+        {
+          "type": "h",
+          "text": "La verifica più sicura: il tuo EID"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Apri il tastierino del telefono e digita *#06#.",
+            "Se accanto all'IMEI compare un numero di 32 cifre chiamato «EID», il telefono supporta l'eSIM.",
+            "In alternativa: su iPhone cerca la riga EID in Impostazioni → Generali → Info; su Android vai in Impostazioni → Informazioni sul telefono → Stato SIM / EID."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Blocco operatore"
+        },
+        {
+          "type": "p",
+          "text": "Alcuni telefoni, soprattutto quelli acquistati con un contratto presso un operatore, sono bloccati sulla sua rete. A volte un'eSIM si può installare su un telefono bloccato, ma non si connetterà."
+        },
+        {
+          "type": "list",
+          "items": [
+            "iPhone: in Impostazioni → Generali → Info, «Blocco operatore» deve indicare «Nessuna restrizione SIM».",
+            "Android: se la SIM di un altro operatore funziona nel telefono, di solito è sbloccato; nel dubbio chiedi al tuo operatore."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "I dispositivi non compatibili o bloccati dall'operatore non sono coperti dalla nostra politica di rimborso: il minuto di verifica prima dell'acquisto è ben speso."
+        }
+      ]
+    },
+    "multiple-esims-dual-sim": {
+      "title": "Usare più eSIM e la doppia SIM",
+      "summary": "La maggior parte dei telefoni può conservare più eSIM e usare due linee insieme. Tieni attiva la tua linea abituale per chiamate e SMS e usa la linea PrimeSIM per i dati mobili.",
+      "body": [
+        {
+          "type": "p",
+          "text": "La maggior parte dei telefoni eSIM è dual SIM: due linee possono essere attive contemporaneamente (due eSIM, oppure una SIM fisica e un'eSIM). Di solito ne possono conservare anche di più: quelle che non usi puoi tenerle disattivate invece di eliminarle."
+        },
+        {
+          "type": "h",
+          "text": "Configurazione consigliata in viaggio"
+        },
+        {
+          "type": "list",
+          "items": [
+            "La tua linea abituale: attiva, per chiamate e SMS (gli SMS della banca continuano ad arrivare). Disattiva il roaming dati su questa linea, così il tuo operatore non ti addebita il roaming.",
+            "La linea PrimeSIM: attiva, selezionata per i dati mobili e con il roaming dati attivo."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Su iPhone"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Apri Impostazioni → Cellulare.",
+            "In «Dati cellulare» scegli la linea PrimeSIM.",
+            "Disattiva «Consenti passaggio dati cellulare», così il telefono non torna di nascosto ai dati della tua linea abituale.",
+            "Mantieni la tua linea abituale come «Linea vocale di default»."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Su Android (Samsung / Pixel)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Samsung: Impostazioni → Connessioni → Gestione SIM → imposta «Connessione dati» sulla linea PrimeSIM. Pixel: Impostazioni → Rete e Internet → SIM → linea PrimeSIM → attiva «Dati mobili».",
+            "Mantieni la tua linea abituale come SIM preferita per chiamate e SMS.",
+            "Disattiva «Roaming» nelle impostazioni della tua linea abituale."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Se hai più eSIM PrimeSIM (per esempio per Paesi diversi), attiva quella che copre il Paese in cui ti trovi e disattiva l'altra. Dare alle linee nomi come «PrimeSIM Giappone» evita confusione."
+        }
+      ]
+    },
+    "how-to-buy": {
+      "title": "Come acquisto un'eSIM da PrimeSIM?",
+      "summary": "Cerca la destinazione, scegli un piano e accedi. Usa il saldo del portafoglio e un codice promozionale, se li hai, e paga il resto con carta sul checkout sicuro di Stripe. L'eSIM e il codice QR sono pronti all'istante.",
+      "body": [
+        {
+          "type": "steps",
+          "items": [
+            "Nella home page cerca il Paese o la regione di destinazione. Se visiti più Paesi, un piano regionale (per esempio Europa, Balcani o Global) è spesso più conveniente.",
+            "Confronta i piani per quantità di dati, numero di giorni e prezzo, e scegline uno.",
+            "Accedi con un link via e-mail oppure con il tuo account Google, Apple, LinkedIn o Facebook. Se sei nuovo, l'account viene creato al primo accesso.",
+            "Nella pagina di pagamento scegli se usare il saldo del portafoglio, inserisci un codice promozionale (se ne hai uno) e tocca «Applica».",
+            "Paga l'importo restante con carta sulla pagina di checkout sicura di Stripe. I dati della carta non arrivano mai a PrimeSIM: sono elaborati da Stripe.",
+            "Appena il pagamento è confermato, l'eSIM viene emessa: il codice QR, il link «Installa su iPhone» e i dati per l'installazione manuale compaiono nella pagina dell'ordine e in Le mie eSIM."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Guadagni cashback in base al tuo livello sulla parte pagata con carta; viene aggiunto al portafoglio al completamento del pagamento. Se il saldo del portafoglio copre l'intero piano, la carta non serve."
+        },
+        {
+          "type": "tip",
+          "text": "Prima di acquistare, verifica che il telefono supporti l'eSIM e non sia bloccato dall'operatore (digita *#06# e cerca un EID)."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/",
+              "label": "Scopri i piani"
+            },
+            {
+              "href": "/help/device-compatibility",
+              "label": "Il mio telefono supporta l'eSIM?"
+            },
+            {
+              "href": "/help/install-iphone",
+              "label": "Installa su iPhone"
+            },
+            {
+              "href": "/help/install-android",
+              "label": "Installa su Android"
+            }
+          ]
+        }
+      ]
+    },
+    "promo-codes": {
+      "title": "Come uso un codice promozionale?",
+      "summary": "Scrivi il codice nel campo «Codice promozionale» della pagina di pagamento e tocca «Applica». Un codice può dare uno sconto o cashback extra; uno solo per ordine.",
+      "body": [
+        {
+          "type": "steps",
+          "items": [
+            "Scegli un piano e vai alla pagina di pagamento.",
+            "Scrivi il codice nel campo «Codice promozionale». Maiuscole e minuscole non fanno differenza.",
+            "Tocca «Applica». Se il codice è valido, lo sconto o il cashback extra viene mostrato subito e il totale si aggiorna.",
+            "Completa il pagamento."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Buono a sapersi"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Tipi di codice: sconto in percentuale, sconto a importo fisso (USD) o cashback extra.",
+            "Lo sconto viene sottratto dal prezzo del piano prima di calcolare il saldo del portafoglio e l'importo con carta.",
+            "Un codice per ordine. Alcuni codici valgono una sola volta per cliente, solo in determinate date o con un ordine minimo.",
+            "Un ordine non pagato tiene il codice riservato per te per un breve periodo (30 minuti)."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Se il codice non viene accettato"
+        },
+        {
+          "type": "p",
+          "text": "Il messaggio a schermo spiega il motivo: il codice non esiste, è scaduto, non è ancora attivo, è esaurito, l'hai già usato oppure il piano è sotto l'importo minimo. Se sei sicuro di averlo scritto correttamente, contatta il nostro team di supporto."
+        },
+        {
+          "type": "tip",
+          "text": "Un codice promozionale non è un codice invito. Il codice invito di un amico va inserito in «Hai un codice invito?» nella pagina Account."
+        }
+      ]
+    },
+    "refund-policy": {
+      "title": "Politica di rimborso",
+      "summary": "Ogni piano il cui profilo eSIM non è mai stato installato né usato può essere rimborsato su richiesta; il nostro team esamina e approva ogni richiesta. Hai diritto a un rimedio anche se non hai potuto usare il servizio per una causa dipendente da noi o se ti è stato addebitato due volte: credito sul portafoglio o rimborso sulla carta.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Le regole vincolanti sono nella pagina Politica di rimborso; questo articolo le riassume in parole semplici."
+        },
+        {
+          "type": "h",
+          "text": "Quando ottieni un rimedio"
+        },
+        {
+          "type": "list",
+          "items": [
+            "eSIM non utilizzata: il profilo non è mai stato installato su un dispositivo e non sono stati usati dati; rimborso completo sul portafoglio o sulla carta dopo l'approvazione del nostro team.",
+            "L'eSIM non si installa su un dispositivo compatibile e sbloccato, oppure non c'è servizio di rete in una destinazione coperta, e il nostro supporto non riesce a risolvere: credito sul portafoglio per il piano interessato o un'eSIM sostitutiva.",
+            "Addebito doppio o errato: rimborso sulla carta.",
+            "Contratto risolto da te per giusta causa secondo i nostri Termini: rimborso per la parte di servizio che non hai potuto usare."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Casi non coperti"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Dispositivi non compatibili con l'eSIM o bloccati dall'operatore.",
+            "Eliminazione di un'eSIM installata.",
+            "Velocità ridotta dopo il limite di uso corretto (50 GB) nei piani illimitati."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Come fare richiesta"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Prima della fine della validità del piano, avvia una conversazione nella pagina Supporto o scrivi a support@primesimobile.com.",
+            "Indica il numero dell'ordine, il modello del dispositivo e che cosa non ha funzionato. Se non hai ancora installato l'eSIM, specificalo.",
+            "Le richieste di rimborso vengono sempre passate a una persona del nostro team; rispondiamo entro 2 giorni lavorativi."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "I rimborsi sul portafoglio sono immediati. I rimborsi su carta passano da Stripe e possono richiedere alcuni giorni lavorativi, a seconda della banca. Il cashback ottenuto su un ordine rimborsato viene detratto dall'importo rimborsato."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/refund",
+              "label": "Politica di rimborso (testo completo)"
+            },
+            {
+              "href": "/terms",
+              "label": "Termini e condizioni"
+            },
+            {
+              "href": "/support",
+              "label": "Parla con il supporto"
+            }
+          ]
+        }
+      ]
+    },
+    "install-iphone": {
+      "title": "Installare l'eSIM su iPhone",
+      "summary": "Tre modi: toccare il link «Installa su iPhone» (iOS 17.4 o successivo), scansionare il codice QR mostrato su un altro schermo oppure inserire manualmente l'indirizzo SM-DP+ e il codice di attivazione. Tutti portano a Impostazioni → Cellulare → Aggiungi eSIM.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Durante l'installazione l'iPhone deve essere connesso a internet (meglio in Wi-Fi). I dati dell'eSIM sono nella pagina dell'ordine e in Le mie eSIM."
+        },
+        {
+          "type": "h",
+          "text": "Opzione 1: installazione con un tocco (la più semplice)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Sul tuo iPhone accedi a theprimesim.com e apri Le mie eSIM.",
+            "Tocca «Installa su iPhone (un tocco)».",
+            "Nella schermata di configurazione dell'eSIM che si apre, tocca «Continua» e segui i passaggi."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Funziona con iOS 17.4 e successivi. Con una versione precedente usa il codice QR."
+        },
+        {
+          "type": "h",
+          "text": "Opzione 2: codice QR"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Apri il codice QR su un altro schermo (computer, tablet o un altro telefono) oppure stampalo. Un telefono non può scansionare un codice QR mostrato sul proprio schermo.",
+            "Sull'iPhone vai in Impostazioni → Cellulare → «Aggiungi eSIM».",
+            "Scegli «Usa codice QR» e inquadra il codice con la fotocamera.",
+            "Tocca «Continua»; l'attivazione può richiedere qualche minuto."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Opzione 3: inserimento manuale"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "In Le mie eSIM tocca «Mostra i dati per l'installazione manuale» per vedere l'indirizzo SM-DP+ e il codice di attivazione.",
+            "Vai in Impostazioni → Cellulare → Aggiungi eSIM → Usa codice QR → «Inserisci i dettagli manualmente».",
+            "Inserisci l'indirizzo SM-DP+ e il codice di attivazione esattamente come indicati (senza spazi). Se viene chiesto un codice di conferma, lascialo vuoto: le eSIM PrimeSIM non lo usano, salvo diversa indicazione nella pagina dell'ordine."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Dopo l'installazione"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Dai alla linea un nome chiaro (per esempio «PrimeSIM Viaggio»).",
+            "Linea vocale di default: la tua linea abituale. Dati cellulare: la linea PrimeSIM.",
+            "Impostazioni → Cellulare → linea PrimeSIM → attiva «Roaming dati» (necessario all'estero).",
+            "Puoi tenere la linea disattivata fino alla partenza: Impostazioni → Cellulare → linea PrimeSIM → interruttore «Attiva questa linea»."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Non interrompere l'installazione e non eliminare l'eSIM dopo averla installata: la maggior parte delle eSIM può essere scaricata una sola volta."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/esims",
+              "label": "Le mie eSIM"
+            },
+            {
+              "href": "/help/when-to-install",
+              "label": "Quando devo installarla?"
+            }
+          ]
+        }
+      ]
+    },
+    "install-android": {
+      "title": "Installare l'eSIM su Android (Samsung e Pixel)",
+      "summary": "Su Samsung vai in Impostazioni → Connessioni → Gestione SIM → Aggiungi eSIM; su Pixel in Impostazioni → Rete e Internet → SIM → Aggiungi SIM, quindi scansiona il codice QR o inserisci manualmente il codice di attivazione.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Durante l'installazione il telefono deve essere connesso a internet (meglio in Wi-Fi). Apri il codice QR su un altro schermo oppure stampalo. I nomi dei menu cambiano leggermente in base alla versione di Android e al produttore."
+        },
+        {
+          "type": "h",
+          "text": "Samsung Galaxy"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Apri Impostazioni → Connessioni → Gestione SIM («Gestione schede SIM» in alcune versioni).",
+            "Tocca «Aggiungi eSIM».",
+            "Scegli «Scansiona codice QR del gestore» e scansiona il codice.",
+            "Conferma e attendi la fine dell'installazione. Poi dai alla linea un nome come «PrimeSIM»."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Google Pixel"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Apri Impostazioni → Rete e Internet → SIM.",
+            "Tocca «Aggiungi SIM» (o l'icona +); alla domanda «Vuoi scaricare una SIM?» tocca «Avanti».",
+            "Scansiona il codice QR e tocca «Scarica» / «Attiva».",
+            "Al termine, seleziona la linea PrimeSIM per i dati mobili."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Non riesci a scansionare? Inseriscilo a mano"
+        },
+        {
+          "type": "p",
+          "text": "Nella schermata di scansione tocca «Serve aiuto?» o «Inserisci codice di attivazione». Android di solito richiede l'intero codice su un'unica riga:"
+        },
+        {
+          "type": "p",
+          "text": "LPA:1$<indirizzo SM-DP+>$<codice di attivazione>"
+        },
+        {
+          "type": "p",
+          "text": "Per esempio, se l'indirizzo SM-DP+ è rsp.example.com e il codice di attivazione è ABC123, scrivi LPA:1$rsp.example.com$ABC123. Trovi entrambi in «Mostra i dati per l'installazione manuale», in Le mie eSIM."
+        },
+        {
+          "type": "h",
+          "text": "Dopo l'installazione"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Seleziona la linea PrimeSIM per i dati mobili; mantieni la tua linea abituale per chiamate e SMS.",
+            "Attiva «Roaming» nelle impostazioni della linea PrimeSIM (necessario all'estero).",
+            "Puoi tenere la linea disattivata fino alla partenza (interruttore in Gestione SIM / nella schermata SIM)."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Non eliminare l'eSIM installata e, quando ripristini il telefono, non selezionare «Cancella eSIM»: di solito un'eSIM non può essere scaricata di nuovo."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/esims",
+              "label": "Le mie eSIM"
+            },
+            {
+              "href": "/help/when-to-install",
+              "label": "Quando devo installarla?"
+            }
+          ]
+        }
+      ]
+    },
+    "when-to-install": {
+      "title": "Quando devo installare l'eSIM e come la attivo?",
+      "summary": "Installa l'eSIM a casa in Wi-Fi prima di partire e tieni la linea disattivata. All'arrivo attiva la linea PrimeSIM, selezionala per i dati mobili e attiva il roaming dati su di essa. La tua linea abituale può restare attiva per chiamate e SMS.",
+      "body": [
+        {
+          "type": "h",
+          "text": "Prima di partire (a casa)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Installa l'eSIM mentre sei connesso al Wi-Fi, così non dovrai cercare internet in aeroporto.",
+            "Dopo l'installazione tieni la linea PrimeSIM disattivata, in modo che il piano non si connetta in anticipo.",
+            "Disattiva il roaming dati sulla tua linea abituale, così il tuo operatore non addebita il roaming."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "All'arrivo"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Attiva la linea PrimeSIM.",
+            "Seleziona la linea PrimeSIM per i dati mobili.",
+            "Attiva il roaming dati per la linea PrimeSIM (iPhone: «Roaming dati», Android: «Roaming»). Le eSIM PrimeSIM si collegano alle reti locali in roaming, quindi internet non funziona se l'opzione è disattivata. Non paghi nulla in più: il piano è prepagato.",
+            "Il telefono si collega a una rete in pochi minuti. In caso contrario, attiva la modalità aereo per 10 secondi e poi disattivala."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "La tua linea abituale"
+        },
+        {
+          "type": "p",
+          "text": "Puoi lasciare attiva la tua linea abituale per chiamate e SMS (per esempio per gli SMS di verifica della banca). Alle chiamate e agli SMS su quella linea possono applicarsi le tariffe internazionali del tuo operatore; nel dubbio chiedi a lui."
+        },
+        {
+          "type": "tip",
+          "text": "Se il piano copre il Paese in cui lo installi (per esempio un piano regionale che include la Turchia), l'eSIM può connettersi, e il piano partire, appena la linea è attiva. Tienila disattivata fino alla partenza."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/help/plan-validity-fup",
+              "label": "Quando inizia il mio piano?"
+            },
+            {
+              "href": "/help/no-internet-troubleshooting",
+              "label": "Internet non funziona"
+            }
+          ]
+        }
+      ]
+    },
+    "deleted-esim": {
+      "title": "Che cosa succede se elimino l'eSIM?",
+      "summary": "Un'eSIM eliminata di solito non può essere reinstallata con lo stesso codice QR. Disattiva l'eSIM invece di eliminarla. Se l'hai eliminata per errore, contatta subito il supporto indicando il numero dell'ordine.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Quando un profilo eSIM viene scaricato su un telefono, il codice viene normalmente contrassegnato come usato per motivi di sicurezza. Se elimini il profilo, in genere non è possibile scaricarlo di nuovo con lo stesso codice QR o codice di attivazione."
+        },
+        {
+          "type": "h",
+          "text": "Meglio disattivarla"
+        },
+        {
+          "type": "list",
+          "items": [
+            "iPhone: Impostazioni → Cellulare → linea PrimeSIM → disattiva «Attiva questa linea».",
+            "Android: disattiva la linea PrimeSIM in Gestione SIM / nella schermata SIM.",
+            "Quando ripristini il telefono o le impostazioni di rete, fai attenzione alle opzioni che propongono di cancellare le eSIM."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Se l'hai eliminata per errore"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Non continuare a riprovare con lo stesso codice QR: nella maggior parte dei casi non funzionerà.",
+            "Scrivici dalla pagina Supporto o a support@primesimobile.com indicando il numero dell'ordine.",
+            "Il nostro team verifica con il fornitore se l'eSIM può essere emessa di nuovo."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "L'eliminazione di un'eSIM installata non è coperta dalla nostra politica di rimborso. Se stai passando a un nuovo telefono, chiedici consiglio prima di eliminare l'eSIM."
+        }
+      ]
+    },
+    "no-internet-troubleshooting": {
+      "title": "Roaming dati e impostazioni APN: se internet non funziona",
+      "summary": "Controlla che la linea PrimeSIM sia attiva e selezionata per i dati mobili e che il roaming dati sia attivo su di essa; riavvia il telefono, seleziona una rete manualmente se serve e inserisci l'APN se indicato nei dettagli dell'ordine.",
+      "body": [
+        {
+          "type": "p",
+          "text": "La maggior parte dei problemi si risolve con poche impostazioni. Prova nell'ordine:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Controlla la copertura: il Paese in cui ti trovi è coperto dal piano, e il piano ha ancora giorni e dati? (pagina Le mie eSIM)",
+            "La linea PrimeSIM deve essere attiva e selezionata per i dati mobili.",
+            "Il roaming dati deve essere attivo sulla linea PrimeSIM (iPhone: Impostazioni → Cellulare → linea PrimeSIM → Roaming dati; Android: impostazioni della SIM → Roaming).",
+            "Attiva la modalità aereo per 10 secondi e disattivala; se non basta, riavvia il telefono.",
+            "Seleziona una rete manualmente: su iPhone, Impostazioni → Cellulare → linea PrimeSIM → Selezione rete → disattiva «Automatica»; su Android, impostazioni della SIM → Operatori di rete → disattiva «Seleziona automaticamente». Attendi il caricamento dell'elenco e prova un'altra rete locale.",
+            "APN: sulle eSIM PrimeSIM l'APN di solito viene impostato automaticamente. Se la pagina dell'ordine o l'e-mail indicano un APN, inseriscilo (vedi sotto).",
+            "Se usi una VPN o un DNS privato, disattivalo temporaneamente e riprova."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Come inserire un APN"
+        },
+        {
+          "type": "list",
+          "items": [
+            "iPhone: Impostazioni → Cellulare → linea PrimeSIM → Rete dati cellulare → campo «APN».",
+            "Samsung: Impostazioni → Connessioni → Reti mobili → Profili → Aggiungi.",
+            "Pixel: Impostazioni → Rete e Internet → SIM → linea PrimeSIM → Nomi punti di accesso → +."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Inserisci solo il valore APN che ti è stato fornito, lascia vuoti gli altri campi, salva e verifica che il nuovo APN sia selezionato."
+        },
+        {
+          "type": "h",
+          "text": "Non funziona ancora?"
+        },
+        {
+          "type": "p",
+          "text": "Scrivi al nostro team di supporto indicando: numero dell'ordine, modello del telefono e versione del software, città e Paese in cui ti trovi, nome della rete e segnale mostrati in alto sullo schermo e, se possibile, uno screenshot della schermata delle impostazioni cellulare."
+        },
+        {
+          "type": "tip",
+          "text": "Durante la risoluzione dei problemi non eliminare e reinstallare l'eSIM: di solito le eSIM possono essere scaricate una sola volta."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/support",
+              "label": "Parla con il supporto"
+            },
+            {
+              "href": "/esims",
+              "label": "Le mie eSIM"
+            }
+          ]
+        }
+      ]
+    },
+    "plan-validity-fup": {
+      "title": "Quando inizia il mio piano? Come funzionano i piani illimitati?",
+      "summary": "La validità del piano inizia quando cominci a usare l'eSIM (primo utilizzo di dati in un Paese coperto); l'acquisto e l'installazione non fanno partire il conteggio. I piani illimitati offrono velocità piena per i primi 50 GB (uso corretto), poi proseguono a velocità ridotta fino alla fine del piano.",
+      "body": [
+        {
+          "type": "h",
+          "text": "Quando inizia la validità?"
+        },
+        {
+          "type": "p",
+          "text": "L'acquisto e l'installazione non fanno partire il conteggio. La validità inizia quando cominci a usare l'eSIM, cioè al primo utilizzo di dati mobili in un Paese coperto dal piano. Un piano da 7 giorni, per esempio, vale 7 giorni da quel momento."
+        },
+        {
+          "type": "list",
+          "items": [
+            "I giorni si contano in ore: un piano da 7 giorni termina 7 × 24 ore dopo il primo utilizzo di dati.",
+            "Quando i dati finiscono o la validità termina, la connessione si interrompe; puoi acquistare un nuovo piano.",
+            "I piani mai utilizzati possono essere rimborsati su richiesta (vedi la Politica di rimborso)."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Piani illimitati e uso corretto (FUP)"
+        },
+        {
+          "type": "p",
+          "text": "I piani illimitati offrono velocità piena per i primi 50 GB. Dopo i 50 GB la connessione non viene interrotta: prosegue a velocità ridotta fino alla fine del piano. In genere basta per messaggi, mappe ed e-mail, ma può essere lenta per i video in alta definizione."
+        },
+        {
+          "type": "p",
+          "text": "Il limite di uso corretto mantiene la rete veloce per tutti. La velocità ridotta dopo il limite non è motivo di rimborso."
+        },
+        {
+          "type": "tip",
+          "text": "Puoi vedere dati e giorni residui nella pagina Le mie eSIM. Anche la schermata Impostazioni → Cellulare del telefono mostra l'utilizzo per linea (quel contatore è indicativo)."
+        }
+      ]
+    },
+    "wallet-cashback-tiers": {
+      "title": "Portafoglio, cashback e livelli",
+      "summary": "Guadagni cashback sulla parte pagata con carta: Silver 5%, Gold 7% (100 USD spesi negli ultimi 12 mesi), Platinum 10% (300 USD). Il cashback scade dopo 365 giorni; il denaro che ricarichi non scade mai.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Il portafoglio PrimeSIM è un saldo in USD collegato al tuo account. Al pagamento puoi usarlo per pagare un piano in tutto o in parte."
+        },
+        {
+          "type": "h",
+          "text": "Come arriva il denaro nel portafoglio"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Cashback: una percentuale di ogni pagamento con carta.",
+            "Bonus invito: quando un amico che hai invitato completa il primo ordine.",
+            "Ricariche: puoi aggiungere saldo dalla pagina Portafoglio.",
+            "Rimborsi accreditati sul portafoglio."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Livelli"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Silver: 5% di cashback (tutti partono da qui).",
+            "Gold: 7% di cashback, con 100 USD spesi negli ultimi 12 mesi.",
+            "Platinum: 10% di cashback, con 300 USD spesi negli ultimi 12 mesi."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La spesa è quanto hai pagato per gli ordini completati negli ultimi 12 mesi, al netto dei rimborsi. Le pagine Account e Portafoglio mostrano quanto manca al livello successivo. Il cashback si calcola con il livello che avevi prima dell'ordine."
+        },
+        {
+          "type": "h",
+          "text": "Come si calcola il cashback"
+        },
+        {
+          "type": "p",
+          "text": "Il cashback si ottiene solo sulla parte pagata con carta, non su quella pagata dal portafoglio. Esempio: per un piano da 20 USD pagato 5 USD dal portafoglio e 15 USD con carta, al livello Silver ottieni 15 × 5% = 0,75 USD. Un codice promozionale con cashback extra aumenta la percentuale."
+        },
+        {
+          "type": "h",
+          "text": "Scadenza"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Il cashback e i bonus invito scadono 365 giorni dopo l'accredito.",
+            "Il denaro che ricarichi e i rimborsi non scadono mai.",
+            "Quando spendi, viene usato per primo il credito più vicino alla scadenza. Gli importi in scadenza sono segnalati nella pagina Portafoglio."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Se un ordine viene rimborsato, il cashback ottenuto viene stornato in proporzione."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/wallet",
+              "label": "Il mio portafoglio"
+            },
+            {
+              "href": "/account",
+              "label": "Il mio account"
+            }
+          ]
+        }
+      ]
+    },
+    "refer-a-friend": {
+      "title": "Invita un amico",
+      "summary": "Condividi il link di invito dalla pagina Account. Quando il tuo amico si registra con quel link e completa il primo ordine, 3 USD vengono aggiunti al tuo portafoglio.",
+      "body": [
+        {
+          "type": "steps",
+          "items": [
+            "Apri la pagina Account: il tuo link di invito personale è nella scheda «Invita gli amici».",
+            "Tocca «Copia link» e condividilo con il tuo amico.",
+            "Il tuo amico si registra a PrimeSIM tramite il link. Se non l'ha usato, può inserire il tuo codice invito in «Hai un codice invito?» nella sua pagina Account, prima del primo acquisto.",
+            "Quando il primo ordine del tuo amico è completato, un bonus invito di 3 USD viene aggiunto al tuo portafoglio."
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Come il cashback, il bonus invito scade 365 giorni dopo l'accredito.",
+            "Un codice invito può essere applicato solo prima del primo acquisto, e non puoi usare il tuo.",
+            "Spendi il bonus come saldo del portafoglio per la tua prossima eSIM."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/account",
+              "label": "Il mio link di invito"
+            },
+            {
+              "href": "/help/wallet-cashback-tiers",
+              "label": "Portafoglio e cashback"
+            }
+          ]
+        }
+      ]
+    },
+    "account-sign-in": {
+      "title": "Il tuo account e le opzioni di accesso",
+      "summary": "Nessuna password: accedi con un link inviato alla tua e-mail oppure con il tuo account Google, Apple, LinkedIn o Facebook. Qualunque metodo usi con la stessa e-mail, vedi lo stesso account, lo stesso portafoglio e le stesse eSIM.",
+      "body": [
+        {
+          "type": "h",
+          "text": "Link via e-mail"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Nella pagina Account inserisci il tuo indirizzo e-mail e richiedi un link.",
+            "Apri l'e-mail di PrimeSIM nella posta in arrivo e tocca il link. Se non la vedi, controlla la cartella spam.",
+            "Il link funziona una sola volta e per poco tempo; se è scaduto, richiedine uno nuovo."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Accesso con account social"
+        },
+        {
+          "type": "p",
+          "text": "Tocca Continua con Google, Apple, LinkedIn o Facebook e conferma nella schermata del servizio. Il tuo account PrimeSIM viene creato automaticamente la prima volta. Se un'opzione non è ancora attiva, un messaggio te lo segnala: in quel caso usa il link via e-mail."
+        },
+        {
+          "type": "list",
+          "items": [
+            "L'account è legato al tuo indirizzo e-mail. Se accedi con Google e con un link via e-mail usando lo stesso indirizzo, vedi lo stesso portafoglio e le stesse eSIM.",
+            "Se con Apple scegli «Nascondi la mia e-mail», Apple ti assegna un indirizzo di inoltro privato; trattandosi di un'e-mail diversa, viene creato un account separato.",
+            "PrimeSIM non vede mai le password dei tuoi account social."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Se accedi durante l'acquisto, torni poi al piano che avevi scelto."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/account",
+              "label": "Accedi / Il mio account"
+            },
+            {
+              "href": "/privacy",
+              "label": "Informativa sulla privacy"
+            }
+          ]
+        }
+      ]
+    },
+    "contact-support": {
+      "title": "Contattare il supporto",
+      "summary": "Il nostro assistente IA nella pagina Supporto risponde 24/7 in molte lingue e, quando serve, passa la conversazione a una persona del nostro team. E-mail: support@primesimobile.com.",
+      "body": [
+        {
+          "type": "h",
+          "text": "Assistente di supporto 24/7"
+        },
+        {
+          "type": "p",
+          "text": "Avvia una conversazione nella pagina Supporto. Se hai effettuato l'accesso, l'assistente vede i tuoi ordini e le tue eSIM e risponde in base alla tua situazione. Puoi scrivere in italiano, inglese, turco e molte altre lingue."
+        },
+        {
+          "type": "h",
+          "text": "Parlare con una persona del nostro team"
+        },
+        {
+          "type": "list",
+          "items": [
+            "L'assistente passa la conversazione al nostro team quando non riesce a risolvere qualcosa o quando lo chiedi tu.",
+            "Le richieste di rimborso sono sempre esaminate da una persona.",
+            "La cronologia delle conversazioni resta nella pagina Supporto; quando arriva una risposta, continui nella stessa conversazione."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "E-mail"
+        },
+        {
+          "type": "p",
+          "text": "Scrivi a support@primesimobile.com. Per un aiuto più rapido indica il numero dell'ordine, il modello del telefono e il Paese in cui ti trovi."
+        },
+        {
+          "type": "warn",
+          "text": "Non scrivere mai il numero della carta, le password o i codici di verifica in una chat o in un'e-mail. PrimeSIM non te li chiederà mai."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "/support",
+              "label": "Pagina Supporto"
+            },
+            {
+              "href": "mailto:support@primesimobile.com",
+              "label": "support@primesimobile.com"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

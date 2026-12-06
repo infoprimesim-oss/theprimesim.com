@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Wallet"
+  },
+  "page": {
+    "title": "Wallet",
+    "balance": "Guthaben",
+    "balanceSub": "Wird an der Kasse automatisch verwendet. Auf Kartenzahlungen erhalten Sie {pct} Cashback.",
+    "topupTitle": "Aufladen",
+    "amountLabel": "Betrag (USD, 5–500)",
+    "redirecting": "Weiterleitung…",
+    "topupBtn": "{amount} aufladen",
+    "topupOk": "Aufladung erhalten. Vielen Dank!",
+    "toppedUp": "Wallet aufgeladen.",
+    "history": "Verlauf",
+    "noTx": "Noch keine Transaktionen."
+  },
+  "cols": {
+    "date": "Datum",
+    "type": "Art",
+    "amount": "Betrag"
+  },
+  "kind": {
+    "topup": "Aufladung",
+    "purchase": "eSIM-Kauf",
+    "cashback": "Cashback",
+    "cashbackReversed": "Cashback zurückgebucht",
+    "refund": "Erstattung",
+    "referral": "Empfehlungsbonus",
+    "adjustment": "Korrektur",
+    "expiry": "Verfallenes Guthaben"
+  },
+  "tier": {
+    "label": "Cashback-Stufe",
+    "progress": "Fortschritt zur nächsten Stufe",
+    "next": "Geben Sie noch {amount} aus, um {tier} zu erreichen ({pct} Cashback).",
+    "top": "Sie haben unsere höchste Stufe erreicht.",
+    "spent_one": "{amount} im letzten Monat ausgegeben.",
+    "spent_other": "{amount} in den letzten {count} Monaten ausgegeben."
+  },
+  "expiring": {
+    "line": "{amount} Cashback verfallen am {date}",
+    "note_one": "Cashback- und Empfehlungsguthaben wird zuerst verbraucht und verfällt {count} Tag nach der Gutschrift. Aufladungen verfallen nie.",
+    "note_other": "Cashback- und Empfehlungsguthaben wird zuerst verbraucht und verfällt {count} Tage nach der Gutschrift. Aufladungen verfallen nie."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "钱包"
+  },
+  "page": {
+    "title": "钱包",
+    "balance": "余额",
+    "balanceSub": "结算时自动使用。银行卡支付可获得 {pct} 返现。",
+    "topupTitle": "充值",
+    "amountLabel": "金额（美元，5–500）",
+    "redirecting": "正在跳转…",
+    "topupBtn": "充值 {amount}",
+    "topupOk": "充值已到账，谢谢！",
+    "toppedUp": "钱包充值成功。",
+    "history": "交易记录",
+    "noTx": "暂无交易。"
+  },
+  "cols": {
+    "date": "日期",
+    "type": "类型",
+    "amount": "金额"
+  },
+  "kind": {
+    "topup": "充值",
+    "purchase": "购买 eSIM",
+    "cashback": "返现",
+    "cashbackReversed": "返现已撤销",
+    "refund": "退款",
+    "referral": "邀请奖励",
+    "adjustment": "调整",
+    "expiry": "已过期额度"
+  },
+  "tier": {
+    "label": "返现等级",
+    "progress": "距下一等级的进度",
+    "next": "再消费 {amount} 即可升至 {tier}（{pct} 返现）。",
+    "top": "您已是最高等级。",
+    "spent_one": "过去 1 个月消费 {amount}。",
+    "spent_other": "过去 {count} 个月消费 {amount}。"
+  },
+  "expiring": {
+    "line": "{amount} 返现将于 {date} 过期",
+    "note_one": "返现和邀请奖励会优先使用，并在获得后 {count} 天过期。充值金额永不过期。",
+    "note_other": "返现和邀请奖励会优先使用，并在获得后 {count} 天过期。充值金额永不过期。"
+  }
+}

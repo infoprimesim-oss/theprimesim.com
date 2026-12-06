@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Account"
+  },
+  "signin": {
+    "title": "Accedi a PrimeSIM",
+    "newHere": "Prima volta qui? Accedendo crei il tuo account.",
+    "noPassword": "Nessuna password: ti inviamo via e-mail un link di accesso sicuro.",
+    "email": "E-mail",
+    "send": "Invia il link di accesso",
+    "sent": "Abbiamo inviato un link di accesso a {email}. Aprilo su questo dispositivo.",
+    "agree": "Continuando accetti i <a>Termini</a> e l'<p>Informativa sulla privacy</p>."
+  },
+  "social": {
+    "cta": "Continua con {name}",
+    "notEnabled": "Questa opzione di accesso è in fase di attivazione: per ora usa l'e-mail.",
+    "cancelled": "Accesso annullato. Puoi riprovare o usare l'e-mail.",
+    "failed": "Non siamo riusciti a farti accedere con questa opzione. Riprova o usa l'e-mail.",
+    "or": "oppure"
+  },
+  "page": {
+    "title": "Il tuo account",
+    "walletBalance": "Saldo del portafoglio",
+    "walletLink": "Ricarica o guarda la cronologia",
+    "cashback": "Cashback",
+    "cashbackSub": "di ogni pagamento con carta, di nuovo nel tuo portafoglio",
+    "esims": "Le mie eSIM",
+    "esimsLink": "Installa e gestisci",
+    "signOut": "Esci"
+  },
+  "invite": {
+    "title": "Invita gli amici e guadagna {amount}",
+    "text": "Quando un amico fa il primo acquisto con il tuo link, {amount} arrivano nel tuo portafoglio.",
+    "copy": "Copia link",
+    "copied": "Copiato"
+  },
+  "referral": {
+    "title": "Hai un codice invito?",
+    "text": "Applicalo prima del tuo primo acquisto.",
+    "placeholder": "es. C348AF05",
+    "apply": "Applica",
+    "applied": "Codice invito applicato."
+  }
+}

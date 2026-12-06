@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "title": "Podrška"
+  },
+  "page": {
+    "title": "Pomoć i podrška",
+    "intro": "Naš asistent odgovara 24/7 na vašem jeziku i po potrebi predaje razgovor osobi iz tima. Možete nam pisati i na <a>support@primesimobile.com</a>.",
+    "signin": "<a>Prijavite se</a> da bismo mogli da vidimo vaše eSIM-ove i porudžbine.",
+    "new": "Novi razgovor",
+    "empty": "Pitajte bilo šta: instalacija eSIM-a, nema veze, dopune, koji paket izabrati…",
+    "typing": "Kuca…",
+    "handoff": "Kolega iz podrške je obavešten i odgovoriće vam ovde.",
+    "placeholder": "Unesite poruku…",
+    "send": "Pošalji",
+    "helpCenter": "Tražite brz odgovor? Posetite <a>Centar za pomoć</a>."
+  },
+  "who": {
+    "customer": "Vi",
+    "ai": "PrimeSIM asistent",
+    "agent": "PrimeSIM podrška",
+    "system": "Sistem"
+  },
+  "status": {
+    "open": "Otvoreno",
+    "pending": "Na čekanju",
+    "in_progress": "U obradi",
+    "waiting_customer": "Čeka se vaš odgovor",
+    "escalated": "Kod našeg tima",
+    "resolved": "Rešeno",
+    "closed": "Zatvoreno"
+  }
+}

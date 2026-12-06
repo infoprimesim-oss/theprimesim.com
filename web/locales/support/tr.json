@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "title": "Destek"
+  },
+  "page": {
+    "title": "Yardım ve destek",
+    "intro": "Asistanımız 7/24 kendi dilinizde yanıt verir ve gerektiğinde konuşmayı bir yetkiliye devreder. Dilerseniz <a>support@primesimobile.com</a> adresine e-posta da gönderebilirsiniz.",
+    "signin": "eSIM'lerinizi ve siparişlerinizi görebilmemiz için lütfen <a>giriş yapın</a>.",
+    "new": "Yeni konuşma",
+    "empty": "Her şeyi sorabilirsiniz: eSIM kurulumu, bağlantı sorunu, bakiye yükleme, hangi paketi seçmeli…",
+    "typing": "Yazıyor…",
+    "handoff": "Destek ekibimizden bir yetkiliye haber verildi; size buradan yanıt verecek.",
+    "placeholder": "Mesajınızı yazın…",
+    "send": "Gönder",
+    "helpCenter": "Hızlı bir yanıt mı arıyorsunuz? <a>Yardım merkezi</a>ne göz atın."
+  },
+  "who": {
+    "customer": "Siz",
+    "ai": "PrimeSIM Asistanı",
+    "agent": "PrimeSIM Destek",
+    "system": "Sistem"
+  },
+  "status": {
+    "open": "Açık",
+    "pending": "Beklemede",
+    "in_progress": "İşlemde",
+    "waiting_customer": "Yanıtınız bekleniyor",
+    "escalated": "Ekibimizde",
+    "resolved": "Çözüldü",
+    "closed": "Kapatıldı"
+  }
+}
