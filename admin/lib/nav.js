@@ -8,6 +8,7 @@ export const NAV = [
     { href: "/reviews", label: "Müşteri yorumları", icon: "chat", perms: ["reviews.moderate"] },
     { href: "/import", label: "Veri aktar", icon: "upload", perms: ["import.run", "catalog.edit"] },
     { href: "/catalog", label: "Paket kataloğu", icon: "box", perms: ["catalog.view", "catalog.edit", "pricing.edit"] },
+    { href: "/destinations", label: "Destinasyonlar ve bölgeler", icon: "globe", perms: ["catalog.view", "catalog.edit", "pricing.edit"] },
     { href: "/suppliers", label: "Tedarikçi API", icon: "plug", perms: ["supplier_api.manage"] },
   ] },
   { group: "Finans", items: [
