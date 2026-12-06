@@ -1,3 +1,4 @@
+import { OPS_ICONS } from "./icons-ops";
 // Small inline stroke icons (no external icon font / CDN: CSP is self-only).
 const P = {
   grid: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",
@@ -16,12 +17,13 @@ const P = {
   menu: "M3 6h18M3 12h18M3 18h18",
   logout: "M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10",
   lock: "M6 11h12v10H6zM8 11V7a4 4 0 018 0v4",
+  globe: "M12 21a9 9 0 100-18 9 9 0 000 18zM3 12h18M12 3c2.8 2.6 4 5.6 4 9s-1.2 6.4-4 9c-2.8-2.6-4-5.6-4-9s1.2-6.4 4-9z",
 };
 export default function Icon({ name, size = 18 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"
       strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d={P[name] || P.grid} />
+      <path d={P[name] || OPS_ICONS[name] || P.grid} />
     </svg>
   );
 }

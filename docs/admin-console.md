@@ -126,3 +126,36 @@ Sıra önemlidir: 030 uygulandığı an mevcut admin RPC'leri MFA ister; konsol 
 9. Müşteri sitesini (`primesim-os`) yeniden yayınla: `/admin` ve `/login` yönlendirmeleri.
 10. Sahibi `https://admin.theprimesim.com/login` → mevcut şifresiyle giriş → MFA kurulumu (sahibi yapar; ajan şifre/kod girmez) → Kullanıcılar ekranında kendini Owner olarak görür.
 11. Tarayıcı kontrolü: menü yetkiye göre; Destek rolünde bir test kullanıcısıyla yalnızca Destek ekranlarının göründüğünü doğrula. Sonra (isteğe bağlı) `031_admin_rls_scoping.sql`.
+
+
+## 6. Operasyon ekranları ve dışa aktarma (051 — feat/admin-ops)
+
+Tüm sekmeler canlı RPC'lere bağlandı; yeni ekranlar: **Siparişler, Müşteriler, eSIM'ler, Raporlar**; "Planlandı" olan **Tedarikçi API, Web ve uygulama içeriği, Bayi portalı** artık çalışır. Veritabanı: `supabase/migrations-pending/051_admin_ops.sql` (idempotent, DROP/DELETE yok), test: `supabase/tests/051_admin_ops_test.sql` (başarıda hata metni `ADMIN OPS TESTS PASSED`).
+
+| Ekran | RPC'ler | Yetki |
+| --- | --- | --- |
+| Genel bakış | `admin_dashboard_kpis(p_from,p_to)` — dönem + önceki dönem + bugün/7g/30g KPI, günlük seri, aylık özet (`v_monthly_overview`), kanal, destinasyon, partner payı, destek sağlığı, bekleyen işler | `dashboard.view` (partner payı: `settlement.view`/`partners.view`/`reports.view`; destek: `support.view`/`reports.view`) |
+| Raporlar | `admin_report_sales_daily`, `_sales_by_destination`, `_sales_by_channel`, `_sales_by_partner`, `_margin`, `_cashback_liability`, `_refunds`, `_promos`, `_calling` | `reports.view` |
+| Siparişler | `admin_orders_search`, `admin_order_detail` (ürün, ödeme, eSIM + QR, iade, zaman çizelgesi), `admin_order_cancel`, `admin_order_resend_esim`, iade: mevcut `admin_refund_order` + `payments` → `refund` | `orders.view`; iptal `orders.edit`; yeniden gönder + QR/etkinleştirme kodu `esims.manage`; iade `refunds.request` / `refunds.approve` |
+| Müşteriler | `admin_customers_search`, `admin_customer_detail`, `admin_customer_wallet` | `customers.view` (+`wallet.view`, `support.view`, `esims.view` bölümleri) |
+| eSIM'ler | `admin_esims_search`, `admin_esim_detail` | `esims.view` |
+| Destek kuyruğu | `admin_tickets_search` (görünümler: insan gerekli / sahipsiz / bende / yükseltilen / müşteri bekleniyor / açık / çözülen / tümü), `admin_ticket_detail`, `admin_ticket_assign`, `admin_ticket_reply`, `admin_ticket_set_status`, `admin_ticket_escalate` | `support.view`; yazma `support.reply` |
+| Cüzdan ve kampanya | mevcut RPC'ler + `admin_refunds_queue` (kart iadesi onay kuyruğu → `payments` edge function `refund`) | bölüm bölüm (bkz. §1) |
+| Partnerler ve hak ediş | `admin_partners_list`, `admin_upsert_partner`, `admin_partner_set_archived`, `admin_report_settlement` | `partners.view/edit`, `settlement.view` |
+| Tedarikçi API | `admin_supplier_config_get/set` → `settings.supplier_api` (adres, mod, **secret adları**; değer asla saklanmaz, `sk_live…` gibi değerler reddedilir) | `supplier_api.manage` |
+| İçerik | `admin_site_content_list/upsert/set_state/reorder`, herkese açık okuma `public_site_content(p_locale)` | `content.web.edit` (marquee, home_banner), `content.app.edit` (app_announcement) |
+| Bayi portalı | `admin_reseller_overview/sales/esims/settlement` — kapsam `admin_users.tenant_id`; müşteri kişisel verisi dönmez | `reseller.portal` (bağlı olmayan personel `settlement.view` ile partner önizler) |
+| Kullanıcılar | + `admin_user_tenants`, `admin_set_user_tenant` (bayi kullanıcısını partnere bağlar; davet formunda partner seçimi) | `users.manage` |
+| Denetim kaydı | `admin_audit_search` (tarih, metin, ajan, kişi) | `audit.view` |
+| Ayarlar | + `admin_platform_settings`, `admin_set_calling_setting` (calling_enabled / calling_blocked_countries / calling_max_starts_per_hour), `admin_set_platform_setting` (report_timezone); ödeme modu yalnız gösterilir | `calling.manage`, `settings.edit` |
+| Ortak | `admin_ops_meta` (filtre seçenekleri), `admin_log_export` | aktif yönetici |
+
+**Kişisel veri.** `customers.pii` yoksa e-posta/ad/telefon **sunucuda** maskelenir (`a***@alan.com`, `A*** Y***`) ve yalnızca tam e-posta, davet kodu, sipariş no veya kimlik ile arama yapılabilir (kısmi e-posta/ad araması kapalı). Müşteri profili görüntülemeleri denetim kaydına yazılır. eSIM QR / LPA / etkinleştirme kodu yalnızca `esims.manage` ile döner.
+
+**Dışa aktarma (Excel / PDF).** `admin/lib/export.js` → `exportTable({ filename, title, columns:[{key,label,format?:'money'|'date'|'number'|'percent'}], rows, format:'xlsx'|'pdf', meta? })`; `meta = { filters, totals, note, report, user }`. Bileşen: `components/ExportButtons` (yetki yoksa hiç görünmez). Excel: `exceljs` (biçimli başlık, donmuş satır, otomatik filtre, sayı/tarih biçimleri, "Rapor bilgisi" sayfası). PDF: `jspdf` + `jspdf-autotable`, gömülü DejaVu Sans (Türkçe/Kiril/Yunan), logo, sayfa numarası, 6'dan fazla sütunda yatay. Kütüphaneler ve yazı tipi (`public/fonts`) yalnızca tıklanınca yüklenir. **Her dışa aktarma önce `admin_log_export` ile kaydedilir; kayıt yazılamazsa dosya üretilmez.** Yetki: `finance.export` veya `reports.view` (adı `reseller…` ile başlayan raporlar için `reseller.portal` da yeterli). Sayfalı listelerde dışa aktarma tüm sayfaları çeker (en çok 5.000 satır; denetim 10.000).
+
+**Saat dilimi.** Rapor RPC'leri gün/ay sınırlarını `settings.report_timezone` (varsayılan `Europe/Istanbul`) ile hesaplar.
+
+**Storefront bağlantısı (açık iş).** İçerik ekranı kaydeder; vitrinin okuması için `web/` tarafında `supabase.rpc("public_site_content", { p_locale: lang })` çağrılıp `marquee` öğeleri `CAMPAIGNS` yerine/yanında, `home_banner` öğeleri ana sayfada gösterilmelidir (alanlar: marquee `{id,text,badge,icon,href}`, banner `{id,title,body,cta_label,cta_href,tone}`).
+
+**Orkestratör için sıra:** 1) 051 başlığındaki A1–A8 varsayımlarını doğrula → `apply_migration` 051 (önkoşul eksikse tek mesajla durur) → 2) `execute_sql` test → `ADMIN OPS TESTS PASSED` → 3) `get_advisors(security)` (beklenen: `site_content`, `ticket_ops` için "RLS enabled, no policy") → 4) `cd admin && npm install && npx next build` → yayın. E-posta kuyruğu (`email_outbox`) kurulunca "eSIM e-postasını yeniden gönder" düğmesi kendiliğinden görünür; şablon anahtarı `settings.email_template_esim_resend` (varsayılan `esim_delivery`).

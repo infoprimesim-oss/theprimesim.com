@@ -73,7 +73,7 @@ const S = {
 const statusPill = (s) => s === "published" ? S.pill("#e7f6ee", "#1f8a5b") : s === "rejected" ? S.pill("#fdecec", "#c2413b") : S.pill("#fff4e5", "#a35a00");
 const fmt = (d) => { try { return new Date(d).toLocaleString("tr-TR", { dateStyle: "medium", timeStyle: "short" }); } catch { return d || ""; } };
 
-export default function ReviewsModeration({ supabase, lang = "tr" }) {
+export default function ReviewsModeration({ supabase, lang = "tr", showHeader = true }) {
   const t = T[lang] || T.tr;
   const [tab, setTab] = useState("pending");
   const [list, setList] = useState(null);
@@ -89,10 +89,10 @@ export default function ReviewsModeration({ supabase, lang = "tr" }) {
 
   return (
     <div style={S.wrap}>
-      <div>
+      {showHeader && <div>
         <h1 style={{ margin: "0 0 4px", fontSize: 22, color: "#262f5e" }}>{t.title}</h1>
         <p style={{ ...S.muted, margin: 0, maxWidth: 760 }}>{t.intro}</p>
-      </div>
+      </div>}
       <div style={S.tabs} role="tablist">
         {["pending", "published", "rejected", "all"].map((k) => (
           <button key={k} type="button" role="tab" aria-selected={tab === k} style={S.tab(tab === k)} onClick={() => setTab(k)}>{t.tabs[k]}</button>

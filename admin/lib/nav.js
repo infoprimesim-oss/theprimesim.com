@@ -2,6 +2,12 @@
 export const NAV = [
   { group: "Genel", items: [
     { href: "/", label: "Genel bakış", icon: "grid", perms: ["dashboard.view"] },
+    { href: "/reports", label: "Raporlar", icon: "chart", perms: ["reports.view"] },
+  ] },
+  { group: "Satış ve müşteri", items: [
+    { href: "/orders", label: "Siparişler", icon: "receipt", perms: ["orders.view"] },
+    { href: "/customers", label: "Müşteriler", icon: "person", perms: ["customers.view"] },
+    { href: "/esims", label: "eSIM'ler", icon: "sim", perms: ["esims.view"] },
   ] },
   { group: "Operasyon", items: [
     { href: "/support", label: "Destek kuyruğu", icon: "chat", perms: ["support.view"] },

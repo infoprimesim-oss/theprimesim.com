@@ -1,4 +1,5 @@
 import "./globals.css";
+import "./console.css";
 
 export const metadata = {
   title: { default: "PrimeSIM Yönetim Konsolu", template: "%s · PrimeSIM Admin" },

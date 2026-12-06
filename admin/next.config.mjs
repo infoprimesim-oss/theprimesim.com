@@ -8,7 +8,7 @@ const csp = [
   "default-src 'self'",
   `script-src 'self' 'unsafe-inline'${dev ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob:",
+  `img-src 'self' data: blob: ${SUPABASE}`,
   "font-src 'self' data:",
   `connect-src 'self' ${SUPABASE} ${SUPABASE.replace("https://", "wss://")}${dev ? " ws: http://localhost:*" : ""}`,
   "frame-src 'none'",
@@ -39,6 +39,8 @@ const nextConfig = {
           { key: "Cache-Control", value: "no-store" },
         ],
       },
+      // PDF export fonts: static, large, safe to cache (overrides no-store above)
+      { source: "/fonts/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=2592000, immutable" }] },
     ];
   },
 };
